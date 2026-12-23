@@ -170,13 +170,13 @@ export async function openProductCheckout({key,name}){
   const code=wrap.querySelector('#fc-code').value.trim(),zip=ZIPS[key],bandIx=currentBand();
   pay.disabled=true;pay.textContent='Saving to your account…';
   testPurchase({product:key,code,country:sel.value,band:BANDS[bandIx].id,amount:priceOf(key,bandIx,launchOn()?'launch':'regular'),waiver:true}).then(()=>{
-  wrap.querySelector('.fc-card').innerHTML=`<span class="fc-eyebrow">Test purchase complete</span><h2>${esc(name)}</h2><p>Nothing was charged. It is now on your account: download it below now or any time from <a href="account.html">My account</a>.</p>${zip?`<div class="fc-actions" style="justify-content:flex-start"><button type="button" class="fc-pay" data-zip="packs/${zip}.zip">Download in English (.zip)</button><button type="button" class="fc-cancel" data-zip="packs/${zip}-es.zip">Descargar en español (.zip)</button></div><p class="fc-error" id="fc-zip-error" role="alert"></p>`:''}<div class="fc-actions"><a class="fc-cancel" style="text-decoration:none" href="legal-templates.html">Go to the templates</a><button type="button" class="fc-cancel" data-close>Close</button></div>`;
+  wrap.querySelector('.fc-card').innerHTML=`<span class="fc-eyebrow">Test purchase complete</span><h2>${esc(name)}</h2><p>Nothing was charged. It is now on your account: download it below now or any time from <a href="account.html">My account</a>.</p>${zip?`<div class="fc-actions" style="justify-content:flex-start"><button type="button" class="fc-pay" data-zip="packs/${zip}.zip">Download in English (.zip)</button><button type="button" class="fc-cancel" data-zip="packs/${zip}-es.zip">Descargar en español (.zip)</button></div><p class="fc-error" id="fc-zip-error" role="alert"></p>`:''}<div class="fc-actions"><a class="fc-cancel" style="text-decoration:none" href="account.html">Go to My account</a><button type="button" class="fc-cancel" data-close>Close</button></div>`;
   wrap.querySelector('[data-close]').onclick=close;
   wrap.querySelectorAll('[data-zip]').forEach(b=>b.onclick=()=>downloadFile(b.dataset.zip).catch(e=>{wrap.querySelector('#fc-zip-error').textContent=downloadError(e);}));
   }).catch(e=>{pay.disabled=false;render();wrap.querySelector('#fc-error').textContent=e.code==='wrong_code'?'That code is not right. Use the test code you were given.':'The purchase could not be saved. Please try again.';});});
  document.body.append(wrap);(sel.value?wrap.querySelector('#fc-code'):sel).focus();
 }
-// Pack zips in private storage (built by scripts/legal-templates/packs.mjs and the template-files function).
+// Pack zips in private storage.
 const ZIPS={'pack-policies':'policies-pack','pack-contracts':'contracts-pack','pack-consent':'consent-pack','pack-governance':'governance-pack','essentials':'start-up-legal-essentials','full-library':'full-template-library'};
 export function bindPriceButtons(root=document){
  root.querySelectorAll('[data-buy-key]').forEach(b=>b.addEventListener('click',ev=>{ev.preventDefault();openProductCheckout({key:b.dataset.buyKey,name:b.dataset.buyName||b.textContent});}));
