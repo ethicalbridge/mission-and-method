@@ -3,7 +3,7 @@
 // account (assets/js/mip-account.js: Supabase tables mip_orders / mip_entitlements), so buying needs sign-in first.
 // TEST MODE: the "payment" is the test code below; nothing is charged, and the server records a test order.
 // When the payment provider is connected, replace testPurchase() with the provider's checkout; its webhook writes the order.
-import {COURSE_ACCESS_KEY,ownedCourseIds} from './course-access.js?v=ev5';
+import {COURSE_ACCESS_KEY,ownedCourseIds} from './course-access.js?v=preview-unlock-1';
 import {priceOf,BANDS,PRICE_FLOOR,launchOn} from './pricing-config.js?v=launch-1';
 import {countries,bandOfCountry} from './country-bands.js?v=1';
 import {owns,requireUser,testPurchase,resetTestPurchases,downloadFile,downloadError} from './assets/js/mip-account.js?v=code-login-1';
@@ -11,8 +11,12 @@ export const FOUNDER_ALL='entrepreneurs-all';
 // Earlier browser-only test purchases (before accounts) are cleared once, so nothing unlocks without an account.
 try{for(const st of [globalThis.localStorage,globalThis.sessionStorage]){const kept=ownedCourseIds(st);if(kept.some(x=>x.startsWith('entrepreneurs-')))st.setItem(COURSE_ACCESS_KEY,JSON.stringify(kept.filter(x=>!x.startsWith('entrepreneurs-'))));}}catch{}
 const FOUNDER_COURSES=['entrepreneurs-clarify','entrepreneurs-organise','entrepreneurs-prove-show','entrepreneurs-protect'];
-export const ownsFounderCourse=id=>owns(FOUNDER_ALL)||owns(id);
-export const ownsAllFounderCourses=()=>owns(FOUNDER_ALL)||FOUNDER_COURSES.every(id=>owns(id));
+// Preview-mode viewers who entered the 1234 passcode (passcode-gate.js stores 'ok' in sessionStorage)
+// see every course as if they owned it, so the practice can be walked end-to-end for demos without
+// a real account. The real ownership record stays untouched.
+const previewUnlocked=()=>{try{return sessionStorage.getItem('mip_gate_v2')==='ok';}catch{return false;}};
+export const ownsFounderCourse=id=>previewUnlocked()||owns(FOUNDER_ALL)||owns(id);
+export const ownsAllFounderCourses=()=>previewUnlocked()||owns(FOUNDER_ALL)||FOUNDER_COURSES.every(id=>owns(id));
 export function resetFounderPurchases(){return resetTestPurchases().catch(()=>{});}
 const SIGN_IN_WHY='Your purchase is saved to your account, so you can open it on any device. We email you a sign-in link: no password.';
 

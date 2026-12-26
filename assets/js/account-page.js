@@ -3,7 +3,7 @@
 import { mip, getSession, refreshKeys, cachedKeys, signOut, downloadFile, downloadError, deleteAccount, resetTestPurchases, takeReturnTo, pullCourseState } from './mip-account.js?v=code-login-1';
 import { founderPhases, phases, courseModules, freeModules, lessonPath } from '../../course-data.js?v=ev45';
 import { readState, stats, lessonKey } from '../../learning-store.js?v=acct2';
-import { openFounderCheckout, FOUNDER_ALL } from '../../founder-checkout.js?v=13';
+import { openFounderCheckout, FOUNDER_ALL } from '../../founder-checkout.js?v=preview-unlock-1';
 
 const $ = id => document.getElementById(id);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
