@@ -4,19 +4,12 @@
    gate while content is being built — NOT real auth. */
 (function () {
  'use strict';
- var KEY      = 'mip_gate_v2';
- var DEMO_KEY = 'mip-demo-view'; // set only by the secret demo code; founder-checkout + course-access read it
- // SHA-256 hashes so the codes themselves are not kept in this file.
- var CODE_SHA = '03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4'; // preview passcode (visitor code — unlocks the page only, courses stay locked / buyable)
- var DEMO_SHA = '5f2d9476bae5cc9d3e76588b1450e83574b979789a9d272bab8206195aab4a13'; // owner demo code    — ALSO unlocks every course lesson for walkthroughs
- // Returns 'preview' for the public code, 'demo' for the owner demo code, '' otherwise.
+ var KEY  = 'mip_gate_v2';
+ var CODE_SHA = '03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4'; // SHA-256 of the preview code (the code itself is not kept in this file)
  function matches(v) {
   try { return crypto.subtle.digest('SHA-256', new TextEncoder().encode(String(v).trim())).then(function (b) {
-   var hex = Array.prototype.map.call(new Uint8Array(b), function (x) { return ('0' + x.toString(16)).slice(-2); }).join('');
-   if (hex === DEMO_SHA) return 'demo';
-   if (hex === CODE_SHA) return 'preview';
-   return ''; }); }
-  catch (e) { return Promise.resolve(''); }
+   return Array.prototype.map.call(new Uint8Array(b), function (x) { return ('0' + x.toString(16)).slice(-2); }).join('') === CODE_SHA; }); }
+  catch (e) { return Promise.resolve(false); }
  }
  // sessionStorage: cleared when the tab/browser closes, so the gate
  // re-prompts on every fresh session (matches owner expectation).
@@ -85,23 +78,20 @@
    setTimeout(function () { input.classList.remove('mip-gate-wrong'); }, 400);
    input.focus(); input.select();
   }
-  function succeed (kind) {
+  function succeed () {
    try { sessionStorage.setItem(KEY, 'ok'); } catch (e) {}
-   // Owner demo code also sets a second flag that founder-checkout + course-access read,
-   // so every course lesson opens for walkthroughs. The public preview code never sets it.
-   if (kind === 'demo') { try { sessionStorage.setItem(DEMO_KEY, 'ok'); } catch (e) {} }
    document.documentElement.classList.remove('mip-gated');
    overlay.remove(); style.remove();
   }
 
   form.addEventListener('submit', function (ev) {
    ev.preventDefault();
-   matches(input.value).then(function (kind) { if (kind) succeed(kind); else fail(); });
+   matches(input.value).then(function (ok) { if (ok) succeed(); else fail(); });
   });
 
   // Unlock on paste or typing when the full code is already there — gentler UX.
   input.addEventListener('input', function () {
-   matches(input.value).then(function (kind) { if (kind) succeed(kind); });
+   matches(input.value).then(function (ok) { if (ok) succeed(); });
   });
 
   setTimeout(function () { input.focus(); }, 50);

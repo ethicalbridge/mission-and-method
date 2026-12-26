@@ -92,19 +92,10 @@ export const catalog = {
   'course':          {name:'One course (entrepreneurs or organisations)', regular:[39,23,12,9],   launch:[29,17,9,9]},
   'founder-pathway': {name:'Founder Pathway · all four courses',         regular:[119,71,36,18], launch:[89,53,27,13], courses:4},
   'org-pathway':     {name:'Organisation Pathway · all five courses',    regular:[149,89,45,22], launch:[109,65,33,16], courses:5},
-  'library-upgrade': {name:'Full Template Library upgrade (pathway owners)', regular:[79,47,24,12]},
-  'single-template': {name:'Any single template',                        regular:[9,9,9,9]},
-  'essentials':      {name:'Start-up Legal Essentials (12 templates)',   regular:[49,29,15,9],   launch:[39,23,12,9],
-                      templates:['code-of-conduct','safeguarding-policy-and-procedure','data-protection-policy','privacy-notice','conflict-of-interest-policy','financial-controls-policy','fraud-bribery-and-corruption-policy-and-procedure','co-founder-agreement','volunteer-agreement','photo-and-story-consent-form','complaints-and-feedback-procedure','risk-register']},
-  'full-library':    {name:'Full Template Library',                      regular:[149,89,45,22], launch:[119,71,36,18]},
-  'pack-policies':   {name:'Policies & procedures pack',   category:'Policies & procedures',   regular:[99,59,30,15], launch:[75,45,23,11]},
-  'pack-contracts':  {name:'Contracts & agreements pack',  category:'Contracts & agreements',  regular:[59,35,18,9],  launch:[45,27,14,9]},
-  'pack-consent':    {name:'Consent forms pack',           category:'Consent forms',           regular:[19,11,9,9],   launch:[15,9,9,9]},
-  'pack-governance': {name:'Governance & compliance pack', category:'Governance & compliance', regular:[39,23,12,9],  launch:[29,17,9,9]},
-  'launch-ready':    {name:'Launch Ready: Founder Pathway + Full Template Library + review call', regular:[279,169,109,89]},
+  'launch-ready':    {name:'Launch Ready: Founder Pathway + review call', regular:[279,169,109,89]},
   'review-call':     {name:'Pack review call (60 minutes)', regular:[149,79,79,79]},
 };
-export const PACKS = ['pack-policies','pack-contracts','pack-consent','pack-governance'];
+export const PACKS = [];
 
 const bandIndex = b => typeof b === 'number' ? b : Math.max(0, BANDS.findIndex(x => x.id === b));
 /** Price of a catalogue item in a band (index or id). kind: 'regular' | 'launch' (falls back to regular). */

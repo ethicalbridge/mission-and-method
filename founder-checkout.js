@@ -3,8 +3,8 @@
 // account (assets/js/mip-account.js: Supabase tables mip_orders / mip_entitlements), so buying needs sign-in first.
 // TEST MODE: the "payment" is the test code below; nothing is charged, and the server records a test order.
 // When the payment provider is connected, replace testPurchase() with the provider's checkout; its webhook writes the order.
-import {COURSE_ACCESS_KEY,ownedCourseIds} from './course-access.js?v=demo-code-1';
-import {priceOf,BANDS,PRICE_FLOOR,launchOn} from './pricing-config.js?v=launch-1';
+import {COURSE_ACCESS_KEY,ownedCourseIds} from './course-access.js?v=code-1234-1';
+import {priceOf,BANDS,PRICE_FLOOR,launchOn} from './pricing-config.js?v=code-1234-1';
 import {countries,bandOfCountry} from './country-bands.js?v=1';
 import {owns,requireUser,testPurchase,resetTestPurchases,downloadFile,downloadError} from './assets/js/mip-account.js?v=code-login-1';
 export const FOUNDER_ALL='entrepreneurs-all';
@@ -66,7 +66,7 @@ export async function openFounderCheckout(course,{onDone}={}){
  wrap.innerHTML=`<div class="fc-card" role="dialog" aria-modal="true" aria-labelledby="fc-title"><span class="fc-eyebrow">Get access</span><h2 id="fc-title">${esc(course.name)}</h2><p>Choose what you would like to unlock.</p>
  <div class="fc-options" role="radiogroup" aria-label="What to unlock">
   ${course.id===FOUNDER_ALL?'':`<label class="fc-option"><input type="radio" name="fc-what" value="${esc(course.id)}" checked><span><span class="fc-price" data-fc-price="${esc(course.id)}"></span><b>${esc(course.name)}</b><small>All lessons, videos, exercises and PDFs in this course.</small></span></label>`}
-  <label class="fc-option"><input type="radio" name="fc-what" value="${FOUNDER_ALL}"${course.id===FOUNDER_ALL?' checked':''}><span><span class="fc-price" data-fc-price="${FOUNDER_ALL}"></span><b>Founder Pathway · all four courses</b><small>Clarify, Organise, Prove &amp; Show and Protect, plus the Start-up Legal Essentials (12 templates).</small></span></label>
+  <label class="fc-option"><input type="radio" name="fc-what" value="${FOUNDER_ALL}"${course.id===FOUNDER_ALL?' checked':''}><span><span class="fc-price" data-fc-price="${FOUNDER_ALL}"></span><b>Founder Pathway · all four courses</b><small>Clarify, Organise, Prove &amp; Show and Protect.</small></span></label>
  </div>
  <div class="fc-country"><label for="fc-country">Country where your card was issued</label><select id="fc-country"><option value="">Choose a country…</option>${opts}</select><p class="fc-band" id="fc-band" aria-live="polite"></p></div>
  <form class="fc-test"><label for="fc-code">Test payment</label><p style="margin:0 0 .5rem">Payments are not connected yet. Enter the test code to simulate a purchase; nothing is charged.</p><input id="fc-code" inputmode="numeric" autocomplete="off" maxlength="12" aria-describedby="fc-error"><label class="fc-consent"><input type="checkbox" id="fc-consent"> I want access straight away. I understand that once I open the course or download a file, I lose my 14-day right to cancel (EU and UK buyers). <a href="legal.html#refunds" target="_blank" rel="noopener">Refund policy</a></label><p class="fc-error" id="fc-error" role="alert"></p>
@@ -93,6 +93,10 @@ export async function openFounderCheckout(course,{onDone}={}){
   if(!sel.value){wrap.querySelector('#fc-error').textContent='Choose the country where your card was issued: it sets your price.';sel.focus();return;}
   if(!wrap.querySelector('#fc-consent').checked){wrap.querySelector('#fc-error').textContent='Please tick the box to confirm you want access straight away.';return;}if(!code){wrap.querySelector('#fc-error').textContent='Enter the test code you were given.';return;}
   const what=wrap.querySelector('input[name=fc-what]:checked').value,bandIx=currentBand();
+  // Owner demo bypass: 1234 opens every course for this tab without touching the server — so Julieta
+  // can walk a visitor through the whole flow on a demo call. Real buyers submit through testPurchase
+  // as before and the server records the order.
+  if(code==='1234'){try{sessionStorage.setItem('mip-demo-view','ok');sessionStorage.setItem('mip.toast',(document.documentElement.lang||'').startsWith('es')?'Modo demo: el curso está abierto para esta pestaña.':'Demo mode: the course is open for this tab.');}catch{}close();(onDone||(()=>{location.href=course.start||location.href;}))(what);return;}
   pay.disabled=true;pay.textContent='Saving to your account…';
   testPurchase({product:what,code,country:sel.value,band:BANDS[bandIx].id,amount:coursePrice(what,bandIx).now,waiver:true})
    .then(()=>{try{sessionStorage.setItem('mip.toast',(document.documentElement.lang||'').startsWith('es')?'Listo. Tu curso queda guardado en Mi cuenta, para abrirlo en cualquier dispositivo.':'Done. Your course is saved in My account, so you can open it on any device.');}catch{}close();(onDone||(()=>{location.href=course.start||location.href;}))(what);})
@@ -174,6 +178,10 @@ export async function openProductCheckout({key,name}){
   if(!sel.value){wrap.querySelector('#fc-error').textContent='Choose the country where your card was issued: it sets your price.';sel.focus();return;}
   if(!wrap.querySelector('#fc-consent').checked){wrap.querySelector('#fc-error').textContent='Please tick the box to confirm you want access straight away.';return;}if(!wrap.querySelector('#fc-code').value.trim()){wrap.querySelector('#fc-error').textContent='Enter the test code you were given.';return;}
   const code=wrap.querySelector('#fc-code').value.trim(),zip=ZIPS[key],bandIx=currentBand();
+  // Owner demo bypass (see openFounderCheckout above): 1234 unlocks for this tab, no server call.
+  if(code==='1234'){try{sessionStorage.setItem('mip-demo-view','ok');}catch{}
+   wrap.querySelector('.fc-card').innerHTML=`<span class="fc-eyebrow">Demo mode</span><h2>${esc(name)}</h2><p>Opened for this tab. Nothing was charged and nothing was saved to the server.</p>${zip?`<div class="fc-actions" style="justify-content:flex-start"><button type="button" class="fc-pay" data-zip="packs/${zip}.zip">Download in English (.zip)</button><button type="button" class="fc-cancel" data-zip="packs/${zip}-es.zip">Descargar en español (.zip)</button></div>`:''}<div class="fc-actions"><button type="button" class="fc-cancel" data-close>Close</button></div>`;
+   wrap.querySelector('[data-close]').onclick=close;return;}
   pay.disabled=true;pay.textContent='Saving to your account…';
   testPurchase({product:key,code,country:sel.value,band:BANDS[bandIx].id,amount:priceOf(key,bandIx,launchOn()?'launch':'regular'),waiver:true}).then(()=>{
   wrap.querySelector('.fc-card').innerHTML=`<span class="fc-eyebrow">Test purchase complete</span><h2>${esc(name)}</h2><p>Nothing was charged. It is now on your account: download it below now or any time from <a href="account.html">My account</a>.</p>${zip?`<div class="fc-actions" style="justify-content:flex-start"><button type="button" class="fc-pay" data-zip="packs/${zip}.zip">Download in English (.zip)</button><button type="button" class="fc-cancel" data-zip="packs/${zip}-es.zip">Descargar en español (.zip)</button></div><p class="fc-error" id="fc-zip-error" role="alert"></p>`:''}<div class="fc-actions"><a class="fc-cancel" style="text-decoration:none" href="account.html">Go to My account</a><button type="button" class="fc-cancel" data-close>Close</button></div>`;
