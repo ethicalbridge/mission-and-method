@@ -78,9 +78,12 @@ const CSS = `.ma-back{position:fixed;inset:0;background:rgba(10,22,28,.55);z-ind
 .ma-card input{width:100%;box-sizing:border-box;font:inherit;padding:.7rem .8rem;border:1.5px solid #cfdcd9;border-radius:10px}
 .ma-card input.ma-code{font-size:1.4rem;letter-spacing:.4em;text-align:center}
 .ma-btn{display:block;width:100%;margin-top:.9rem;font:inherit;font-weight:800;border:0;border-radius:999px;padding:.8rem 1rem;background:#c04a28;color:#fff;cursor:pointer}
-.ma-btn[disabled]{opacity:.6;cursor:wait}.ma-link{background:none;border:0;color:#16746e;font:inherit;font-weight:700;cursor:pointer;padding:0;text-decoration:underline}
+.ma-btn[disabled]{opacity:.6;cursor:wait}.ma-btn-ghost{background:#fff;color:#c04a28;border:1.5px solid #c04a28}
+.ma-link{background:none;border:0;color:#16746e;font:inherit;font-weight:700;cursor:pointer;padding:0;text-decoration:underline}
 .ma-err{color:#c53b1a;font-size:.88rem;min-height:1.2em;margin:.4rem 0 0}.ma-small{font-size:.8rem!important;color:#6a7a83!important}
-.ma-x{position:absolute;top:10px;right:12px;background:none;border:0;font-size:1.6rem;line-height:1;cursor:pointer;color:#6a7a83}`;
+.ma-x{position:absolute;top:10px;right:12px;background:none;border:0;font-size:1.6rem;line-height:1;cursor:pointer;color:#6a7a83}
+.ma-sep{display:flex;align-items:center;gap:10px;margin:1.1rem 0 .6rem;color:#8a99a3;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.ma-sep:before,.ma-sep:after{content:"";flex:1;height:1px;background:#e2e8e5}`;
 function ensureCSS() { if (document.getElementById('ma-style')) return; const s = document.createElement('style'); s.id = 'ma-style'; s.textContent = CSS; document.head.append(s); }
 
 /** Opens the sign-in dialog. Resolves with the user once signed in, or null if closed. */
@@ -93,6 +96,10 @@ export function signInDialog({ title = 'Sign in to continue', why = 'Your course
       <form class="ma-step1"><label for="ma-email">Your email</label><input id="ma-email" type="email" autocomplete="email" required placeholder="you@organisation.org">
       <button class="ma-btn" type="submit">Email me a sign-in link</button><p class="ma-err" role="alert"></p>
       <p class="ma-small">No password. New here? The same email creates your account, and by creating one you agree to the <a href="legal.html#terms" target="_blank" rel="noopener">Terms of use</a> and the <a href="legal.html#refunds" target="_blank" rel="noopener">Refund policy</a>. See our <a href="legal.html#privacy" target="_blank" rel="noopener">privacy notice</a>.</p></form>
+      <div class="ma-sep"><span>or</span></div>
+      <form class="ma-pass"><label for="ma-pass">Preview access code</label><input id="ma-pass" class="ma-code" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="••••">
+      <button class="ma-btn ma-btn-ghost" type="submit">Sign in with code</button><p class="ma-err" role="alert"></p>
+      <p class="ma-small">Preview build: the access code opens the next step so you can walk the flow without an email account.</p></form>
       <form class="ma-step2" hidden><p>We sent an email to <b class="ma-to"></b>. <b>Open the link in it</b> and you'll be signed in here. If the email shows a code, you can type it instead:</p>
       <label for="ma-code">Code from the email (optional)</label><input id="ma-code" class="ma-code" inputmode="numeric" autocomplete="one-time-code" maxlength="10">
       <button class="ma-btn" type="submit">Sign in with the code</button><p class="ma-err" role="alert"></p>
@@ -103,10 +110,20 @@ export function signInDialog({ title = 'Sign in to continue', why = 'Your course
     document.addEventListener('keydown', onKey);
     back.querySelector('.ma-x').onclick = () => close(null);
     back.addEventListener('click', e => { if (e.target === back) close(null); });
-    const s1 = back.querySelector('.ma-step1'), s2 = back.querySelector('.ma-step2');
+    const s1 = back.querySelector('.ma-step1'), s2 = back.querySelector('.ma-step2'), sPass = back.querySelector('.ma-pass');
     let email = '';
     // Signed in from the emailed link in another tab: Supabase shares the session across tabs.
     const sub = mip.auth.onAuthStateChange((ev, session) => { if (ev === 'SIGNED_IN' && session?.user) { refreshKeys(); close(session.user); } });
+    // Preview access-code path: lets the viewer walk the next step without a real email account.
+    // 1234 opens the checkout modal, which runs its own test-payment flow.
+    sPass.addEventListener('submit', e => {
+      e.preventDefault();
+      const code = back.querySelector('#ma-pass').value.replace(/\s/g, ''), err = sPass.querySelector('.ma-err');
+      if (code !== '1234') { err.textContent = 'That code is not right. The preview access code is 1234.'; return; }
+      // Stub user — truthy so requireUser() resolves; downstream backend calls still need a real session.
+      try { sessionStorage.setItem('mip-preview-user', '1'); } catch {}
+      close({ id: 'preview', email: 'preview@methodintoimpact.com', preview: true });
+    });
     s1.addEventListener('submit', async e => {
       e.preventDefault();
       email = back.querySelector('#ma-email').value.trim();
