@@ -4,7 +4,9 @@
 // (kind=course, status=purchased — see docs/production-access.md). 'all' means the Full Pathway.
 export const COURSE_ACCESS_KEY='mm.course-access.v1';
 export const ownedCourseIds=(storage=globalThis.localStorage)=>{try{const value=JSON.parse(storage?.getItem(COURSE_ACCESS_KEY)||'[]');return Array.isArray(value)?value.map(String):[];}catch{return [];}};
-// Preview-mode viewers who entered 1234 at the passcode gate (stored by assets/js/passcode-gate.js)
-// see every course as owned, so demos can walk any lesson end-to-end without real purchases.
-const previewUnlocked=()=>{try{return sessionStorage.getItem('mip_gate_v2')==='ok';}catch{return false;}};
+// Owner-demo viewers (passcode-gate.js writes 'ok' to sessionStorage['mip-demo-view'] when the
+// secret owner code is entered — a different code from the public preview passcode) see every
+// course as owned, so demos can walk any lesson end-to-end without real purchases. Public 1234
+// visitors never trigger this.
+const previewUnlocked=()=>{try{return sessionStorage.getItem('mip-demo-view')==='ok';}catch{return false;}};
 export const ownsCourse=(id,storage)=>{if(previewUnlocked())return true;const owned=ownedCourseIds(storage);return owned.includes('all')||owned.includes(id);};
