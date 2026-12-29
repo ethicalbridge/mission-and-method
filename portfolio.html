@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Portfolio | Method into Impact</title>
-<meta name="description" content="Four mission-driven platforms built end-to-end: Ethical Bridge, Handova, GrantHaven and Julimapea. Strategy, brand, web and systems from the same hand.">
+<meta name="description" content="Four mission-driven platforms built end-to-end: Ethical Bridge Hub, Handova's matching engine, GrantHaven's discovery backend, Julimapea's ethical map. Strategy, brand, platform and operations from one hand.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Method into Impact">
 <meta property="og:title" content="Portfolio | Method into Impact">
@@ -18,7 +18,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800;6..12,900&display=swap">
 <link rel="stylesheet" href="styles.css?v=consent-1">
 <link rel="stylesheet" href="mission.css?v=a11y-colors-1">
-<link rel="stylesheet" href="planning-system.css?v=port-v2">
+<link rel="stylesheet" href="planning-system.css?v=port-v3-editorial">
 </head>
 <body data-page="portfolio">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -26,84 +26,542 @@
 
 <main id="main">
 
-  <!-- Hero -->
-  <section class="sp-hero">
+  <!-- ============== Hero ============== -->
+  <section class="sp-hero pf-hero">
     <div class="container">
       <div class="eyebrow" data-i18n="portfolio.hero.eyebrow">Selected work</div>
       <h1 data-i18n="portfolio.hero.title">Four ventures, built end-to-end.</h1>
-      <p class="sp-lead" data-i18n="portfolio.hero.lead">Every service I offer was first sharpened on one of my own ventures. These are the four that are live (or launching), and the role I played in each.</p>
+      <p class="sp-lead" data-i18n="portfolio.hero.lead">Strategy, brand, platform, operations and outreach — every piece of each of these came out of the same hand. What's below is the actual work: the dashboards, the matching engines, the systems. Not the pitch-deck version.</p>
+      <nav class="pf-quicknav" aria-label="Jump to a project">
+        <a href="#eb" class="pf-quicknav-link pf-quicknav-eb"><span class="pf-quicknav-dot" aria-hidden="true"></span><span data-i18n="portfolio.quicknav.eb">Ethical Bridge</span></a>
+        <a href="#hd" class="pf-quicknav-link pf-quicknav-hd"><span class="pf-quicknav-dot" aria-hidden="true"></span><span data-i18n="portfolio.quicknav.hd">Handova</span></a>
+        <a href="#gh" class="pf-quicknav-link pf-quicknav-gh"><span class="pf-quicknav-dot" aria-hidden="true"></span><span data-i18n="portfolio.quicknav.gh">GrantHaven</span></a>
+        <a href="#jm" class="pf-quicknav-link pf-quicknav-jm"><span class="pf-quicknav-dot" aria-hidden="true"></span><span data-i18n="portfolio.quicknav.jm">Julimapea</span></a>
+        <a href="#also" class="pf-quicknav-link pf-quicknav-also"><span class="pf-quicknav-plus" aria-hidden="true">+</span><span data-i18n="portfolio.quicknav.also">CRM · Courses · More</span></a>
+      </nav>
     </div>
   </section>
 
-  <!-- Portfolio grid -->
-  <section class="hm-section">
+  <!-- ============== 01 · Ethical Bridge · featured ============== -->
+  <section class="pf-case pf-case--eb" id="eb" aria-labelledby="eb-title">
     <div class="container">
-      <div class="hm-port-grid">
-        <a class="hm-port-card hm-port-eb reveal" href="https://ethicalbridge.org" target="_blank" rel="noopener" aria-label="Ethical Bridge — visit site in a new tab" style="--delay:40ms">
-          <span class="hm-port-wedge" aria-hidden="true"></span>
-          <span class="hm-port-watermark" aria-hidden="true">01</span>
-          <div class="hm-port-head">
-            <span class="hm-port-tag" data-i18n="portfolio.eb.tag">The parent organisation</span>
-            <span class="hm-port-num" aria-hidden="true">01 / 04</span>
-          </div>
-          <div class="hm-port-mono" aria-hidden="true">EB</div>
-          <h3>Ethical Bridge</h3>
-          <p data-i18n="portfolio.eb.body">An NGO-support platform that connects small organisations with the resources they can't justify hiring for in-house. Built the 2026&ndash;29 strategy, MEAL framework, brand manual, comms guidelines, the website and the CRM behind global outreach.</p>
-          <div class="hm-port-foot">
-            <span class="hm-port-link" data-i18n="portfolio.visit">Visit site</span>
-            <span class="hm-port-url" aria-hidden="true">ethicalbridge.org</span>
-          </div>
+
+      <header class="pf-case-head reveal">
+        <div class="pf-case-head-left">
+          <span class="pf-case-num" aria-hidden="true">01 / 04</span>
+          <span class="pf-case-tag" data-i18n="portfolio.eb.tag">The parent organisation · live</span>
+        </div>
+        <a class="pf-case-live" href="https://ethicalbridge.org" target="_blank" rel="noopener" aria-label="Open ethicalbridge.org in a new tab">
+          <span data-i18n="portfolio.eb.live">Visit ethicalbridge.org</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
         </a>
-        <a class="hm-port-card hm-port-hd reveal" href="https://handova.org" target="_blank" rel="noopener" aria-label="Handova — visit site in a new tab" style="--delay:80ms">
-          <span class="hm-port-wedge" aria-hidden="true"></span>
-          <span class="hm-port-watermark" aria-hidden="true">02</span>
-          <div class="hm-port-head">
-            <span class="hm-port-tag" data-i18n="portfolio.hd.tag">A matching platform</span>
-            <span class="hm-port-num" aria-hidden="true">02 / 04</span>
+      </header>
+
+      <div class="pf-case-intro reveal" style="--delay:40ms">
+        <h2 class="pf-case-title" id="eb-title" data-i18n="portfolio.eb.title">Ethical Bridge</h2>
+        <p class="pf-case-lead" data-i18n="portfolio.eb.lead">A support platform for small NGOs that can't justify hiring the strategy, MEAL and comms roles they need. Built the whole thing &mdash; the 2026&ndash;29 strategy, the MEAL framework, the brand, the website, the outreach CRM, and the internal dashboard the team runs the day from.</p>
+        <ul class="pf-built" aria-label="What was built for Ethical Bridge">
+          <li><b data-i18n="portfolio.eb.built.strategy.k">Strategy 2026&ndash;29</b> <span data-i18n="portfolio.eb.built.strategy.v">+ theory of change, pathway and KPIs</span></li>
+          <li><b data-i18n="portfolio.eb.built.meal.k">MEAL framework</b> <span data-i18n="portfolio.eb.built.meal.v">with indicators the board can sign off</span></li>
+          <li><b data-i18n="portfolio.eb.built.brand.k">Brand manual + comms</b> <span data-i18n="portfolio.eb.built.brand.v">voice, visual system, style guide</span></li>
+          <li><b data-i18n="portfolio.eb.built.web.k">ethicalbridge.org</b> <span data-i18n="portfolio.eb.built.web.v">bilingual, accessible, analytics-wired</span></li>
+          <li><b data-i18n="portfolio.eb.built.crm.k">Outreach CRM</b> <span data-i18n="portfolio.eb.built.crm.v">tracks contact by country and continent</span></li>
+          <li><b data-i18n="portfolio.eb.built.hub.k">Ethical Bridge Hub</b> <span data-i18n="portfolio.eb.built.hub.v">the internal control centre, built in-house</span></li>
+        </ul>
+      </div>
+
+      <!-- SHOWCASE: Ethical Bridge Hub dashboard (HTML/CSS mock).
+           Later swap the entire .pf-hub block for <img src="assets/portfolio/eb-hub.svg" alt="Ethical Bridge Hub dashboard"> once a real screenshot exists. -->
+      <figure class="pf-showcase pf-showcase--hero reveal" style="--delay:80ms">
+        <figcaption class="pf-showcase-cap">
+          <b data-i18n="portfolio.eb.show1.label">The Hub</b>
+          <span data-i18n="portfolio.eb.show1.sub">Internal control centre &mdash; what the team opens first every morning.</span>
+        </figcaption>
+        <div class="pf-browser pf-browser--eb" aria-hidden="true">
+          <div class="pf-browser-chrome">
+            <span class="pf-dot pf-dot-r"></span><span class="pf-dot pf-dot-y"></span><span class="pf-dot pf-dot-g"></span>
+            <span class="pf-url">hub.ethicalbridge.org / overview</span>
           </div>
-          <div class="hm-port-mono" aria-hidden="true">HD</div>
-          <h3>Handova</h3>
-          <p data-i18n="portfolio.hd.body">Small NGOs need targeted expertise; most volunteer platforms serve them generic matches. Built the two-sided platform, brand and operations behind real pairings for HOPES (Afghanistan), Asri (Indonesia) and Hands With Heart (Sierra Leone).</p>
-          <div class="hm-port-foot">
-            <span class="hm-port-link" data-i18n="portfolio.visit">Visit site</span>
-            <span class="hm-port-url" aria-hidden="true">handova.org</span>
+          <div class="pf-hub">
+            <aside class="pf-hub-side">
+              <div class="pf-hub-logo">EB<span>Hub</span></div>
+              <ul>
+                <li class="is-active"><span class="pf-hub-ic"></span>Overview</li>
+                <li><span class="pf-hub-ic"></span>Organisations</li>
+                <li><span class="pf-hub-ic"></span>Outreach</li>
+                <li><span class="pf-hub-ic"></span>MEAL</li>
+                <li><span class="pf-hub-ic"></span>Content</li>
+                <li><span class="pf-hub-ic"></span>Partners</li>
+                <li><span class="pf-hub-ic"></span>Settings</li>
+              </ul>
+            </aside>
+            <div class="pf-hub-main">
+              <div class="pf-hub-topbar">
+                <div>
+                  <div class="pf-hub-crumb">Dashboard &rsaquo; Overview</div>
+                  <div class="pf-hub-h">Good morning, Julieta</div>
+                </div>
+                <div class="pf-hub-avatar">JC</div>
+              </div>
+              <div class="pf-hub-kpis">
+                <div class="pf-kpi">
+                  <span class="pf-kpi-k">Organisations supported</span>
+                  <span class="pf-kpi-v">42</span>
+                  <span class="pf-kpi-d pf-up">+6 this month</span>
+                </div>
+                <div class="pf-kpi">
+                  <span class="pf-kpi-k">Outreach sent</span>
+                  <span class="pf-kpi-v">1,248</span>
+                  <span class="pf-kpi-d pf-up">+184 this week</span>
+                </div>
+                <div class="pf-kpi">
+                  <span class="pf-kpi-k">Reply rate</span>
+                  <span class="pf-kpi-v">23%</span>
+                  <span class="pf-kpi-d pf-up">+2.1 pts</span>
+                </div>
+                <div class="pf-kpi">
+                  <span class="pf-kpi-k">MEAL coverage</span>
+                  <span class="pf-kpi-v">78%</span>
+                  <span class="pf-kpi-d">Strategy 2026&ndash;29</span>
+                </div>
+              </div>
+              <div class="pf-hub-two">
+                <div class="pf-hub-chart">
+                  <div class="pf-hub-chart-head">
+                    <b>Outreach by continent</b>
+                    <small>Last 90 days</small>
+                  </div>
+                  <div class="pf-bars">
+                    <div class="pf-bar"><span style="height:88%"></span><small>AF</small></div>
+                    <div class="pf-bar"><span style="height:62%"></span><small>AS</small></div>
+                    <div class="pf-bar"><span style="height:45%"></span><small>EU</small></div>
+                    <div class="pf-bar"><span style="height:72%"></span><small>SA</small></div>
+                    <div class="pf-bar"><span style="height:35%"></span><small>NA</small></div>
+                    <div class="pf-bar"><span style="height:28%"></span><small>OC</small></div>
+                  </div>
+                </div>
+                <div class="pf-hub-queue">
+                  <div class="pf-hub-chart-head">
+                    <b>Today's queue</b>
+                    <small>6 tasks</small>
+                  </div>
+                  <ul>
+                    <li><i class="pf-do pf-do-now"></i>Review HOPES brief <em>12m</em></li>
+                    <li><i class="pf-do"></i>Approve Asri comms pack <em>8m</em></li>
+                    <li><i class="pf-do"></i>Send outreach batch · LATAM <em>20m</em></li>
+                    <li><i class="pf-do pf-do-done"></i>Publish MEAL Q4 report</li>
+                    <li><i class="pf-do pf-do-done"></i>Update partner CRM</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
           </div>
+        </div>
+      </figure>
+
+      <div class="pf-ancillary">
+        <figure class="pf-anci pf-anci--meal reveal" style="--delay:120ms">
+          <figcaption class="pf-showcase-cap">
+            <b data-i18n="portfolio.eb.show2.label">MEAL framework</b>
+            <span data-i18n="portfolio.eb.show2.sub">Inputs to impact, five steps. The chain the board signs off on.</span>
+          </figcaption>
+          <div class="pf-meal" aria-hidden="true">
+            <div class="pf-meal-step"><span>01</span><b>Inputs</b><small>Funding, team, tools</small></div>
+            <div class="pf-meal-arr">&rarr;</div>
+            <div class="pf-meal-step"><span>02</span><b>Activities</b><small>Strategy, MEAL, comms</small></div>
+            <div class="pf-meal-arr">&rarr;</div>
+            <div class="pf-meal-step"><span>03</span><b>Outputs</b><small>Deliverables shipped</small></div>
+            <div class="pf-meal-arr">&rarr;</div>
+            <div class="pf-meal-step"><span>04</span><b>Outcomes</b><small>Capacity gained</small></div>
+            <div class="pf-meal-arr">&rarr;</div>
+            <div class="pf-meal-step pf-meal-impact"><span>05</span><b>Impact</b><small>Lives changed</small></div>
+          </div>
+        </figure>
+        <figure class="pf-anci pf-anci--brand reveal" style="--delay:160ms">
+          <figcaption class="pf-showcase-cap">
+            <b data-i18n="portfolio.eb.show3.label">Brand system</b>
+            <span data-i18n="portfolio.eb.show3.sub">Palette, type, mark &mdash; from brand manual v2.</span>
+          </figcaption>
+          <div class="pf-brand" aria-hidden="true">
+            <div class="pf-brand-mark">
+              <svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="M8 34 C14 20, 34 20, 40 34" stroke="#fffaf3" stroke-width="3.5" fill="none" stroke-linecap="round"/><circle cx="24" cy="26" r="3" fill="#f8ca68"/></svg>
+              <div>
+                <b>Ethical Bridge</b>
+                <small>Where small NGOs find what they're missing</small>
+              </div>
+            </div>
+            <div class="pf-brand-palette">
+              <span style="background:#16746e" title="Teal"></span>
+              <span style="background:#123c48" title="Deep"></span>
+              <span style="background:#c04a28" title="Coral"></span>
+              <span style="background:#f8ca68" title="Sun"></span>
+              <span style="background:#d8eee2" title="Mint"></span>
+              <span style="background:#fffaf3;border:1px solid #d8dfd9" title="Cream"></span>
+            </div>
+            <div class="pf-brand-type">
+              <div class="pf-brand-serif">DM Serif Display</div>
+              <div class="pf-brand-sans">Nunito Sans · Display &middot; Body &middot; UI</div>
+            </div>
+          </div>
+        </figure>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============== 02 · Handova · featured ============== -->
+  <section class="pf-case pf-case--hd pf-case-alt" id="hd" aria-labelledby="hd-title">
+    <div class="container">
+
+      <header class="pf-case-head reveal">
+        <div class="pf-case-head-left">
+          <span class="pf-case-num" aria-hidden="true">02 / 04</span>
+          <span class="pf-case-tag" data-i18n="portfolio.hd.tag">Two-sided matching platform · live</span>
+        </div>
+        <a class="pf-case-live" href="https://handova.org" target="_blank" rel="noopener" aria-label="Open handova.org in a new tab">
+          <span data-i18n="portfolio.hd.live">Visit handova.org</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
         </a>
-        <a class="hm-port-card hm-port-gh reveal" href="https://granthaven.org" target="_blank" rel="noopener" aria-label="GrantHaven — visit site in a new tab" style="--delay:120ms">
-          <span class="hm-port-wedge" aria-hidden="true"></span>
-          <span class="hm-port-watermark" aria-hidden="true">03</span>
-          <div class="hm-port-head">
-            <span class="hm-port-tag" data-i18n="portfolio.gh.tag">In build &middot; funding for NGOs</span>
-            <span class="hm-port-num" aria-hidden="true">03 / 04</span>
+      </header>
+
+      <div class="pf-case-intro reveal" style="--delay:40ms">
+        <h2 class="pf-case-title" id="hd-title" data-i18n="portfolio.hd.title">Handova</h2>
+        <p class="pf-case-lead" data-i18n="portfolio.hd.lead">Small NGOs need targeted expertise &mdash; a lawyer for one brief, a donor deck for one pitch &mdash; and most volunteer platforms serve them generic matches. Built the two-sided platform end-to-end: the matching engine (the server-side logic that is the real bottleneck of the product), the brand, the website and the operations behind real pairings.</p>
+        <ul class="pf-built" aria-label="What was built for Handova">
+          <li><b data-i18n="portfolio.hd.built.engine.k">Matching engine</b> <span data-i18n="portfolio.hd.built.engine.v">server-side logic that pairs needs with experts</span></li>
+          <li><b data-i18n="portfolio.hd.built.web.k">handova.org</b> <span data-i18n="portfolio.hd.built.web.v">bilingual two-sided platform, both intake flows</span></li>
+          <li><b data-i18n="portfolio.hd.built.brand.k">Brand &amp; positioning</b> <span data-i18n="portfolio.hd.built.brand.v">name, mark, voice</span></li>
+          <li><b data-i18n="portfolio.hd.built.ops.k">Operations</b> <span data-i18n="portfolio.hd.built.ops.v">intake, vetting, pairing, follow-up</span></li>
+        </ul>
+      </div>
+
+      <figure class="pf-showcase pf-showcase--hero reveal" style="--delay:80ms">
+        <figcaption class="pf-showcase-cap">
+          <b data-i18n="portfolio.hd.show1.label">The matching engine</b>
+          <span data-i18n="portfolio.hd.show1.sub">What a needs-to-offers pairing looks like inside the admin.</span>
+        </figcaption>
+        <div class="pf-browser pf-browser--hd" aria-hidden="true">
+          <div class="pf-browser-chrome">
+            <span class="pf-dot pf-dot-r"></span><span class="pf-dot pf-dot-y"></span><span class="pf-dot pf-dot-g"></span>
+            <span class="pf-url">handova.org / admin / queue</span>
           </div>
-          <div class="hm-port-mono" aria-hidden="true">GH</div>
-          <h3>GrantHaven</h3>
-          <p data-i18n="portfolio.gh.body">Finding the right grant is a full-time job for an NGO that can't afford one. Building the discovery engine, the multilingual UX and the positioning that gets it in front of the small-and-medium organisations it's for.</p>
-          <div class="hm-port-foot">
-            <span class="hm-port-link" data-i18n="portfolio.visit">Visit site</span>
-            <span class="hm-port-url" aria-hidden="true">granthaven.org</span>
+          <div class="pf-match">
+            <div class="pf-match-col">
+              <div class="pf-match-hd">Needs in queue <em>3</em></div>
+              <article class="pf-match-card">
+                <header><span class="pf-match-flag">AF</span><b>HOPES</b></header>
+                <p>Legal brief &mdash; asylum pathways, EU reception</p>
+                <footer><span>Afghanistan</span><span>Urgent</span></footer>
+              </article>
+              <article class="pf-match-card">
+                <header><span class="pf-match-flag">ID</span><b>Asri</b></header>
+                <p>Donor deck &mdash; marine conservation funding</p>
+                <footer><span>Indonesia</span><span>2 weeks</span></footer>
+              </article>
+              <article class="pf-match-card">
+                <header><span class="pf-match-flag">SL</span><b>Hands With Heart</b></header>
+                <p>MEAL template &mdash; quarterly impact reporting</p>
+                <footer><span>Sierra Leone</span><span>Ongoing</span></footer>
+              </article>
+            </div>
+            <div class="pf-match-mid" aria-hidden="true">
+              <svg viewBox="0 0 120 240" preserveAspectRatio="none" class="pf-match-lines">
+                <path d="M0,36 C60,36 60,36 120,36" stroke="#c04a28" stroke-width="1.8" fill="none" stroke-dasharray="4 4"/>
+                <path d="M0,116 C60,116 60,116 120,116" stroke="#c04a28" stroke-width="1.8" fill="none" stroke-dasharray="4 4"/>
+                <path d="M0,196 C60,196 60,196 120,196" stroke="#c04a28" stroke-width="1.8" fill="none" stroke-dasharray="4 4"/>
+              </svg>
+              <div class="pf-match-score" style="top:11%">92<small>%</small></div>
+              <div class="pf-match-score" style="top:44%">88<small>%</small></div>
+              <div class="pf-match-score" style="top:78%">95<small>%</small></div>
+            </div>
+            <div class="pf-match-col pf-match-col--r">
+              <div class="pf-match-hd">Experts available <em>58</em></div>
+              <article class="pf-match-card pf-match-card--offer">
+                <header><span class="pf-match-flag pf-match-flag--off">BE</span><b>Asylum lawyer</b></header>
+                <p>12 yrs · EU asylum law, Dublin III</p>
+                <footer><span>Pro-bono</span><span>&le; 10h / mo</span></footer>
+              </article>
+              <article class="pf-match-card pf-match-card--offer">
+                <header><span class="pf-match-flag pf-match-flag--off">DK</span><b>Fundraising lead</b></header>
+                <p>7 yrs · marine &amp; climate decks</p>
+                <footer><span>Pro-bono</span><span>&le; 6h / mo</span></footer>
+              </article>
+              <article class="pf-match-card pf-match-card--offer">
+                <header><span class="pf-match-flag pf-match-flag--off">AR</span><b>M&amp;E consultant</b></header>
+                <p>9 yrs · frontline NGOs, WASH, child protection</p>
+                <footer><span>Pro-bono</span><span>&le; 8h / mo</span></footer>
+              </article>
+            </div>
           </div>
-        </a>
-        <a class="hm-port-card hm-port-jm reveal" href="https://julimapea.com" target="_blank" rel="noopener" aria-label="Julimapea — visit site in a new tab" style="--delay:160ms">
-          <span class="hm-port-wedge" aria-hidden="true"></span>
-          <span class="hm-port-watermark" aria-hidden="true">04</span>
-          <div class="hm-port-head">
-            <span class="hm-port-tag" data-i18n="portfolio.jm.tag">An ethical travel map</span>
-            <span class="hm-port-num" aria-hidden="true">04 / 04</span>
+        </div>
+      </figure>
+
+      <div class="pf-ancillary">
+        <figure class="pf-anci pf-anci--bot reveal" style="--delay:120ms">
+          <figcaption class="pf-showcase-cap">
+            <b data-i18n="portfolio.hd.show2.label">The bottleneck</b>
+            <span data-i18n="portfolio.hd.show2.sub">Many needs in, few matches out &mdash; where the real work is.</span>
+          </figcaption>
+          <div class="pf-bot" aria-hidden="true">
+            <div class="pf-bot-in">
+              <b>180</b>
+              <small>Needs intake / month</small>
+            </div>
+            <div class="pf-bot-neck">
+              <svg viewBox="0 0 160 120" width="100%" height="100%" aria-hidden="true">
+                <path d="M0,10 L70,50 L70,70 L0,110" fill="rgba(192,74,40,.12)"/>
+                <path d="M160,10 L90,50 L90,70 L160,110" fill="rgba(192,74,40,.12)"/>
+                <circle cx="80" cy="60" r="18" fill="#c04a28"/>
+                <g stroke="#fff" stroke-width="2" stroke-linecap="round">
+                  <path d="M80 48 L80 44"/>
+                  <path d="M80 76 L80 72"/>
+                  <path d="M68 60 L64 60"/>
+                  <path d="M96 60 L92 60"/>
+                  <path d="M71 51 L68 48"/>
+                  <path d="M89 69 L92 72"/>
+                  <path d="M89 51 L92 48"/>
+                  <path d="M71 69 L68 72"/>
+                </g>
+              </svg>
+              <span class="pf-bot-lbl">Matching engine</span>
+            </div>
+            <div class="pf-bot-out">
+              <b>28</b>
+              <small>Quality pairings / month</small>
+            </div>
           </div>
-          <div class="hm-port-mono" aria-hidden="true">JM</div>
-          <h3>Julimapea</h3>
-          <p data-i18n="portfolio.jm.body">Most travel maps rank for cheap and photogenic. Built an ethical alternative &mdash; a curated map of places that treat people, animals and the environment well &mdash; with its own positioning, business model, brand and platform.</p>
-          <div class="hm-port-foot">
-            <span class="hm-port-link" data-i18n="portfolio.visit">Visit site</span>
-            <span class="hm-port-url" aria-hidden="true">julimapea.com</span>
+        </figure>
+        <figure class="pf-anci pf-anci--pair reveal" style="--delay:160ms">
+          <figcaption class="pf-showcase-cap">
+            <b data-i18n="portfolio.hd.show3.label">Real pairings</b>
+            <span data-i18n="portfolio.hd.show3.sub">Three NGOs, three fields, three continents.</span>
+          </figcaption>
+          <div class="pf-pairs" aria-hidden="true">
+            <article>
+              <header><span class="pf-pairs-flag">AF</span><b>HOPES</b></header>
+              <p>Afghanistan &middot; asylum &amp; refugee legal support</p>
+            </article>
+            <article>
+              <header><span class="pf-pairs-flag">ID</span><b>Asri</b></header>
+              <p>Indonesia &middot; community-based marine conservation</p>
+            </article>
+            <article>
+              <header><span class="pf-pairs-flag">SL</span><b>Hands With Heart</b></header>
+              <p>Sierra Leone &middot; women &amp; children in rural areas</p>
+            </article>
           </div>
-        </a>
+        </figure>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============== 03+04 · In build dual ============== -->
+  <section class="pf-dual" aria-labelledby="dual-title">
+    <div class="container">
+      <header class="pf-dual-head reveal">
+        <div class="eyebrow" data-i18n="portfolio.dual.eyebrow">What's launching next</div>
+        <h2 id="dual-title" data-i18n="portfolio.dual.title">Two in the oven.</h2>
+        <p data-i18n="portfolio.dual.lead">Both initiatives of Ethical Bridge, both in active build. The platforms are drafted, the positioning is set, the first users are lined up.</p>
+      </header>
+
+      <div class="pf-dual-grid">
+
+        <!-- 03 · GrantHaven -->
+        <article class="pf-case pf-case--gh pf-mini" id="gh" aria-labelledby="gh-title">
+          <header class="pf-mini-head">
+            <div>
+              <span class="pf-case-num" aria-hidden="true">03 / 04</span>
+              <span class="pf-case-tag" data-i18n="portfolio.gh.tag">In build &middot; funding for NGOs</span>
+            </div>
+            <a class="pf-case-live" href="https://granthaven.org" target="_blank" rel="noopener" aria-label="Open granthaven.org in a new tab">
+              <span data-i18n="portfolio.gh.live">granthaven.org</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+            </a>
+          </header>
+          <h3 class="pf-mini-title" id="gh-title" data-i18n="portfolio.gh.title">GrantHaven</h3>
+          <p class="pf-mini-lead" data-i18n="portfolio.gh.lead">Finding the right grant is a full-time job for an NGO that can't afford one. Building the discovery engine, the multilingual UX and the positioning that puts it in front of the small-and-medium organisations it's for.</p>
+
+          <div class="pf-mini-mock pf-mini-mock--gh" aria-hidden="true">
+            <div class="pf-browser-chrome pf-browser-chrome--tight">
+              <span class="pf-dot pf-dot-r"></span><span class="pf-dot pf-dot-y"></span><span class="pf-dot pf-dot-g"></span>
+              <span class="pf-url">granthaven.org / discover</span>
+            </div>
+            <div class="pf-gh">
+              <aside class="pf-gh-filter">
+                <div class="pf-gh-flbl">Region</div>
+                <div class="pf-gh-chip is-on">Sub-Saharan Africa</div>
+                <div class="pf-gh-chip">LATAM</div>
+                <div class="pf-gh-chip">South Asia</div>
+                <div class="pf-gh-flbl">Sector</div>
+                <div class="pf-gh-chip is-on">Education</div>
+                <div class="pf-gh-chip">WASH</div>
+                <div class="pf-gh-flbl">Amount</div>
+                <div class="pf-gh-slider"><span></span><i></i></div>
+                <div class="pf-gh-range">10k &ndash; 150k EUR</div>
+              </aside>
+              <div class="pf-gh-results">
+                <div class="pf-gh-count"><b>38</b> grants match</div>
+                <article class="pf-gh-grant">
+                  <header><b>Girls' education, West Africa</b><span>120k</span></header>
+                  <p>Rolling · 3-year programme funding</p>
+                  <footer><em>Open</em><span>DK</span><span>FR</span></footer>
+                </article>
+                <article class="pf-gh-grant">
+                  <header><b>Climate resilience, SSA</b><span>45k</span></header>
+                  <p>Deadline 14 Mar · 18-month pilot</p>
+                  <footer><em>Open</em><span>EU</span></footer>
+                </article>
+                <article class="pf-gh-grant">
+                  <header><b>Rural literacy innovation</b><span>75k</span></header>
+                  <p>Deadline 2 May · 24-month implementation</p>
+                  <footer><em>Open</em><span>UK</span><span>NO</span></footer>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <ul class="pf-mini-tags" aria-label="What's built for GrantHaven">
+            <li data-i18n="portfolio.gh.tags.discovery">Discovery backend</li>
+            <li data-i18n="portfolio.gh.tags.filters">Filter UX</li>
+            <li data-i18n="portfolio.gh.tags.i18n">Multilingual</li>
+            <li data-i18n="portfolio.gh.tags.pos">Positioning</li>
+          </ul>
+        </article>
+
+        <!-- 04 · Julimapea -->
+        <article class="pf-case pf-case--jm pf-mini" id="jm" aria-labelledby="jm-title">
+          <header class="pf-mini-head">
+            <div>
+              <span class="pf-case-num" aria-hidden="true">04 / 04</span>
+              <span class="pf-case-tag" data-i18n="portfolio.jm.tag">Live &middot; an ethical travel map</span>
+            </div>
+            <a class="pf-case-live" href="https://julimapea.com" target="_blank" rel="noopener" aria-label="Open julimapea.com in a new tab">
+              <span data-i18n="portfolio.jm.live">julimapea.com</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+            </a>
+          </header>
+          <h3 class="pf-mini-title" id="jm-title" data-i18n="portfolio.jm.title">Julimapea</h3>
+          <p class="pf-mini-lead" data-i18n="portfolio.jm.lead">Most travel maps rank for cheap and photogenic. Built an ethical alternative &mdash; a curated map of places that treat people, animals and the environment well &mdash; with its own positioning, business model, brand and platform.</p>
+
+          <div class="pf-mini-mock pf-mini-mock--jm" aria-hidden="true">
+            <div class="pf-browser-chrome pf-browser-chrome--tight">
+              <span class="pf-dot pf-dot-r"></span><span class="pf-dot pf-dot-y"></span><span class="pf-dot pf-dot-g"></span>
+              <span class="pf-url">julimapea.com / map</span>
+            </div>
+            <div class="pf-jm">
+              <div class="pf-jm-map">
+                <svg viewBox="0 0 480 280" width="100%" height="100%" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+                  <defs>
+                    <linearGradient id="jmsea" x1="0" x2="0" y1="0" y2="1">
+                      <stop offset="0" stop-color="#eef3ec"/>
+                      <stop offset="1" stop-color="#e3ece2"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="480" height="280" fill="url(#jmsea)"/>
+                  <!-- rough continent blobs -->
+                  <path d="M60,70 Q90,40 150,55 Q200,70 210,110 Q220,160 180,180 Q130,195 95,180 Q60,165 55,120 Z" fill="#dce3d6"/>
+                  <path d="M240,55 Q320,40 370,80 Q420,120 400,170 Q370,200 310,195 Q260,185 240,150 Z" fill="#dce3d6"/>
+                  <path d="M270,210 Q310,215 340,240 Q320,260 290,255 Q265,250 270,230 Z" fill="#dce3d6"/>
+                  <path d="M405,210 Q440,220 440,250 Q420,265 400,255 Z" fill="#dce3d6"/>
+                  <!-- grid lines -->
+                  <g stroke="#cad3c6" stroke-width=".5" opacity=".5">
+                    <path d="M0,70 L480,70"/><path d="M0,140 L480,140"/><path d="M0,210 L480,210"/>
+                    <path d="M120,0 L120,280"/><path d="M240,0 L240,280"/><path d="M360,0 L360,280"/>
+                  </g>
+                </svg>
+                <span class="pf-jm-pin" style="left:22%;top:34%"><i></i>Lisbon</span>
+                <span class="pf-jm-pin" style="left:52%;top:26%"><i></i>Copenhagen</span>
+                <span class="pf-jm-pin" style="left:68%;top:62%"><i></i>Ubud</span>
+                <span class="pf-jm-pin" style="left:38%;top:78%"><i></i>Fogo</span>
+                <span class="pf-jm-pin pf-jm-pin--me" style="left:58%;top:48%"><i></i>Málaga</span>
+              </div>
+              <div class="pf-jm-legend">
+                <span><i class="pf-jm-sw pf-jm-sw-1"></i>Eco-lodge</span>
+                <span><i class="pf-jm-sw pf-jm-sw-2"></i>Animal sanctuary</span>
+                <span><i class="pf-jm-sw pf-jm-sw-3"></i>Fair-trade café</span>
+                <span><i class="pf-jm-sw pf-jm-sw-4"></i>Local guide</span>
+              </div>
+            </div>
+          </div>
+
+          <ul class="pf-mini-tags" aria-label="What's built for Julimapea">
+            <li data-i18n="portfolio.jm.tags.map">Map platform</li>
+            <li data-i18n="portfolio.jm.tags.curation">Ethical curation</li>
+            <li data-i18n="portfolio.jm.tags.brand">Brand</li>
+            <li data-i18n="portfolio.jm.tags.model">Business model</li>
+          </ul>
+        </article>
+
       </div>
     </div>
   </section>
 
-  <!-- Final CTA -->
+  <!-- ============== Also built strip ============== -->
+  <section class="pf-also" id="also" aria-labelledby="also-title">
+    <div class="container">
+      <header class="pf-also-head reveal">
+        <div class="eyebrow" data-i18n="portfolio.also.eyebrow">Behind the scenes</div>
+        <h2 id="also-title" data-i18n="portfolio.also.title">Also built: the quiet pieces.</h2>
+        <p data-i18n="portfolio.also.lead">Projects you don't see on the homepages &mdash; the systems and content that make the visible ones run.</p>
+      </header>
+
+      <div class="pf-also-grid">
+
+        <article class="pf-also-card pf-also-card--crm reveal" style="--delay:40ms">
+          <div class="pf-also-tag" data-i18n="portfolio.also.crm.tag">Internal tool</div>
+          <h3 data-i18n="portfolio.also.crm.title">Ethical Bridge outreach CRM</h3>
+          <p data-i18n="portfolio.also.crm.body">Custom CRM that tracks every outreach email by country and continent &mdash; so no region goes dark and no contact is double-sent.</p>
+          <div class="pf-also-mock pf-also-mock--crm" aria-hidden="true">
+            <div class="pf-crm-row"><span class="pf-crm-flag">DK</span><b>Denmark</b><em>64 sent</em><i class="pf-crm-bar"><u style="width:72%"></u></i><span>15</span></div>
+            <div class="pf-crm-row"><span class="pf-crm-flag">AR</span><b>Argentina</b><em>42 sent</em><i class="pf-crm-bar"><u style="width:48%"></u></i><span>8</span></div>
+            <div class="pf-crm-row"><span class="pf-crm-flag">SL</span><b>Sierra Leone</b><em>31 sent</em><i class="pf-crm-bar"><u style="width:58%"></u></i><span>7</span></div>
+            <div class="pf-crm-row"><span class="pf-crm-flag">ID</span><b>Indonesia</b><em>28 sent</em><i class="pf-crm-bar"><u style="width:39%"></u></i><span>5</span></div>
+            <div class="pf-crm-row"><span class="pf-crm-flag">KE</span><b>Kenya</b><em>22 sent</em><i class="pf-crm-bar"><u style="width:31%"></u></i><span>3</span></div>
+          </div>
+        </article>
+
+        <article class="pf-also-card pf-also-card--course reveal" style="--delay:80ms">
+          <div class="pf-also-tag" data-i18n="portfolio.also.course.tag">Content &middot; being migrated</div>
+          <h3 data-i18n="portfolio.also.course.title">Entrepreneur course curriculum</h3>
+          <p data-i18n="portfolio.also.course.body">Ten-course curriculum with videos, scripts and workbooks. Archived from the old consultancy brand and being folded into Ethical Bridge in 2026.</p>
+          <div class="pf-also-mock pf-also-mock--course" aria-hidden="true">
+            <div class="pf-crs-row"><span class="pf-crs-n">01</span><b>Clarify</b><em>5 modules &middot; 42m</em><i class="pf-crs-play">&#9654;</i></div>
+            <div class="pf-crs-row"><span class="pf-crs-n">02</span><b>Organise</b><em>6 modules &middot; 55m</em><i class="pf-crs-play">&#9654;</i></div>
+            <div class="pf-crs-row"><span class="pf-crs-n">03</span><b>Prove &amp; show</b><em>5 modules &middot; 48m</em><i class="pf-crs-play">&#9654;</i></div>
+            <div class="pf-crs-row"><span class="pf-crs-n">04</span><b>Protect</b><em>4 modules &middot; 36m</em><i class="pf-crs-play">&#9654;</i></div>
+            <div class="pf-crs-row"><span class="pf-crs-n">05</span><b>Sustain &amp; run</b><em>6 modules &middot; 58m</em><i class="pf-crs-play">&#9654;</i></div>
+            <div class="pf-crs-more">+5 more courses &middot; 10 in total</div>
+          </div>
+        </article>
+
+        <article class="pf-also-card pf-also-card--design reveal" style="--delay:120ms">
+          <div class="pf-also-tag" data-i18n="portfolio.also.ds.tag">Design system</div>
+          <h3 data-i18n="portfolio.also.ds.title">Shared design language</h3>
+          <p data-i18n="portfolio.also.ds.body">One palette, one type pairing, one component logic &mdash; stretched across four brands so each stays distinct but the family reads as one.</p>
+          <div class="pf-also-mock pf-also-mock--design" aria-hidden="true">
+            <div class="pf-ds-row">
+              <span class="pf-ds-chip" style="--c:#16746e">EB &middot; teal</span>
+              <span class="pf-ds-chip" style="--c:#c04a28">HD &middot; coral</span>
+              <span class="pf-ds-chip" style="--c:#2e8056">GH &middot; green</span>
+              <span class="pf-ds-chip" style="--c:#c5881e">JM &middot; amber</span>
+            </div>
+            <div class="pf-ds-type">
+              <div class="pf-ds-serif">Aa &middot; DM Serif Display</div>
+              <div class="pf-ds-sans">Aa &middot; Nunito Sans</div>
+            </div>
+            <div class="pf-ds-grid">
+              <span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== Final CTA ============== -->
   <section class="hm-final">
     <div class="hm-final-shapes" aria-hidden="true">
       <span class="hm-shape hm-shape-f1"></span>
@@ -131,5 +589,49 @@
 <script type="module" src="i18n.js?v=hotfix-2"></script>
 <script src="app.js?v=open-pages-1"></script>
 <script src="home.js?v=home-redesign-4"></script>
+
+<!--
+  New i18n keys introduced on this page (to add to translations.js later):
+
+  portfolio.quicknav.eb / .hd / .gh / .jm / .also
+
+  portfolio.eb.live
+  portfolio.eb.built.strategy.k / .v
+  portfolio.eb.built.meal.k / .v
+  portfolio.eb.built.brand.k / .v
+  portfolio.eb.built.web.k / .v
+  portfolio.eb.built.crm.k / .v
+  portfolio.eb.built.hub.k / .v
+  portfolio.eb.show1.label / .sub
+  portfolio.eb.show2.label / .sub
+  portfolio.eb.show3.label / .sub
+
+  portfolio.hd.live
+  portfolio.hd.lead
+  portfolio.hd.built.engine.k / .v
+  portfolio.hd.built.web.k / .v
+  portfolio.hd.built.brand.k / .v
+  portfolio.hd.built.ops.k / .v
+  portfolio.hd.show1.label / .sub
+  portfolio.hd.show2.label / .sub
+  portfolio.hd.show3.label / .sub
+
+  portfolio.eb.title  (plain text "Ethical Bridge")
+  portfolio.eb.lead
+  portfolio.hd.title  (plain text "Handova")
+  portfolio.gh.title / .lead / .live / .tags.discovery / .tags.filters / .tags.i18n / .tags.pos
+  portfolio.jm.title / .lead / .live / .tags.map / .tags.curation / .tags.brand / .tags.model
+
+  portfolio.dual.eyebrow / .title / .lead
+
+  portfolio.also.eyebrow / .title / .lead
+  portfolio.also.crm.tag / .title / .body
+  portfolio.also.course.tag / .title / .body
+  portfolio.also.ds.tag / .title / .body
+
+  (existing: portfolio.hero.*, portfolio.eb.tag, portfolio.hd.tag, portfolio.gh.tag, portfolio.jm.tag,
+             portfolio.final.*)
+-->
+
 </body>
 </html>
