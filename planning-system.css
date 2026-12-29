@@ -193,13 +193,13 @@
 .hm-hero{position:relative;background:linear-gradient(160deg,var(--deep) 0%,#0d2a33 100%);color:#fff;padding:72px 0 76px;overflow:hidden;text-align:left}
 /* NOTE: .hm-hero-inner also carries .container, which sets the 1120px max-width and auto-margin.
    Do NOT override those — just make the block left-aligned. */
-.hm-hero-inner{position:relative;z-index:2;display:block}
+.hm-hero-inner{position:relative;z-index:2;display:block;max-width:min(1600px,calc(100vw - 80px));width:100%}
 .hm-hero .hm-eyebrow{color:var(--sun);font-size:12px;font-weight:900;letter-spacing:.22em;margin-bottom:22px;text-align:left}
-.hm-hero h1{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(46px,7vw,108px);line-height:1.02;letter-spacing:-.022em;margin:0 0 32px;max-width:none}
+.hm-hero h1{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(46px,7vw,108px);line-height:1.02;letter-spacing:-.022em;margin:0 0 32px;max-width:none;width:100%}
 .hm-hero h1 em{font-style:italic;color:var(--sun);background:linear-gradient(180deg,transparent 62%,rgba(248,202,104,.18) 62% 92%,transparent 92%);padding:0 .08em}
-.hm-lead{font-size:clamp(18px,1.9vw,26px);line-height:1.5;color:#d4e2e3;max-width:none;margin:0 0 40px}
-.hm-hero .hm-actions{justify-content:flex-start}
-.hm-hero .hm-hero-links{text-align:left}
+.hm-lead{font-size:clamp(18px,1.9vw,26px);line-height:1.5;color:#d4e2e3;max-width:none;width:100%;margin:0 0 40px}
+.hm-hero .hm-actions{justify-content:center}
+.hm-hero .hm-hero-links{text-align:center}
 .hm-facts{display:flex;gap:48px;flex-wrap:wrap;justify-content:center;margin:0 0 36px}
 .hm-facts div{display:flex;flex-direction:column;align-items:center;color:#a8bfc3;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
 .hm-facts b{display:block;font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:40px;color:#fff;line-height:1;margin-bottom:6px}
