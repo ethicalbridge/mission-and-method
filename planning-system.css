@@ -1023,3 +1023,74 @@
 .pf-placeholder-cta{display:inline-flex;align-items:center;gap:6px;margin-top:6px;font-size:12.5px;font-weight:800;color:#fff;letter-spacing:.02em;text-transform:uppercase;border-bottom:1.5px solid rgba(255,255,255,.4);padding-bottom:2px;align-self:flex-start;transition:border-color .2s ease}
 .pf-placeholder-cta:hover{border-color:#fff}
 @media(max-width:620px){.pf-mini-mock--placeholder .pf-placeholder{flex-direction:column;align-items:flex-start;padding:28px 24px}.pf-placeholder-mark{width:68px;height:68px;font-size:30px;border-radius:14px}}
+
+/* ==== GrantHaven v2 mock — based on real fundova.org source ==== */
+.pf-gh2{background:linear-gradient(160deg,#2b1d3d 0%,#3a2852 100%);color:#f6f3ec;padding:0;overflow:hidden}
+.pf-gh2-nav{display:flex;align-items:center;gap:14px;padding:12px 18px;border-bottom:1px solid rgba(255,255,255,.08);font-family:'Nunito Sans',system-ui,sans-serif}
+.pf-gh2-brand{display:flex;align-items:center;gap:7px;font-size:14px;font-weight:600;letter-spacing:-.02em;color:#f6f3ec}
+.pf-gh2-links{display:flex;align-items:center;gap:12px;margin-left:auto;font-size:10px;color:#d9cbe6}
+.pf-gh2-links em{font-style:normal;font-weight:600}
+.pf-gh2-lang{background:rgba(255,255,255,.1);padding:3px 8px;border-radius:999px;letter-spacing:.06em}
+.pf-gh2-hero{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;padding:22px 24px 26px;align-items:start}
+.pf-gh2-hero-copy{display:flex;flex-direction:column;gap:9px}
+.pf-gh2-eb{display:inline-flex;align-items:center;gap:7px;background:rgba(232,163,61,.14);border:1px solid rgba(232,163,61,.35);padding:4px 10px;border-radius:999px;font-size:10.5px;font-weight:600;color:#f3d08a;letter-spacing:.02em;align-self:flex-start}
+.pf-gh2-eb i{width:6px;height:6px;border-radius:50%;background:#e8a33d}
+.pf-gh2-eb b{font-weight:800;color:#f6e3b8}
+.pf-gh2-kicker{font-size:9.5px;font-weight:900;letter-spacing:.16em;color:#d9cbe6;text-transform:uppercase;margin-top:4px}
+.pf-gh2-head{font-family:'DM Serif Display','Newsreader',Georgia,serif;font-weight:500;font-size:28px;line-height:1.04;margin:0;color:#f6f3ec;letter-spacing:-.015em}
+.pf-gh2-head em{font-style:normal;color:#e8a33d;display:block}
+.pf-gh2-hero-copy p{margin:4px 0 0;font-size:12.5px;line-height:1.5;color:#d9cbe6;max-width:34ch}
+.pf-gh2-tiers{display:flex;gap:7px;margin-top:7px;flex-wrap:wrap}
+.pf-gh2-pill{display:inline-flex;align-items:center;font-size:9.5px;font-weight:800;letter-spacing:.06em;padding:4px 10px;border-radius:999px;text-transform:uppercase}
+.pf-gh2-pill--free{background:#e8a33d;color:#2b1d3d}
+.pf-gh2-pill--mem{background:rgba(255,255,255,.1);color:#f6f3ec;border:1px solid rgba(255,255,255,.2)}
+.pf-gh2-ctas{display:flex;gap:9px;margin-top:10px;flex-wrap:wrap}
+.pf-gh2-cta{display:inline-flex;align-items:center;padding:8px 14px;border-radius:999px;font-size:11.5px;font-weight:800;background:#e8a33d;color:#2b1d3d;letter-spacing:.01em}
+.pf-gh2-cta--ghost{background:transparent;color:#f6f3ec;border:1px solid rgba(255,255,255,.3)}
+.pf-gh2-hero-visual{display:flex;flex-direction:column;gap:8px;padding-top:4px}
+.pf-gh2-widget{background:#f6f3ec;color:#21162e;border-radius:12px;padding:12px 14px;box-shadow:0 10px 24px rgba(0,0,0,.25);display:flex;flex-direction:column;gap:5px}
+.pf-gh2-widget-eyebrow{font-size:8.5px;font-weight:900;letter-spacing:.14em;color:#8a5a12;text-transform:uppercase}
+.pf-gh2-widget b{font-family:'DM Serif Display','Newsreader',Georgia,serif;font-weight:500;font-size:13.5px;line-height:1.15;color:#21162e;letter-spacing:-.005em}
+.pf-gh2-widget-meta{display:flex;gap:10px;font-size:10px;font-weight:700;color:#5a3d7a}
+.pf-gh2-widget-meta span:first-child{color:#2b1d3d;font-weight:800}
+.pf-gh2-widget-gng{display:flex;align-items:center;gap:7px;padding-top:5px;border-top:1px solid #ece6f3}
+.pf-gh2-verdict{display:inline-flex;align-items:center;font-size:9px;font-weight:900;letter-spacing:.12em;padding:2px 7px;border-radius:999px}
+.pf-gh2-verdict--go{background:#dbe9d5;color:#2e5c47}
+.pf-gh2-verdict--maybe{background:#f5e6cf;color:#8a5a12}
+.pf-gh2-widget-gng em{font-style:normal;font-size:9.5px;color:#5a3d7a}
+.pf-gh2-widget--sm b{font-size:12.5px}
+@media(max-width:620px){.pf-gh2-hero{grid-template-columns:1fr;gap:16px;padding:18px 18px 22px}.pf-gh2-head{font-size:24px}}
+
+/* ==== Julimapea v3 mock — editorial journal with real brand palette ==== */
+.pf-jm3{background:#f5f0e6;color:#203b36;padding:0;font-family:'DM Sans','Nunito Sans',system-ui,sans-serif}
+.pf-jm3-nav{display:flex;align-items:center;gap:14px;padding:11px 18px;border-bottom:1px solid #c8bfae;font-size:10px;color:#4a5f58}
+.pf-jm3-nav b{font-family:'Playfair Display','DM Serif Display',Georgia,serif;font-weight:500;font-size:14px;color:#203b36;letter-spacing:-.01em;font-style:italic}
+.pf-jm3-nav em{font-style:normal;font-weight:600}
+.pf-jm3-lang{margin-left:auto;font-family:'DM Mono',ui-monospace,monospace;font-size:9.5px;letter-spacing:.08em;background:#203b36;color:#f5f0e6;padding:3px 8px;border-radius:999px}
+.pf-jm3-hero{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;padding:24px 26px 20px;align-items:center}
+.pf-jm3-copy{display:flex;flex-direction:column;gap:9px;position:relative}
+.pf-jm3-stamp{display:inline-block;background:#D96145;color:#fff8e9;padding:8px 10px;border-radius:4px;font-family:'DM Mono',ui-monospace,monospace;font-size:8.5px;font-weight:700;letter-spacing:.14em;line-height:1.2;text-transform:uppercase;align-self:flex-start;transform:rotate(-3deg);box-shadow:2px 2px 0 rgba(217,97,69,.25)}
+.pf-jm3-kicker{font-family:'DM Mono',ui-monospace,monospace;font-size:9.5px;font-weight:700;letter-spacing:.14em;color:#9e452f;text-transform:uppercase;margin-top:4px}
+.pf-jm3-head{font-family:'Playfair Display','DM Serif Display',Georgia,serif;font-weight:500;font-size:30px;line-height:1.02;margin:2px 0 0;color:#203b36;letter-spacing:-.01em}
+.pf-jm3-head em{font-style:italic;color:#9e452f}
+.pf-jm3-copy p{margin:4px 0 0;font-size:12.5px;line-height:1.55;color:#4a5f58;max-width:38ch}
+.pf-jm3-ctas{display:flex;align-items:center;gap:14px;margin-top:10px}
+.pf-jm3-btn{display:inline-flex;align-items:center;padding:8px 14px;background:#203b36;color:#f5f0e6;font-family:'DM Mono',ui-monospace,monospace;font-size:9.5px;font-weight:700;letter-spacing:.1em}
+.pf-jm3-link{font-family:'DM Mono',ui-monospace,monospace;font-size:9.5px;font-weight:700;letter-spacing:.1em;color:#203b36;border-bottom:1px solid #203b36;padding-bottom:3px}
+.pf-jm3-map{position:relative;height:220px;border-radius:4px;overflow:hidden;background:#d8e0da}
+.pf-jm3-map svg{display:block}
+.pf-jm3-pin{position:absolute;transform:translate(-50%,-100%)}
+.pf-jm3-pin i{display:block;width:12px;height:12px;background:#EFB84D;border:2px solid #fff8e9;border-radius:50%;box-shadow:0 2px 4px rgba(0,0,0,.25)}
+.pf-jm3-pin--lg i{width:16px;height:16px;background:#D96145}
+.pf-jm3-maplabel{position:absolute;bottom:10px;left:10px;background:#f5f0e6;color:#203b36;padding:5px 9px;font-family:'DM Mono',ui-monospace,monospace;font-size:8.5px;font-weight:700;letter-spacing:.06em}
+.pf-jm3-vision{display:flex;align-items:baseline;gap:16px;padding:16px 26px 8px;border-top:1px solid #c8bfae}
+.pf-jm3-vision-eyebrow{font-family:'DM Mono',ui-monospace,monospace;font-size:9px;font-weight:700;letter-spacing:.14em;color:#9e452f;text-transform:uppercase;white-space:nowrap}
+.pf-jm3-vision h6{font-family:'Playfair Display','DM Serif Display',Georgia,serif;font-weight:500;font-size:17px;line-height:1.08;margin:0;color:#203b36;letter-spacing:-.005em}
+.pf-jm3-vision h6 em{font-style:italic;color:#9e452f}
+.pf-jm3-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;padding:0 26px 22px}
+.pf-jm3-steps article{padding:12px 10px 4px;border-right:1px solid #e5e8df;display:flex;flex-direction:column;gap:3px}
+.pf-jm3-steps article:last-child{border-right:0}
+.pf-jm3-steps article span{font-family:'Playfair Display','DM Serif Display',Georgia,serif;font-weight:500;font-size:22px;color:#D96145;line-height:1}
+.pf-jm3-steps article small{font-family:'DM Mono',ui-monospace,monospace;font-size:8.5px;font-weight:700;letter-spacing:.14em;color:#9e452f;text-transform:uppercase;margin-top:3px}
+.pf-jm3-steps article b{font-family:'DM Sans','Nunito Sans',system-ui,sans-serif;font-size:11px;font-weight:600;color:#203b36;line-height:1.25}
+@media(max-width:620px){.pf-jm3-hero{grid-template-columns:1fr;gap:16px;padding:18px 18px 16px}.pf-jm3-head{font-size:26px}.pf-jm3-map{height:180px}.pf-jm3-steps{grid-template-columns:1fr 1fr;padding:0 18px 18px}.pf-jm3-steps article{border-right:0;border-bottom:1px solid #e5e8df;padding:10px 6px}}
