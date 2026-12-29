@@ -1,7 +1,7 @@
 /* Two audiences, one method: the home "Where are you starting from?" cards and the
    entrepreneurs.html / organisations.html pages. Tokens come from mission.css. */
 .aud-paths{padding:56px 0 40px;background:var(--cream,#fffaf3)}
-.aud-head{max-width:760px;margin:0 auto 28px;text-align:center}
+.aud-head{max-width:none;margin:0 0 32px;text-align:left}
 .aud-head h2,.aud-section h2{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(28px,4vw,42px);line-height:1.1;color:var(--ink,#102e3b);margin:6px 0 10px;letter-spacing:-.01em}
 .aud-head p,.aud-sub{color:var(--muted,#5d7079);font-size:17px;margin:0}
 .aud-eyebrow{color:var(--teal,#16746e);font-size:12px;font-weight:900;letter-spacing:.2em;text-transform:uppercase}
