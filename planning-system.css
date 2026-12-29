@@ -191,7 +191,9 @@
 
 /* =============== HERO =============== */
 .hm-hero{position:relative;background:linear-gradient(160deg,var(--deep) 0%,#0d2a33 100%);color:#fff;padding:72px 0 76px;overflow:hidden;text-align:left}
-.hm-hero-inner{position:relative;z-index:2;display:block;max-width:none;margin:0}
+/* NOTE: .hm-hero-inner also carries .container, which sets the 1120px max-width and auto-margin.
+   Do NOT override those — just make the block left-aligned. */
+.hm-hero-inner{position:relative;z-index:2;display:block}
 .hm-hero .hm-eyebrow{color:var(--sun);font-size:12px;font-weight:900;letter-spacing:.22em;margin-bottom:22px;text-align:left}
 .hm-hero h1{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(44px,5.6vw,72px);line-height:1.04;letter-spacing:-.018em;margin:0 0 28px;max-width:none}
 .hm-hero h1 em{font-style:italic;color:var(--sun);background:linear-gradient(180deg,transparent 62%,rgba(248,202,104,.18) 62% 92%,transparent 92%);padding:0 .08em}
@@ -605,24 +607,34 @@
 @media(max-width:960px){.hm-svc-grid{grid-template-columns:repeat(2,1fr);gap:16px}}
 @media(max-width:620px){.hm-svc-grid{grid-template-columns:1fr}}
 
-/* ================= Portfolio grid (home #portfolio) ================= */
-.hm-port-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:32px}
-.hm-port-card{display:grid;grid-template-columns:120px 1fr;gap:24px;align-items:stretch;background:#fff;border:1px solid var(--line,#d8dfd9);border-radius:16px;padding:0;overflow:hidden;text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s,border-color .2s}
-.hm-port-card:hover{transform:translateY(-3px);box-shadow:0 20px 50px rgba(10,22,28,.1);border-color:#c04a28}
-.hm-port-mark{display:flex;align-items:center;justify-content:center;padding:28px 16px;color:#fff;font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:46px;line-height:1;letter-spacing:.02em;text-align:center}
-.hm-port-mark span{display:block}
-.hm-port-body{padding:22px 24px 22px 4px;display:flex;flex-direction:column;gap:6px;color:#0a1419}
-.hm-port-tag{font-size:11px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:var(--teal,#16746e)}
-.hm-port-body h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:26px;line-height:1.1;margin:2px 0 6px;color:#0a1419;letter-spacing:-.005em}
-.hm-port-body p{margin:0 0 10px;font-size:15px;line-height:1.55;color:var(--muted,#546974)}
-.hm-port-link{margin-top:auto;font-size:13.5px;font-weight:800;color:#c04a28;letter-spacing:.01em}
-/* Per-project mark colours */
-.hm-port-eb .hm-port-mark{background:linear-gradient(155deg,#16746e,#0d3836)}
-.hm-port-hd .hm-port-mark{background:linear-gradient(155deg,#c04a28,#7a2b13)}
-.hm-port-gh .hm-port-mark{background:linear-gradient(155deg,#5b9b7f,#2e5c47)}
-.hm-port-jm .hm-port-mark{background:linear-gradient(155deg,#e8a74f,#b47418)}
-@media(max-width:960px){.hm-port-grid{grid-template-columns:1fr}}
-@media(max-width:520px){.hm-port-card{grid-template-columns:90px 1fr;gap:16px}.hm-port-mark{font-size:32px;padding:20px 10px}.hm-port-body{padding:18px 18px 18px 2px}.hm-port-body h3{font-size:22px}}
+/* ================= Portfolio grid (editorial case-study style) =================
+   Clean, magazine-style cards. No placeholder monogram blocks — the project
+   accent is a thin top border in the project's own brand colour, and the URL
+   is surfaced at the bottom as evidence (not just a "Visit site" link). */
+.hm-port-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-top:40px}
+.hm-port-card{position:relative;display:flex;flex-direction:column;background:var(--paper,#fff);border:1px solid var(--line,#d8dfd9);border-radius:18px;padding:36px 36px 28px;text-decoration:none;color:inherit;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;overflow:hidden}
+/* Thin top border that takes the project's own brand colour */
+.hm-port-card::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--port-accent,var(--coral,#c04a28));transition:height .25s ease}
+.hm-port-card:hover{transform:translateY(-4px);box-shadow:0 24px 60px rgba(10,22,28,.1);border-color:transparent}
+.hm-port-card:hover::before{height:6px}
+.hm-port-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:10px}
+.hm-port-tag{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--port-accent,var(--teal,#16746e))}
+.hm-port-tag::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--port-accent,var(--teal,#16746e))}
+.hm-port-num{font-family:'DM Serif Display',Georgia,serif;font-size:14px;color:var(--muted,#546974);letter-spacing:.08em}
+.hm-port-card h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(28px,2.6vw,36px);line-height:1.08;margin:0 0 14px;color:var(--ink,#102e3b);letter-spacing:-.01em}
+.hm-port-card p{margin:0 0 24px;font-size:15.5px;line-height:1.6;color:var(--muted,#546974);flex:1}
+.hm-port-foot{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:20px;border-top:1px solid var(--line,#d8dfd9)}
+.hm-port-link{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:800;color:var(--port-accent,var(--coral,#c04a28));letter-spacing:.01em}
+.hm-port-link::after{content:"→";transition:transform .25s ease}
+.hm-port-card:hover .hm-port-link::after{transform:translateX(4px)}
+.hm-port-url{font-size:13px;color:var(--muted,#546974);font-family:'DM Serif Display',Georgia,serif;font-style:italic}
+/* Per-project accent colours (used via --port-accent custom property) */
+.hm-port-eb{--port-accent:#16746e}
+.hm-port-hd{--port-accent:#c04a28}
+.hm-port-gh{--port-accent:#2e8056}
+.hm-port-jm{--port-accent:#c5881e}
+@media(max-width:960px){.hm-port-grid{grid-template-columns:1fr;gap:20px}.hm-port-card{padding:28px 26px 22px}}
+@media(max-width:520px){.hm-port-card{padding:26px 22px 20px}.hm-port-card h3{font-size:26px}.hm-port-foot{flex-wrap:wrap;gap:8px}}
 
 /* ================= Page hero (standalone subpages: Services, Portfolio, About) ================= */
 /* Full-width, left-aligned hero that uses the whole container width so titles

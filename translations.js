@@ -5,9 +5,9 @@ export const translations = {
   en: {
     // ===== Home / marketing shared =====
     "home.preview": "Independent consultancy · One practitioner, one point of contact · Based in Europe, works worldwide",
-    "home.hero.eyebrow": "Method into Impact · Build, strengthen and grow",
-    "home.hero.title": "Sound systems, structure and the parts you need to build or scale.",
-    "home.hero.lead": "Strategy, structure, brand, web and the systems that run the work — for founders starting from zero and organisations ready to grow. I built it for my own ventures (Ethical Bridge, Handova, GrantHaven, Julimapea); now I bring the same practice to yours.",
+    "home.hero.eyebrow": "Method into Impact · One practitioner, one point of contact",
+    "home.hero.title": "The full stack an impact venture needs — built by someone who has built her own.",
+    "home.hero.lead": "Strategy, structure, brand, web and the systems that run the work. One person, end-to-end, no multi-partner teams, no handoffs. I built it inside Ethical Bridge, Handova, GrantHaven and Julimapea; now I bring the same practice to yours.",
     "home.hero.cta_primary": "Start a conversation",
     "home.hero.or": "Or:",
     "home.hero.cta_services": "See what I bring",
@@ -947,9 +947,9 @@ export const translations = {
   es: {
     // ===== Inicio / marketing compartido =====
     "home.preview": "Consultoría independiente · Un único punto de contacto · Con sede en Europa, trabajando en todo el mundo",
-    "home.hero.eyebrow": "Method into Impact · Construye, fortalece y crece",
-    "home.hero.title": "Sistemas, estructura y las piezas que necesitas para construir o crecer.",
-    "home.hero.lead": "Estrategia, estructura, marca, web y los sistemas que hacen funcionar el trabajo, para quienes empiezan desde cero y para organizaciones listas para crecer. Lo construí para mis propios proyectos (Ethical Bridge, Handova, GrantHaven, Julimapea); ahora llevo esa misma práctica al tuyo.",
+    "home.hero.eyebrow": "Method into Impact · Una profesional, un único punto de contacto",
+    "home.hero.title": "Todo lo que un proyecto con impacto necesita, construido por alguien que ya construyó el suyo.",
+    "home.hero.lead": "Estrategia, estructura, marca, web y los sistemas que hacen funcionar el trabajo. Una persona, de principio a fin, sin equipos multi-partner ni traspasos. Lo construí dentro de Ethical Bridge, Handova, GrantHaven y Julimapea; ahora llevo esa misma práctica al tuyo.",
     "home.hero.cta_primary": "Iniciar una conversación",
     "home.hero.or": "O:",
     "home.hero.cta_services": "Ver lo que ofrezco",

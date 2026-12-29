@@ -372,10 +372,22 @@
 .wwj-form-success p { margin:0 0 8px; color:#1e3942; font-size:14px; }
 .wwj-form-success small { color:#546974; font-size:12px; }
 /* Path labels: big, colour-coded so "For entrepreneurs" / "For organisations" can't be missed */
-.wwj-path-a,.wwj-path-b{scroll-margin-top:90px}
-.wwj-path-a .wwj-sect-head .eyebrow,.wwj-path-b .wwj-sect-head .eyebrow{display:inline-block;font-size:clamp(17px,2.2vw,22px);letter-spacing:.12em;padding:10px 22px;border-radius:999px;margin-bottom:14px;line-height:1.2}
-.wwj-path-a .wwj-sect-head .eyebrow{background:#fdf0e9;color:#b44a26;border:2px solid #c04a28}
-.wwj-path-b .wwj-sect-head .eyebrow{background:#d8eee2;color:#0f5a55;border:2px solid #16746e}
+/* ===== Path A / Path B — treat each as a major new section =====
+   Visibly separated from the "Pick the path" chooser above, with a
+   large display label (PATH A / PATH B) above a smaller subtitle. */
+.wwj-path-a,.wwj-path-b{scroll-margin-top:90px;position:relative;padding:72px 0 56px !important;margin-top:48px}
+.wwj-path-a{border-top:10px solid #16746e;background:#fff !important}
+.wwj-path-b{border-top:10px solid #c04a28;background:#f6f1e5 !important}
+/* Section-marker pill in the top-right corner of the container for visual anchor */
+.wwj-path-a::before,.wwj-path-b::before{content:"";position:absolute;top:-10px;left:0;width:120px;height:10px;background:currentColor;opacity:.3}
+.wwj-path-a::before{color:#16746e}
+.wwj-path-b::before{color:#c04a28}
+/* Make PATH A / PATH B the dominant display label (serif, large) */
+.wwj-path-a .wwj-sect-head .eyebrow,.wwj-path-b .wwj-sect-head .eyebrow{display:block;font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(38px,5vw,58px);text-transform:none;letter-spacing:-.01em;line-height:1.05;padding:0;border:none;background:transparent;margin:0 0 10px}
+.wwj-path-a .wwj-sect-head .eyebrow{color:#16746e}
+.wwj-path-b .wwj-sect-head .eyebrow{color:#c04a28}
+/* The h2 below the big label becomes a slightly smaller subtitle */
+.wwj-path-a .wwj-sect-head h2,.wwj-path-b .wwj-sect-head h2{font-size:clamp(22px,2.6vw,32px);color:#06161c;font-weight:400;line-height:1.15;margin:0 0 16px}
 
 /* ===== Same look as the rest of the site (29 Oct) ===== */
 .wwj-sect-head .eyebrow,.wwj-path-b .wwj-sect-head .eyebrow,.wwj-path-pick-tag,.wwj-limits-grid .eyebrow{color:#16746e !important}
