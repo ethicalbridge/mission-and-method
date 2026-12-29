@@ -697,9 +697,9 @@
 .pf-quicknav-also:hover{background:var(--cream,#fffaf3);border-color:var(--ink,#102e3b)}
 
 /* Case study — featured section --------------------------------------- */
-.pf-case{padding:88px 0 96px;background:#fff;position:relative;scroll-margin-top:90px}
+.pf-case{padding:56px 0 56px;background:#fff;position:relative;scroll-margin-top:90px}
 .pf-case-alt{background:var(--cream,#fffaf3)}
-.pf-case-head{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding-bottom:22px;border-bottom:1px solid var(--line,#d8dfd9);margin-bottom:34px}
+.pf-case-head{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding-bottom:16px;border-bottom:1px solid var(--line,#d8dfd9);margin-bottom:24px}
 .pf-case-head-left{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .pf-case-num{font-family:'DM Serif Display',Georgia,serif;font-style:italic;font-size:20px;color:var(--pf-accent);letter-spacing:.02em;line-height:1}
 .pf-case-tag{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--ink,#102e3b);padding:6px 11px;border-radius:999px;background:var(--pf-accent-soft);border:1px solid color-mix(in oklab,var(--pf-accent) 25%,transparent)}
@@ -707,7 +707,7 @@
 .pf-case-live:hover{background:var(--pf-accent-dark);transform:translateY(-2px);box-shadow:0 10px 22px color-mix(in oklab,var(--pf-accent) 40%,transparent)}
 
 /* Case lead — two-column grid: narrative + "what I built" list */
-.pf-case-intro{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start;margin-bottom:48px}
+.pf-case-intro{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:start;margin-bottom:32px}
 .pf-case-title{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(44px,5.2vw,74px);line-height:1;letter-spacing:-.02em;color:var(--ink,#102e3b);margin:0 0 20px;max-width:none}
 .pf-case-lead{font-size:clamp(17px,1.55vw,20px);line-height:1.6;color:var(--muted,#546974);margin:0;max-width:none;grid-column:1;grid-row:2}
 .pf-case-intro .pf-case-title{grid-column:1;grid-row:1}
@@ -717,7 +717,8 @@
 .pf-built li b{color:var(--ink,#102e3b);font-size:15px;font-weight:900;letter-spacing:.005em}
 
 /* Showcase — generic container for a visual artefact */
-.pf-showcase{margin:0 0 36px;padding:0;position:relative}
+.pf-showcase{margin:0 0 24px;padding:0;position:relative}
+.pf-showcase:last-child{margin-bottom:0}
 .pf-showcase-cap{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:0 0 14px;font-family:'Nunito Sans',system-ui,sans-serif}
 .pf-showcase-cap b{font-size:13px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:var(--pf-accent,var(--ink,#102e3b))}
 .pf-showcase-cap span{font-size:13.5px;color:var(--muted,#546974);font-weight:600;line-height:1.4}
@@ -947,7 +948,7 @@
 
 /* ---------- Responsive ---------------------------------------------- */
 @media (max-width: 960px){
-  .pf-case{padding:60px 0 68px}
+  .pf-case{padding:44px 0 44px}
   .pf-case-intro{grid-template-columns:1fr;gap:22px}
   .pf-case-intro .pf-case-title,.pf-case-intro .pf-case-lead{grid-column:1;grid-row:auto}
   .pf-built{grid-column:1;grid-row:auto}
@@ -969,7 +970,7 @@
   .pf-case-head{margin-bottom:24px}
 }
 @media (max-width: 620px){
-  .pf-case{padding:48px 0 56px}
+  .pf-case{padding:36px 0 36px}
   .pf-case-title{font-size:38px}
   .pf-mini{padding:22px 20px 20px}
   .pf-mini-title{font-size:30px}
