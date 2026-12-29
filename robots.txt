@@ -1,2 +1,12 @@
 User-agent: *
 Disallow: /assets/legal-templates/
+Disallow: /admin.html
+Disallow: /account.html
+Disallow: /purchase.html
+Disallow: /subscribe.html
+Disallow: /newsletter.html
+Disallow: /reading-library.html
+Disallow: /resources.html
+Disallow: /read-me.html
+
+Sitemap: https://methodintoimpact.com/sitemap.xml
