@@ -1613,17 +1613,37 @@
 @media(max-width:900px){.pf-jm-map{grid-template-columns:200px 1fr}.pf-jm-kinds li{font-size:10px}.pf-jm-navlinks{display:none}}
 @media(max-width:620px){.pf-jm-map{grid-template-columns:1fr}.pf-jm-side{border-right:0;border-bottom:1px solid #f0e3dc}.pf-jm-mapwrap{min-height:260px}}
 
-/* Pin with hover popup */
-.pf-jm-pin--pop{cursor:pointer;z-index:4}
-.pf-jm-pin--pop::before{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid rgba(239,184,77,.9);animation:pfJmPulse 1.8s ease-out infinite;pointer-events:none}
-.pf-jm-pin--pop::after{content:"";position:absolute;inset:-8px;border-radius:50%;border:2px solid rgba(239,184,77,.5);animation:pfJmPulse 1.8s ease-out .6s infinite;pointer-events:none}
-@keyframes pfJmPulse{0%{transform:scale(.9);opacity:1}100%{transform:scale(1.4);opacity:0}}
-.pf-jm-pin--pop:hover,.pf-jm-pin--pop:focus{z-index:10;background:#5a0c1a}
+/* Pin with click-to-open popup — pulsing ring signals it's interactive */
+.pf-jm-pin--pop{cursor:pointer;z-index:4;appearance:none;border:2px solid #fff;font:inherit;letter-spacing:-.01em;padding:0 7px;color:#fff}
+.pf-jm-pin--pop::before{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid rgba(239,184,77,.9);animation:pfJmPulse 2s cubic-bezier(.22,.61,.36,1) infinite;pointer-events:none}
+.pf-jm-pin--pop::after{content:"";position:absolute;inset:-10px;border-radius:50%;border:2px solid rgba(239,184,77,.55);animation:pfJmPulse 2s cubic-bezier(.22,.61,.36,1) .7s infinite;pointer-events:none}
+@keyframes pfJmPulse{0%{transform:scale(.85);opacity:1}100%{transform:scale(1.7);opacity:0}}
+.pf-jm-pin--pop:hover{transform:translate(-50%,-50%) scale(1.08);box-shadow:0 4px 12px rgba(90,12,26,.5)}
+.pf-jm-pin--pop.is-open{z-index:30;background:#5a0c1a;transform:translate(-50%,-50%) scale(1.08)}
+.pf-jm-pin--pop.is-open::before,.pf-jm-pin--pop.is-open::after{animation:none;opacity:0}
 
-/* Popup floats from the pin on hover */
-.pf-jm-popup{position:absolute;bottom:calc(100% + 16px);left:50%;transform:translate(-50%,-8px);width:300px;background:#fff;border-radius:14px;box-shadow:0 24px 56px rgba(0,0,0,.28),0 2px 6px rgba(0,0,0,.08);overflow:hidden;display:block;text-align:left;opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;z-index:20;font-family:'Nunito Sans',system-ui,sans-serif;color:#2e1b18;cursor:default}
-.pf-jm-pin--pop:hover .pf-jm-popup,.pf-jm-pin--pop:focus .pf-jm-popup,.pf-jm-pin--pop:focus-within .pf-jm-popup{opacity:1;transform:translate(-50%,0);pointer-events:auto}
-.pf-jm-popup::after{content:"";position:absolute;bottom:-7px;left:50%;transform:translateX(-50%) rotate(45deg);width:14px;height:14px;background:#fff;box-shadow:2px 2px 4px rgba(0,0,0,.05)}
+/* Popup — hidden by default, revealed by .is-open class via JS */
+.pf-jm-popup{position:absolute;bottom:calc(100% + 16px);left:50%;transform:translate(-50%,-8px) scale(.96);width:300px;background:#fff;border-radius:14px;box-shadow:0 24px 56px rgba(0,0,0,.3),0 2px 6px rgba(0,0,0,.08);overflow:hidden;display:block;text-align:left;opacity:0;pointer-events:none;transition:opacity .22s ease,transform .22s ease;z-index:40;font-family:'Nunito Sans',system-ui,sans-serif;color:#2e1b18;cursor:default;font-weight:400}
+.pf-jm-pin--pop.is-open .pf-jm-popup{opacity:1;transform:translate(-50%,0) scale(1);pointer-events:auto}
+.pf-jm-popup::after{content:"";position:absolute;bottom:-7px;left:50%;transform:translateX(-50%) rotate(45deg);width:14px;height:14px;background:#fff;box-shadow:2px 2px 4px rgba(0,0,0,.05);z-index:-1}
+/* Direction variants */
+.pf-jm-popup--up-right{bottom:calc(100% + 16px);left:auto;right:-10px;transform:translate(0,-8px) scale(.96)}
+.pf-jm-pin--pop.is-open .pf-jm-popup--up-right{transform:translate(0,0) scale(1)}
+.pf-jm-popup--up-right::after{left:auto;right:30px;transform:rotate(45deg)}
+.pf-jm-popup--down{top:calc(100% + 16px);bottom:auto;transform:translate(-50%,8px) scale(.96)}
+.pf-jm-pin--pop.is-open .pf-jm-popup--down{transform:translate(-50%,0) scale(1)}
+.pf-jm-popup--down::after{top:-7px;bottom:auto;box-shadow:-2px -2px 4px rgba(0,0,0,.05)}
+
+/* Place-specific imagery (built from gradients, no external images) */
+.pf-jm-popup-ph--payunia .pf-jm-popup-sky{background:linear-gradient(180deg,#9ec8dd 0%,#d6e5ec 100%)}
+.pf-jm-popup-ph--payunia .pf-jm-popup-mt{background:linear-gradient(145deg,#8a6a52 0%,#6d4e3a 100%);clip-path:polygon(0 100%,25% 40%,45% 55%,70% 15%,100% 35%,100% 100%)}
+.pf-jm-popup-ph--payunia .pf-jm-popup-grass{background:linear-gradient(180deg,#5a4530 0%,#3a2e1f 100%)}
+.pf-jm-popup-ph--namib .pf-jm-popup-sky{background:linear-gradient(180deg,#f4c89a 0%,#f6e3b9 70%,#e8a373 100%)}
+.pf-jm-popup-ph--namib .pf-jm-popup-mt{background:linear-gradient(145deg,#c56a3a 0%,#9a4720 100%);clip-path:polygon(0 100%,18% 40%,40% 55%,55% 30%,75% 50%,100% 20%,100% 100%)}
+.pf-jm-popup-ph--namib .pf-jm-popup-grass{background:linear-gradient(180deg,#e8a373 0%,#ba6b3a 100%)}
+.pf-jm-popup-ph--petra .pf-jm-popup-sky{background:linear-gradient(180deg,#8ab4c7 0%,#c7d9e0 100%)}
+.pf-jm-popup-ph--petra .pf-jm-popup-mt{background:linear-gradient(145deg,#c58a6a 0%,#8a4d33 100%);clip-path:polygon(0 100%,0 15%,35% 15%,35% 100%,55% 100%,55% 15%,100% 15%,100% 100%)}
+.pf-jm-popup-ph--petra .pf-jm-popup-grass{background:linear-gradient(180deg,#b76a4d 0%,#7a3a22 100%)}
 .pf-jm-popup-img{position:relative;display:block;height:120px;overflow:hidden}
 .pf-jm-popup-ph{position:relative;display:block;width:100%;height:100%;overflow:hidden}
 .pf-jm-popup-sky{position:absolute;inset:0 0 50% 0;background:linear-gradient(180deg,#9ec8dd 0%,#d6e5ec 100%);display:block}
