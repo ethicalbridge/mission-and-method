@@ -18,7 +18,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800;6..12,900&display=swap">
 <link rel="stylesheet" href="styles.css?v=consent-1">
 <link rel="stylesheet" href="mission.css?v=a11y-colors-1">
-<link rel="stylesheet" href="planning-system.css?v=port-v9">
+<link rel="stylesheet" href="planning-system.css?v=port-v10">
 </head>
 <body data-page="portfolio">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -371,17 +371,18 @@
         </div>
       </figure>
 
-      <figure class="pf-showcase reveal" style="--delay:120ms">
+      <figure class="pf-showcase pf-showcase--tight reveal" style="--delay:120ms">
         <figcaption class="pf-showcase-cap">
-          <b>The video</b>
-          <span>A short film I made for Ethical Bridge — the one-minute explainer at the top of the site.</span>
+          <b>The explainer video</b>
+          <span>A 90-second tour I wrote, recorded and edited for the top of ethicalbridge.org.</span>
         </figcaption>
-        <div class="pf-video pf-video--eb" role="img" aria-label="Ethical Bridge explainer video">
-          <button class="pf-video-play" type="button" aria-label="Play"></button>
-          <div class="pf-video-meta">
-            <div><b>Ethical Bridge · The explainer</b><small>Where small NGOs find what they're missing</small></div>
-            <span class="pf-video-len">1:02</span>
-          </div>
+        <div class="pf-vidbox">
+          <video controls preload="none" playsinline
+            poster="https://ethicalbridge.org/assets/video/ethical-bridge-demo-poster.webp"
+            aria-label="Ethical Bridge demo video, 1 minute 30 seconds">
+            <source src="https://ethicalbridge.org/assets/video/ethical-bridge-demo-720.mp4" type="video/mp4">
+            <a href="https://ethicalbridge.org/">Watch on ethicalbridge.org</a>
+          </video>
         </div>
       </figure>
 
@@ -557,17 +558,18 @@
         </figure>
       </div>
 
-      <figure class="pf-showcase reveal" style="--delay:220ms">
+      <figure class="pf-showcase pf-showcase--tight reveal" style="--delay:220ms">
         <figcaption class="pf-showcase-cap">
           <b>The demo video</b>
-          <span>A 1:39 explainer that anchors the home page &mdash; written, edited and produced in-house.</span>
+          <span>A 1:39 explainer that anchors the Handova home page &mdash; written, recorded and edited in-house.</span>
         </figcaption>
-        <div class="pf-video" role="img" aria-label="Handova demo video">
-          <button class="pf-video-play" type="button" aria-label="Play"></button>
-          <div class="pf-video-meta">
-            <div><b>Handova · How it works</b><small>Skilled professionals contributing to the needs locally led organisations define.</small></div>
-            <span class="pf-video-len">1:39</span>
-          </div>
+        <div class="pf-vidbox">
+          <video controls preload="none" playsinline
+            poster="https://handova.org/assets/demo-poster-720.jpg"
+            aria-label="Handova demo video, 1 minute 39 seconds">
+            <source src="https://handova.org/assets/handova-demo-720.mp4" type="video/mp4">
+            <a href="https://handova.org/">Watch on handova.org</a>
+          </video>
         </div>
       </figure>
 

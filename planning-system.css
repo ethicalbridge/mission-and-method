@@ -1301,3 +1301,9 @@
 .pf-video--eb::before{background:linear-gradient(135deg,rgba(31,58,95,.5) 0%,rgba(21,42,70,.8) 100%)}
 .pf-video--eb .pf-video-play{color:#1F3A5F}
 .pf-video--eb .pf-video-play::after{border-left-color:#1F3A5F}
+
+/* ==== Compact video box (plays the real MP4 from the project's live site) ==== */
+.pf-showcase--tight{max-width:720px;margin:0 auto}
+.pf-vidbox{position:relative;max-width:640px;margin:0 auto;border-radius:12px;overflow:hidden;background:#0b0b0b;box-shadow:0 20px 40px rgba(10,22,28,.18)}
+.pf-vidbox video{display:block;width:100%;height:auto;max-height:360px;background:#0b0b0b}
+@media(max-width:620px){.pf-vidbox{max-width:100%}.pf-vidbox video{max-height:none}}
