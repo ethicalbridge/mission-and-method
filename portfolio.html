@@ -18,7 +18,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800;6..12,900&display=swap">
 <link rel="stylesheet" href="styles.css?v=consent-1">
 <link rel="stylesheet" href="mission.css?v=a11y-colors-1">
-<link rel="stylesheet" href="planning-system.css?v=port-v10">
+<link rel="stylesheet" href="planning-system.css?v=port-v11">
 </head>
 <body data-page="portfolio">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -146,35 +146,76 @@
 
               <!-- ============ Organisations ============ -->
               <div class="pf-hub-view" data-view="organisations" hidden>
-                <div class="pf-hub-kpis">
-                  <div class="pf-kpi"><span class="pf-kpi-k">Organisations in CRM</span><span class="pf-kpi-v">3,873</span><span class="pf-kpi-d">Africa 542 · Asia 1,440 · Europe 943 · Oceania 145 · Americas 803</span></div>
-                  <div class="pf-kpi"><span class="pf-kpi-k">Emailed · Outreach 2</span><span class="pf-kpi-v">117</span><span class="pf-kpi-d">still to send today</span></div>
-                  <div class="pf-kpi"><span class="pf-kpi-k">Already engaged</span><span class="pf-kpi-v">4</span><span class="pf-kpi-d pf-up">141 not engaged yet</span></div>
-                  <div class="pf-kpi"><span class="pf-kpi-k">Replies this round</span><span class="pf-kpi-v">0</span><span class="pf-kpi-d">0% of delivered · bounced 0</span></div>
+                <div class="pf-ehub-chiprow">
+                  <span class="pf-ehub-chip pf-ehub-chip--plain"><b>—</b>Total organisations</span>
+                  <span class="pf-ehub-chip"><i style="background:#1F3A5F"></i><b>—</b>Visited · relationship built</span>
+                  <span class="pf-ehub-chip"><i style="background:#0f6f63"></i><b>—</b>Strong allies</span>
+                  <span class="pf-ehub-chip"><i style="background:#e8a33d"></i><b>—</b>Possible allies</span>
+                  <span class="pf-ehub-chip"><i style="background:#9fa8b3"></i><b>—</b>Replied</span>
+                  <span class="pf-ehub-chip"><i style="background:#b3261e"></i><b>—</b>Removed at their request</span>
+                  <span class="pf-ehub-chip"><i style="background:#c04a28"></i><b>—</b>Handova</span>
+                  <span class="pf-ehub-chip"><i style="background:#4fb3e8"></i><b>—</b>Jobs portal *</span>
+                  <span class="pf-ehub-chip"><i style="background:#5a3d7a"></i><b>—</b>Fundova *</span>
+                  <span class="pf-ehub-chip"><i style="background:#d6336c"></i><b>—</b>Meeting or call requested *</span>
+                  <span class="pf-ehub-chip"><i style="background:#2e7d4f"></i><b>—</b>Asked to be listed *</span>
+                  <span class="pf-ehub-chip"><i style="background:#7d5600"></i><b>—</b>Newsletter subscribers *</span>
+                  <span class="pf-ehub-chip"><i style="background:#9a6a00"></i><b>—</b>Method into Impact *</span>
                 </div>
-                <table class="pf-htab">
-                  <thead><tr><th>Region</th><th>Orgs</th><th>Emailed</th><th>To send</th><th>Replies</th><th>Bounces</th></tr></thead>
-                  <tbody>
-                    <tr><td>Africa</td><td>542</td><td>128</td><td>18</td><td>21</td><td>3</td></tr>
-                    <tr><td>Asia</td><td>1,440</td><td>412</td><td>67</td><td>88</td><td>12</td></tr>
-                    <tr><td>Europe</td><td>943</td><td>301</td><td>22</td><td>72</td><td>7</td></tr>
-                    <tr><td>Oceania</td><td>145</td><td>4</td><td>117</td><td>0</td><td>0</td></tr>
-                    <tr><td>The Americas</td><td>803</td><td>241</td><td>14</td><td>51</td><td>5</td></tr>
-                  </tbody>
-                </table>
+                <div class="pf-ehub-filterbar">
+                  <span class="pf-ehub-fkey">FILTER</span>
+                  <label><span>Why they're an ally</span><select><option>Any reason</option></select></label>
+                  <label><span>Search</span><input type="search" placeholder="Name, country or note"></label>
+                  <button type="button" class="pf-tk-btn pf-tk-btn--sec">Clear filters</button>
+                  <small class="pf-ehub-count"><b>—</b> of <b>—</b> organisations</small>
+                </div>
+                <div class="pf-ehub-map" aria-hidden="true">
+                  <svg viewBox="0 0 640 310" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                    <defs><linearGradient id="orgsea" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#d4e6f5"/><stop offset="1" stop-color="#b5cfe3"/></linearGradient></defs>
+                    <rect width="640" height="310" fill="url(#orgsea)"/>
+                    <g fill="#e8e0ca" stroke="#d4c9ab" stroke-width=".4">
+                      <path d="M40,80 Q85,60 135,70 Q180,80 185,105 Q195,145 170,170 Q130,180 95,180 Q60,175 45,150 Q30,120 40,95 Z"/>
+                      <path d="M95,180 Q130,190 155,220 Q145,250 115,260 Q90,255 85,230 Q85,205 95,195 Z"/>
+                      <path d="M235,55 Q305,45 355,70 Q385,100 370,135 Q330,165 285,160 Q245,150 235,115 Z"/>
+                      <path d="M280,165 Q320,175 345,205 Q340,240 315,250 Q290,245 275,215 Q270,185 280,170 Z"/>
+                      <path d="M400,35 Q470,30 540,55 Q580,85 580,130 Q540,160 490,160 Q420,150 405,110 Q395,65 400,45 Z"/>
+                      <path d="M510,155 Q550,165 575,180 Q565,205 540,205 Q515,200 510,175 Z"/>
+                    </g>
+                  </svg>
+                  <button class="pf-ehub-fit" type="button">Fit all pins</button>
+                  <span class="pf-ehub-pin" style="left:12%;top:32%;--p:#1F3A5F"></span><span class="pf-ehub-pin" style="left:16%;top:38%;--p:#0f6f63"></span><span class="pf-ehub-pin" style="left:20%;top:45%;--p:#e8a33d"></span><span class="pf-ehub-pin" style="left:16%;top:55%;--p:#c04a28"></span><span class="pf-ehub-pin" style="left:22%;top:52%;--p:#5a3d7a"></span><span class="pf-ehub-pin" style="left:18%;top:62%;--p:#1F3A5F"></span><span class="pf-ehub-pin" style="left:25%;top:70%;--p:#e8a33d"></span><span class="pf-ehub-pin" style="left:22%;top:78%;--p:#0f6f63"></span><span class="pf-ehub-pin" style="left:30%;top:82%;--p:#9fa8b3"></span><span class="pf-ehub-pin" style="left:28%;top:88%;--p:#5a3d7a"></span><span class="pf-ehub-pin" style="left:46%;top:28%;--p:#e8a33d"></span><span class="pf-ehub-pin" style="left:50%;top:35%;--p:#1F3A5F"></span><span class="pf-ehub-pin" style="left:48%;top:42%;--p:#0f6f63"></span><span class="pf-ehub-pin" style="left:52%;top:48%;--p:#c04a28"></span><span class="pf-ehub-pin" style="left:55%;top:52%;--p:#5a3d7a"></span><span class="pf-ehub-pin" style="left:46%;top:58%;--p:#e8a33d"></span><span class="pf-ehub-pin" style="left:50%;top:62%;--p:#0f6f63"></span><span class="pf-ehub-pin" style="left:53%;top:72%;--p:#1F3A5F"></span><span class="pf-ehub-pin" style="left:48%;top:78%;--p:#c04a28"></span><span class="pf-ehub-pin" style="left:55%;top:82%;--p:#5a3d7a"></span><span class="pf-ehub-pin" style="left:62%;top:45%;--p:#0f6f63"></span><span class="pf-ehub-pin" style="left:66%;top:52%;--p:#e8a33d"></span><span class="pf-ehub-pin" style="left:70%;top:62%;--p:#1F3A5F"></span><span class="pf-ehub-pin" style="left:72%;top:72%;--p:#c04a28"></span><span class="pf-ehub-pin" style="left:78%;top:38%;--p:#4fb3e8"></span><span class="pf-ehub-pin" style="left:82%;top:48%;--p:#5a3d7a"></span><span class="pf-ehub-pin" style="left:84%;top:58%;--p:#0f6f63"></span><span class="pf-ehub-pin" style="left:80%;top:70%;--p:#e8a33d"></span><span class="pf-ehub-pin" style="left:87%;top:82%;--p:#1F3A5F"></span><span class="pf-ehub-pin" style="left:90%;top:88%;--p:#d6336c"></span><span class="pf-ehub-pin" style="left:42%;top:20%;--p:#9fa8b3"></span><span class="pf-ehub-pin" style="left:35%;top:25%;--p:#1F3A5F"></span><span class="pf-ehub-pin" style="left:45%;top:32%;--p:#2e7d4f"></span><span class="pf-ehub-pin" style="left:38%;top:88%;--p:#7d5600"></span>
+                </div>
               </div>
 
               <!-- ============ Allies ============ -->
               <div class="pf-hub-view" data-view="allies" hidden>
-                <div class="pf-hub-strip"><b>Allies</b><small>Mission-aligned networks and platforms of NGOs: strategic alliances, outreach, calls and agreements.</small></div>
+                <div class="pf-ehub-tabs" role="tablist">
+                  <button class="pf-ehub-tab is-on" type="button">Allies' list</button>
+                  <button class="pf-ehub-tab" type="button">Pipeline</button>
+                  <button class="pf-ehub-tab" type="button">Partnership Tracker</button>
+                  <button class="pf-ehub-tab" type="button">Relationship map</button>
+                  <button class="pf-ehub-tab" type="button">How to use</button>
+                </div>
+                <div class="pf-ehub-panel">
+                  <div class="pf-ehub-panel-head"><h5>Allies funnel</h5><small>—% replied of — contacted · week from —</small></div>
+                  <div class="pf-ehub-funnel">
+                    <div class="pf-ehub-stage"><b>—</b><span>Contacted</span></div>
+                    <div class="pf-ehub-stage"><b>—</b><span>Replied</span></div>
+                    <div class="pf-ehub-stage"><b>—</b><span>Call agreed</span></div>
+                    <div class="pf-ehub-stage"><b>—</b><span>Calls held</span></div>
+                    <div class="pf-ehub-stage"><b>—</b><span>Agreement sent</span><em>+— this week</em></div>
+                    <div class="pf-ehub-stage pf-ehub-stage--on"><b>—</b><span>Agreement signed</span></div>
+                    <div class="pf-ehub-stage pf-ehub-stage--on"><b>—</b><span>Trip conducted</span></div>
+                  </div>
+                  <p class="pf-ehub-note">Click a number to list those allies below. Each ally is counted once, at the furthest step it has reached.</p>
+                </div>
+                <div class="pf-ehub-panel-head"><h5>Moving in the funnel <small>—</small></h5><div class="pf-ehub-mini-tools"><select><option>Any stage</option></select><input type="search" placeholder="Search sponsor or next step"><a class="pf-htag">Show all contacted</a></div></div>
                 <table class="pf-htab">
-                  <thead><tr><th>Ally</th><th>Type</th><th>Stage</th><th>Last touch</th></tr></thead>
+                  <thead><tr><th>Country</th><th>Name · programme</th><th>Contacted on</th><th>Stage</th><th>Next step</th></tr></thead>
                   <tbody>
-                    <tr><td>Ally A</td><td>Global network · health</td><td><span class="pf-htag pf-htag--ok">Agreement signed</span></td><td>12 Dec</td></tr>
-                    <tr><td>Ally B</td><td>Regional network · Latin America</td><td><span class="pf-htag pf-htag--wait">In conversation</span></td><td>4 Dec</td></tr>
-                    <tr><td>Ally C</td><td>Sector platform · education</td><td><span class="pf-htag pf-htag--wait">Awaiting call</span></td><td>28 Nov</td></tr>
-                    <tr><td>Ally D</td><td>Umbrella body · Europe</td><td><span class="pf-htag">Intro sent</span></td><td>22 Nov</td></tr>
-                    <tr><td>Ally E</td><td>Fiscal sponsor · USA</td><td><span class="pf-htag pf-htag--ok">Agreement signed</span></td><td>11 Nov</td></tr>
+                    <tr><td>Country A</td><td><b>Ally 01</b><br><small>Volunteer network · member directory</small><br><span class="pf-htag pf-htag--wait">HIGH</span></td><td>—</td><td>7 · Agreement sent<br><select><option>Move to…</option></select></td><td>Wait for their comments on the memorandum<br><small>— · Change</small></td></tr>
+                    <tr><td>Country B</td><td><b>Ally 02</b><br><small>Philanthropy support body</small><br><span class="pf-htag pf-htag--wait">HIGH</span></td><td>—</td><td>6 · Call held<br><select><option>Move to…</option></select></td><td>Opens the partnership conversation<br><small>— · Change</small></td></tr>
+                    <tr><td>Country C</td><td><b>Ally 03</b><br><small>National NGO platform</small><br><span class="pf-htag pf-htag--wait">HIGH</span></td><td>—</td><td>7 · Agreement sent<br><select><option>Move to…</option></select></td><td>Ally comes back on the MoU<br><small>— · Change</small></td></tr>
+                    <tr><td>Global</td><td><b>Ally 04</b><br><small>Regional alliance</small></td><td>—</td><td>4 · Replied<br><select><option>Move to…</option></select></td><td>Arrange the separate alliance call<br><small>— · Change</small></td></tr>
                   </tbody>
                 </table>
               </div>
@@ -212,21 +253,29 @@
 
               <!-- ============ Newsletter ============ -->
               <div class="pf-hub-view" data-view="newsletter" hidden>
-                <div class="pf-hub-strip"><b>Newsletter</b><small>Subscribers from Brevo, matched to organisations, and the newsletters sent.</small></div>
-                <div class="pf-hub-kpis">
-                  <div class="pf-kpi"><span class="pf-kpi-k">Subscribers</span><span class="pf-kpi-v">4,112</span><span class="pf-kpi-d pf-up">+287 this month</span></div>
-                  <div class="pf-kpi"><span class="pf-kpi-k">Average open rate</span><span class="pf-kpi-v">41%</span></div>
-                  <div class="pf-kpi"><span class="pf-kpi-k">Average click rate</span><span class="pf-kpi-v">9.2%</span></div>
-                  <div class="pf-kpi"><span class="pf-kpi-k">Newsletters sent</span><span class="pf-kpi-v">18</span></div>
+                <div class="pf-ehub-tabs">
+                  <button class="pf-ehub-tab" type="button">Subscribers</button>
+                  <button class="pf-ehub-tab" type="button">Newsletters sent</button>
+                  <button class="pf-ehub-tab is-on" type="button">Growth timeline</button>
                 </div>
-                <table class="pf-htab">
-                  <thead><tr><th>Issue</th><th>Sent</th><th>Open</th><th>Click</th></tr></thead>
-                  <tbody>
-                    <tr><td>How to say no to a bad donor</td><td>22 Dec</td><td>44%</td><td>11%</td></tr>
-                    <tr><td>MEAL for small teams, part 2</td><td>8 Dec</td><td>42%</td><td>10%</td></tr>
-                    <tr><td>What a safeguarding policy actually does</td><td>24 Nov</td><td>39%</td><td>8%</td></tr>
-                  </tbody>
-                </table>
+                <div class="pf-ehub-headrow"><h5 class="pf-ehub-h5">Growth timeline</h5><div class="pf-ehub-headrow-act"><label><small>Show </small><select><option>Everything</option></select></label><button class="pf-tk-btn pf-tk-btn--sec" type="button">Refresh</button><button class="pf-tk-btn pf-tk-btn--pri" type="button">Export</button></div></div>
+                <div class="pf-ehub-kpis">
+                  <div class="pf-ehub-kpi"><small>SUBSCRIBERS NOW</small><b>—</b><em>+— in the last 30 days</em></div>
+                  <div class="pf-ehub-kpi"><small>ORGANISATIONS EMAILED</small><b>—</b><em>All outreach so far</em></div>
+                  <div class="pf-ehub-kpi"><small>NEW SUBSCRIBERS</small><b>—</b><em>—  per 100 organisations emailed</em></div>
+                  <div class="pf-ehub-kpi"><small>NEWSLETTERS SENT</small><b>—</b><em>In this period</em></div>
+                </div>
+                <div class="pf-ehub-panel">
+                  <h6 class="pf-ehub-h6">Organisations emailed per week</h6>
+                  <div class="pf-ehub-bars">
+                    <span class="pf-ehub-bar" style="--h:60%"><em>942</em></span><span class="pf-ehub-bar" style="--h:50%"><em>761</em></span><span class="pf-ehub-bar" style="--h:95%"><em>1,473</em></span><span class="pf-ehub-bar" style="--h:25%"><em>336</em></span><span class="pf-ehub-bar" style="--h:32%"><em>473</em></span><span class="pf-ehub-bar" style="--h:2%"><em>1</em></span><span class="pf-ehub-bar" style="--h:2%"><em>4</em></span><span class="pf-ehub-bar" style="--h:3%"><em>9</em></span><span class="pf-ehub-bar" style="--h:10%"><em>—</em></span><span class="pf-ehub-bar" style="--h:5%"><em>—</em></span><span class="pf-ehub-bar" style="--h:2%"><em>—</em></span><span class="pf-ehub-bar" style="--h:1%"><em>—</em></span>
+                  </div>
+                  <h6 class="pf-ehub-h6">New subscribers per week &mdash; line: total subscribers</h6>
+                  <div class="pf-ehub-bars pf-ehub-bars--ng">
+                    <span class="pf-ehub-bar pf-ehub-bar--ng" style="--h:8%"></span><span class="pf-ehub-bar pf-ehub-bar--ng" style="--h:8%"></span><span class="pf-ehub-bar pf-ehub-bar--ng" style="--h:8%"></span><span class="pf-ehub-bar pf-ehub-bar--ng" style="--h:25%"></span><span class="pf-ehub-bar pf-ehub-bar--ng" style="--h:10%"></span><span class="pf-ehub-bar pf-ehub-bar--ng" style="--h:15%"></span><span class="pf-ehub-bar pf-ehub-bar--ng" style="--h:20%"></span><span class="pf-ehub-bar pf-ehub-bar--ng" style="--h:8%"></span><span class="pf-ehub-bar pf-ehub-bar--ng" style="--h:8%"></span><span class="pf-ehub-bar pf-ehub-bar--ng" style="--h:88%"></span><span class="pf-ehub-bar pf-ehub-bar--ng" style="--h:15%"></span><span class="pf-ehub-bar pf-ehub-bar--ng" style="--h:8%"></span><span class="pf-ehub-bar pf-ehub-bar--ng" style="--h:42%"></span><span class="pf-ehub-bar pf-ehub-bar--ng" style="--h:8%"></span><span class="pf-ehub-bar pf-ehub-bar--ng" style="--h:15%"></span><span class="pf-ehub-bar pf-ehub-bar--ng" style="--h:8%"></span>
+                  </div>
+                  <ul class="pf-ehub-legend"><li><i style="background:#BCD0E6"></i>Organisations emailed</li><li><i style="background:#1F3A5F"></i>New subscribers</li><li><i style="background:#1F3A5F;height:2px;border-radius:0;width:14px"></i>Total subscribers</li><li><i style="background:#b3261e"></i>Newsletter sent</li></ul>
+                </div>
               </div>
 
               <!-- ============ Tasks ============ -->
@@ -279,12 +328,46 @@
 
               <!-- ============ Coordination ============ -->
               <div class="pf-hub-view" data-view="coordination" hidden>
-                <div class="pf-hub-strip"><b>Coordination</b><small>The Year 1 work plan: what is late, who holds which work until each role is hired, the workload and how the plan links to the strategy and MEAL.</small></div>
-                <div class="pf-hub-kpis">
-                  <div class="pf-kpi"><span class="pf-kpi-k">Workstreams</span><span class="pf-kpi-v">18</span></div>
-                  <div class="pf-kpi"><span class="pf-kpi-k">On track</span><span class="pf-kpi-v">12</span><span class="pf-kpi-d pf-up">67%</span></div>
-                  <div class="pf-kpi"><span class="pf-kpi-k">Late</span><span class="pf-kpi-v">4</span><span class="pf-kpi-d">attention needed</span></div>
-                  <div class="pf-kpi"><span class="pf-kpi-k">Roles to hire</span><span class="pf-kpi-v">3</span><span class="pf-kpi-d">held by Julieta until hired</span></div>
+                <p class="pf-eyebrow-label">The Year 1 team</p>
+                <h5 class="pf-ehub-h5">Seven core roles in four workstreams, all reporting to the Founder & Director, with external specialists around them.</h5>
+                <div class="pf-ehub-org">
+                  <div class="pf-ehub-org-top">
+                    <div class="pf-ehub-boxlane">
+                      <div class="pf-ehub-box pf-ehub-box--navy"><b>Founders / Board</b><small>Direction and oversight</small></div>
+                      <div class="pf-ehub-line"></div>
+                      <div class="pf-ehub-org-mid">
+                        <div class="pf-ehub-box pf-ehub-box--lightblue"><b>Listing panel</b><small>Founder, Coordinator and independent trust adviser. Decides who is listed.</small></div>
+                        <div class="pf-ehub-box pf-ehub-box--navy"><b>Founder &amp; Director</b><small>1.0 FTE · Full time</small><span class="pf-ehub-filled">&check; Filled</span></div>
+                        <div class="pf-ehub-sidestack">
+                          <div class="pf-ehub-box pf-ehub-box--cream"><b>Independent trust adviser</b><small>A few hours a month, honorarium</small></div>
+                          <div class="pf-ehub-box pf-ehub-box--cream"><b>External accountant</b><small>Monthly, contracted</small></div>
+                          <div class="pf-ehub-box pf-ehub-box--cream"><b>Legal adviser</b><small>As needed</small></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="pf-ehub-org-cols">
+                    <div class="pf-ehub-col">
+                      <div class="pf-ehub-colhead pf-ehub-colhead--navy">Product &amp; Technology</div>
+                      <div class="pf-ehub-rolecard"><b>Product &amp; Technology Lead</b><small>1.0 FTE · Full time, or contractor</small><span class="pf-ehub-hiring">Not hired · covered interim</span></div>
+                      <div class="pf-ehub-rolecard"><b>Freelance designer or developer</b><small>Per project</small></div>
+                    </div>
+                    <div class="pf-ehub-col">
+                      <div class="pf-ehub-colhead pf-ehub-colhead--slate">Marketing, Social &amp; Video</div>
+                      <div class="pf-ehub-rolecard"><b>Marketing &amp; Communications Lead</b><small>0.6 FTE · Part-time</small><span class="pf-ehub-hiring">Not hired · covered interim</span></div>
+                      <div class="pf-ehub-rolecard"><b>Social Media &amp; Community Officer</b><small>0.5 FTE · Part-time</small><span class="pf-ehub-hiring">Not hired · covered interim</span></div>
+                      <div class="pf-ehub-rolecard"><b>Video &amp; Content Producer</b><small>0.5 FTE · Part-time or freelance</small><span class="pf-ehub-hiring">Not hired · covered interim</span></div>
+                    </div>
+                    <div class="pf-ehub-col">
+                      <div class="pf-ehub-colhead pf-ehub-colhead--brown">Funding &amp; Business Development</div>
+                      <div class="pf-ehub-rolecard"><b>Funding &amp; Business Development Lead</b><small>0.6 FTE · Part-time</small><span class="pf-ehub-hiring">Not hired · covered interim</span></div>
+                    </div>
+                    <div class="pf-ehub-col">
+                      <div class="pf-ehub-colhead pf-ehub-colhead--navy">Organisations &amp; Applicants</div>
+                      <div class="pf-ehub-rolecard"><b>Organisation &amp; Applicant Coordinator</b><small>1.0 FTE · Full time</small><span class="pf-ehub-hiring">Not hired · covered interim</span></div>
+                    </div>
+                  </div>
+                  <div class="pf-ehub-rule"><b>ONE RULE THAT HOLDS FROM DAY ONE</b><small>The Funding &amp; BD Lead never takes part in listing decisions, and no funder, sponsor or partner can buy a listing, a place in search or a label. An independent adviser sits on the listing panel.</small></div>
                 </div>
               </div>
 
@@ -305,26 +388,59 @@
 
               <!-- ============ MEAL ============ -->
               <div class="pf-hub-view" data-view="meal" hidden>
-                <div class="pf-hub-strip"><b>MEAL 2026&ndash;2029</b><small>Monitoring, evaluation, accountability and learning: objectives, baselines, targets and results.</small></div>
-                <table class="pf-htab">
-                  <thead><tr><th>Objective</th><th>Indicator</th><th>Baseline</th><th>Target 2029</th><th>Progress</th></tr></thead>
+                <p class="pf-eyebrow-label">MONITORING · EVALUATION · ACCOUNTABILITY · LEARNING</p>
+                <div class="pf-ehub-headrow"><h5 class="pf-ehub-h5">MEAL 2026&ndash;2029</h5><div class="pf-ehub-headrow-act"><button class="pf-tk-btn pf-tk-btn--sec" type="button">&#128438; Print</button><button class="pf-tk-btn pf-tk-btn--sec" type="button">&#x2B07; Export CSV</button></div></div>
+                <p class="pf-ehub-note">Targets and actuals go in the Tracker. Everything else calculates from it. Financial year 1 October – 30 September.</p>
+                <div class="pf-ehub-tabs">
+                  <button class="pf-ehub-tab" type="button">Dashboard</button>
+                  <button class="pf-ehub-tab is-on" type="button">Indicator register</button>
+                  <button class="pf-ehub-tab" type="button">Tracker</button>
+                  <button class="pf-ehub-tab" type="button">Accountability log</button>
+                  <button class="pf-ehub-tab" type="button">Learning log</button>
+                  <button class="pf-ehub-tab" type="button">Decision gates</button>
+                  <button class="pf-ehub-tab" type="button">Data needed <span class="pf-htag">—</span></button>
+                </div>
+                <div class="pf-ehub-filterbar"><label><span>Objective</span><select><option>All objectives</option></select></label><small style="margin-left:auto">One row per indicator. Agree changes here before changing targets.</small><button class="pf-tk-btn pf-tk-btn--pri" type="button">+ Add indicator</button></div>
+                <table class="pf-htab pf-htab--tight">
+                  <thead><tr><th>ID</th><th>Indicator</th><th>Definition</th><th>Level</th><th>Unit</th><th>Year rule</th><th>Better when</th><th>Frequency</th><th>Owner</th></tr></thead>
                   <tbody>
-                    <tr><td>Reach small NGOs</td><td># of orgs supported</td><td>12</td><td>500</td><td><div class="pf-prog"><span style="width:8%"></span></div></td></tr>
-                    <tr><td>Pair with expert help</td><td># of handovers delivered</td><td>18</td><td>1,200</td><td><div class="pf-prog"><span style="width:14%"></span></div></td></tr>
-                    <tr><td>Fund the work</td><td># of grants matched via GH</td><td>0</td><td>250</td><td><div class="pf-prog"><span style="width:0%"></span></div></td></tr>
-                    <tr><td>Raise the standard</td><td># of policies published</td><td>5</td><td>24</td><td><div class="pf-prog"><span style="width:38%"></span></div></td></tr>
+                    <tr><td colspan="9" class="pf-ehub-sec">ESO1 · Build a global hub to connect with ethical organisations</td></tr>
+                    <tr><td>1.1</td><td><b>Eligible organisations published</b></td><td>Organisations live in the directory that meet the criteria. Running total at quarter end.</td><td>Output</td><td>#</td><td>Latest</td><td>Higher</td><td>Quarterly</td><td>Founder</td></tr>
+                    <tr><td>1.2</td><td><b>Share of listed orgs contacted personally</b></td><td>Listed orgs with an email that received a personal outreach message.</td><td>Output</td><td>%</td><td>Latest</td><td>Higher</td><td>Quarterly</td><td>Founder</td></tr>
+                    <tr><td>1.3</td><td><b>Profiles with a provenance label and date</b><br><span class="pf-htag pf-htag--wait">Foundation gate</span></td><td>Profiles showing Visited, Contacted or Reviewed remotely, with the date checked.</td><td>Output</td><td>%</td><td>Latest</td><td>Higher</td><td>Quarterly</td><td>Founder</td></tr>
+                    <tr><td>1.4</td><td><b>Profiles complete and refreshed in the last 12 months</b></td><td>All required fields filled, at least one checked social or web link, confirmed within 12 months.</td><td>Output</td><td>%</td><td>Latest</td><td>Higher</td><td>Quarterly</td><td>Founder</td></tr>
                   </tbody>
                 </table>
               </div>
 
               <!-- ============ Marketing ============ -->
               <div class="pf-hub-view" data-view="marketing" hidden>
-                <div class="pf-hub-strip"><b>Marketing</b><small>Personas, who fits each initiative, what we say, where and when: the strategy on one page, with the plan and the numbers.</small></div>
-                <div class="pf-hub-three">
-                  <div class="pf-hub-panel"><b>Persona 01 · Overstretched founder</b><p>Small-NGO lead, wears every hat, no fundraising team. Fits Handova + GrantHaven.</p></div>
-                  <div class="pf-hub-panel"><b>Persona 02 · Mid-size ED</b><p>Director of a 10-30 person org, strategy and MEAL gaps. Fits all three initiatives.</p></div>
-                  <div class="pf-hub-panel"><b>Persona 03 · Mission-aligned professional</b><p>Legal / M&E / fundraising practitioner wanting pro-bono hours. Fits Handova as expert.</p></div>
+                <div class="pf-ehub-tabs">
+                  <button class="pf-ehub-tab is-on" type="button">All initiatives</button>
+                  <button class="pf-ehub-tab" type="button">Ethical Bridge</button>
+                  <button class="pf-ehub-tab" type="button">Field missions</button>
+                  <button class="pf-ehub-tab" type="button">Handova</button>
+                  <button class="pf-ehub-tab" type="button">Jobs portal</button>
+                  <button class="pf-ehub-tab" type="button">Fundova</button>
                 </div>
+                <table class="pf-ehub-matrix">
+                  <thead>
+                    <tr>
+                      <th></th>
+                      <th><span class="pf-ehub-mh"><i style="background:#1F3A5F"></i>Directory<br><small>Live · free</small></span></th>
+                      <th><span class="pf-ehub-mh"><i style="background:#9a6a00"></i>Field missions<br><small>Live</small></span></th>
+                      <th><span class="pf-ehub-mh"><i style="background:#0f6f63"></i>Handova<br><small>Pilot · free</small></span></th>
+                      <th><span class="pf-ehub-mh"><i style="background:#c9962e"></i>Jobs portal<br><small>Planned · paid</small></span></th>
+                      <th><span class="pf-ehub-mh"><i style="background:#5a3d7a"></i>Fundova<br><small>Planned · paid</small></span></th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><th scope="row"><b>Persona 01</b><br><small>Grassroots organisation leader (Global South)</small></th><td><div class="pf-ehub-fit pf-ehub-fit--core"><span class="pf-ehub-fitbars"><i></i><i></i><i></i><i></i></span><b>Core</b><em>User</em><small>A fair, accurate profile she shapes, seen worldwide.</small></div></td><td><div class="pf-ehub-fit pf-ehub-fit--core"><span class="pf-ehub-fitbars"><i></i><i></i><i></i><i></i></span><b>Core</b><em>Contributor</em><small>Met and heard in person; her story told in her own words.</small></div></td><td><div class="pf-ehub-fit pf-ehub-fit--core"><span class="pf-ehub-fitbars"><i></i><i></i><i></i><i></i></span><b>Core</b><em>User</em><small>Skilled volunteers for up to 3 needs at a time.</small></div></td><td><div class="pf-ehub-fit pf-ehub-fit--core"><span class="pf-ehub-fitbars"><i></i><i></i><i></i><i></i></span><b>Core</b><em>Pays</em><small>Her roles reach purpose-driven candidates.</small></div></td><td><div class="pf-ehub-fit pf-ehub-fit--core"><span class="pf-ehub-fitbars"><i></i><i></i><i></i><i></i></span><b>Core</b><em>Pays</em><small>Funding calls that fit, every week, in her language.</small></div></td></tr>
+                    <tr><th scope="row"><b>Persona 02</b><br><small>Purpose-driven changemaker: student, professional or career changer</small></th><td><div class="pf-ehub-fit pf-ehub-fit--core"><span class="pf-ehub-fitbars"><i></i><i></i><i></i><i></i></span><b>Core</b><em>User</em><small>Check an organisation is real before giving time.</small></div></td><td><div class="pf-ehub-fit pf-ehub-fit--light"><span class="pf-ehub-fitbars"><i></i><i></i><i></i><i></i></span><b>Light</b><em>User</em><small>Field stories that show what organisations really need.</small></div></td><td><div class="pf-ehub-fit pf-ehub-fit--core"><span class="pf-ehub-fitbars"><i></i><i></i><i></i><i></i></span><b>Core</b><em>Contributor</em><small>Scoped remote tasks with organisations we have met.</small></div></td><td><div class="pf-ehub-fit pf-ehub-fit--core"><span class="pf-ehub-fitbars"><i></i><i></i><i></i><i></i></span><b>Core</b><em>User</em><small>Roles that state pay, location, eligibility and safeguarding.</small></div></td><td><div class="pf-ehub-fit pf-ehub-fit--na"><span class="pf-ehub-fitbars"><i></i><i></i><i></i><i></i></span><b>Not a fit</b></div></td></tr>
+                    <tr><th scope="row"><b>Persona 03</b><br><small>University partner (lecturer, careers lead)</small></th><td><div class="pf-ehub-fit pf-ehub-fit--good"><span class="pf-ehub-fitbars"><i></i><i></i><i></i><i></i></span><b>Good</b><em>User</em><small>Pick well-run organisations by country and cause.</small></div></td><td><div class="pf-ehub-fit pf-ehub-fit--light"><span class="pf-ehub-fitbars"><i></i><i></i><i></i><i></i></span><b>Light</b><em>Partner</em><small>Real cases for teaching and student field study.</small></div></td><td><div class="pf-ehub-fit pf-ehub-fit--core"><span class="pf-ehub-fitbars"><i></i><i></i><i></i><i></i></span><b>Core</b><em>Partner</em><small>Real, safe, remote practice for students, with reports.</small></div></td><td><div class="pf-ehub-fit pf-ehub-fit--light"><span class="pf-ehub-fitbars"><i></i><i></i><i></i><i></i></span><b>Light</b><em>Partner</em><small>Internships for her graduates.</small></div></td><td><div class="pf-ehub-fit pf-ehub-fit--na"><span class="pf-ehub-fitbars"><i></i><i></i><i></i><i></i></span><b>Not a fit</b></div></td></tr>
+                    <tr><th scope="row"><b>Persona 04</b><br><small>Larger professional charity (Global North)</small></th><td><div class="pf-ehub-fit pf-ehub-fit--light"><span class="pf-ehub-fitbars"><i></i><i></i><i></i><i></i></span><b>Light</b><em>User</em><small>Control over how its brand appears, plus real reach.</small></div></td><td><div class="pf-ehub-fit pf-ehub-fit--na"><span class="pf-ehub-fitbars"><i></i><i></i><i></i><i></i></span><b>Not a fit</b></div></td><td><div class="pf-ehub-fit pf-ehub-fit--light"><span class="pf-ehub-fitbars"><i></i><i></i><i></i><i></i></span><b>Light</b><em>User</em><small>Can post needs like any listed organisation; low focus now.</small></div></td><td><div class="pf-ehub-fit pf-ehub-fit--core"><span class="pf-ehub-fitbars"><i></i><i></i><i></i><i></i></span><b>Core</b><em>Pays</em><small>Reach ethical candidates with transparent roles.</small></div></td><td><div class="pf-ehub-fit pf-ehub-fit--light"><span class="pf-ehub-fitbars"><i></i><i></i><i></i><i></i></span><b>Light</b><em>Pays</em><small>Funding opportunities without hours of searching.</small></div></td></tr>
+                  </tbody>
+                </table>
               </div>
 
               <!-- ============ Courses ============ -->
@@ -344,12 +460,54 @@
 
               <!-- ============ Finance ============ -->
               <div class="pf-hub-view" data-view="finance" hidden>
-                <div class="pf-hub-strip"><b>Finance</b><small>Spending and income for Ethical Bridge, Handova and GrantHaven, with invoices and receipts.</small></div>
-                <div class="pf-hub-kpis">
-                  <div class="pf-kpi"><span class="pf-kpi-k">Income YTD</span><span class="pf-kpi-v">€48,210</span><span class="pf-kpi-d pf-up">Grants + fees</span></div>
-                  <div class="pf-kpi"><span class="pf-kpi-k">Spending YTD</span><span class="pf-kpi-v">€31,420</span><span class="pf-kpi-d">Hosting · tools · contractors</span></div>
-                  <div class="pf-kpi"><span class="pf-kpi-k">Runway</span><span class="pf-kpi-v">14 mo</span><span class="pf-kpi-d">at current burn</span></div>
-                  <div class="pf-kpi"><span class="pf-kpi-k">Open invoices</span><span class="pf-kpi-v">3</span><span class="pf-kpi-d">total €4,900</span></div>
+                <div class="pf-ehub-tabs">
+                  <button class="pf-ehub-tab is-on" type="button">Overview</button>
+                  <button class="pf-ehub-tab" type="button">Transactions</button>
+                  <button class="pf-ehub-tab" type="button">Receipts inbox</button>
+                  <button class="pf-ehub-tab" type="button">Import</button>
+                  <button class="pf-ehub-tab" type="button">Budgets</button>
+                  <button class="pf-ehub-tab" type="button">Missions</button>
+                  <button class="pf-ehub-tab" type="button">Reports</button>
+                  <button class="pf-ehub-tab" type="button">Settings</button>
+                </div>
+                <div class="pf-ehub-kpis pf-ehub-kpis--big">
+                  <div class="pf-ehub-kpi"><small>SPENT THIS MONTH</small><b>USD —</b><em>December 2026, all programs</em></div>
+                  <div class="pf-ehub-kpi"><small>SPENT YTD</small><b>USD —</b><em>1 Jan to today</em></div>
+                  <div class="pf-ehub-kpi"><small>INCOME YTD</small><b>USD —</b><em>Gross, before platform fees</em></div>
+                  <div class="pf-ehub-kpi"><small>NET YTD</small><b>USD —</b><em>Income minus spent</em></div>
+                </div>
+                <div class="pf-ehub-panel">
+                  <h6 class="pf-ehub-h6">Spent by program</h6>
+                  <small class="pf-ehub-sub">USD. Budget to date = monthly budget up to the current month, or yearly budget ÷ 12 × months elapsed.</small>
+                  <table class="pf-htab pf-htab--tight">
+                    <thead><tr><th>Program</th><th>Spent this month</th><th>Spent this year</th><th>Budget to date</th><th>% of budget</th><th>Full-year budget</th><th>Remaining</th></tr></thead>
+                    <tbody>
+                      <tr><td><span class="pf-htag" style="background:#DCE7F3;color:#1F3A5F">Ethical Bridge core</span></td><td>USD —</td><td>USD —</td><td>USD —</td><td>—</td><td>USD —</td><td>USD —</td></tr>
+                      <tr><td><span class="pf-htag" style="background:#DCEBE6;color:#0F6F63">Handova</span></td><td>USD —</td><td>USD —</td><td>USD —</td><td>—</td><td>USD —</td><td>USD —</td></tr>
+                      <tr><td><span class="pf-htag" style="background:#E4D7B9;color:#5E4512">Missions</span></td><td>USD —</td><td>USD —</td><td>USD —</td><td>—</td><td>USD —</td><td>USD —</td></tr>
+                      <tr><td><span class="pf-htag" style="background:#ECE6F3;color:#5A3D7A">Fundova</span></td><td>USD —</td><td>USD —</td><td>USD —</td><td>—</td><td>USD —</td><td>USD —</td></tr>
+                      <tr><td><span class="pf-htag" style="background:#CFC8BB;color:#3f3a2e">Shared / overhead</span></td><td>USD —</td><td>USD —</td><td>USD —</td><td>—</td><td>USD —</td><td>USD —</td></tr>
+                      <tr style="font-weight:700"><td>All programs</td><td>USD —</td><td>USD —</td><td>USD —</td><td>—</td><td>USD —</td><td>USD —</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="pf-ehub-twocol">
+                  <div class="pf-ehub-panel">
+                    <h6 class="pf-ehub-h6">Spent per month, by program</h6>
+                    <div class="pf-ehub-stack">
+                      <span class="pf-ehub-stackcol"><i style="height:6%;background:#1F3A5F"></i><em>Jan</em></span><span class="pf-ehub-stackcol"><i style="height:14%;background:#1F3A5F"></i><i style="height:6%;background:#0F6F63"></i><em>Feb</em></span><span class="pf-ehub-stackcol"><i style="height:10%;background:#1F3A5F"></i><i style="height:22%;background:#E4D7B9"></i><em>Mar</em></span><span class="pf-ehub-stackcol"><i style="height:18%;background:#1F3A5F"></i><i style="height:12%;background:#E4D7B9"></i><em>Apr</em></span><span class="pf-ehub-stackcol"><i style="height:10%;background:#1F3A5F"></i><em>May</em></span><span class="pf-ehub-stackcol"><i style="height:20%;background:#1F3A5F"></i><i style="height:10%;background:#E4D7B9"></i><em>Jun</em></span><span class="pf-ehub-stackcol"><i style="height:40%;background:#1F3A5F"></i><i style="height:30%;background:#E4D7B9"></i><em>Jul</em></span><span class="pf-ehub-stackcol"><i style="height:20%;background:#1F3A5F"></i><i style="height:10%;background:#0F6F63"></i><i style="height:18%;background:#CFC8BB"></i><em>Aug</em></span><span class="pf-ehub-stackcol"><i style="height:14%;background:#1F3A5F"></i><em>Sep</em></span><span class="pf-ehub-stackcol"><i style="height:8%;background:#1F3A5F"></i><i style="height:10%;background:#CFC8BB"></i><em>Oct</em></span><span class="pf-ehub-stackcol"><i style="height:30%;background:#1F3A5F"></i><i style="height:20%;background:#CFC8BB"></i><em>Nov</em></span><span class="pf-ehub-stackcol"><i style="height:12%;background:#1F3A5F"></i><em>Dec</em></span>
+                    </div>
+                    <ul class="pf-ehub-legend"><li><i style="background:#1F3A5F"></i>Ethical Bridge core</li><li><i style="background:#0F6F63"></i>Handova</li><li><i style="background:#E4D7B9"></i>Missions</li><li><i style="background:#5A3D7A"></i>Fundova</li><li><i style="background:#CFC8BB"></i>Shared / overhead</li></ul>
+                  </div>
+                  <div class="pf-ehub-panel pf-ehub-panel--alert">
+                    <h6 class="pf-ehub-h6">Needs attention</h6>
+                    <ul class="pf-ehub-attention">
+                      <li><b>Owed to the owner: USD —</b><small>Costs the founder paid that the LLC will pay back.</small></li>
+                      <li><b>Wise AUD: never imported</b><small>Import the Wise statement to check nothing is missing · due</small></li>
+                      <li><b>Wise EUR: never imported</b><small>Import the Wise statement to check nothing is missing · due</small></li>
+                      <li><b>Wise USD: never imported</b><small>Import the Wise statement to check nothing is missing · due</small></li>
+                    </ul>
+                  </div>
                 </div>
               </div>
 
