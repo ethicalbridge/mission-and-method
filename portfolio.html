@@ -18,7 +18,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800;6..12,900&display=swap">
 <link rel="stylesheet" href="styles.css?v=consent-1">
 <link rel="stylesheet" href="mission.css?v=a11y-colors-1">
-<link rel="stylesheet" href="planning-system.css?v=port-v6">
+<link rel="stylesheet" href="planning-system.css?v=port-v7">
 </head>
 <body data-page="portfolio">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -82,62 +82,46 @@
             <span class="pf-dot pf-dot-r"></span><span class="pf-dot pf-dot-y"></span><span class="pf-dot pf-dot-g"></span>
             <span class="pf-url">hub.ethicalbridge.org / overview</span>
           </div>
-          <div class="pf-hub">
+          <div class="pf-hub" data-pf-hub>
             <aside class="pf-hub-side">
               <div class="pf-hub-logo">EB<span>Hub</span></div>
               <ul>
-                <li class="is-active"><span class="pf-hub-ic"></span>Overview</li>
-                <li><span class="pf-hub-ic"></span>Organisations</li>
-                <li><span class="pf-hub-ic"></span>Allies</li>
-                <li><span class="pf-hub-ic"></span>Job Portals</li>
-                <li><span class="pf-hub-ic"></span>Universities</li>
-                <li><span class="pf-hub-ic"></span>Newsletter</li>
-                <li><span class="pf-hub-ic"></span>Tasks</li>
-                <li><span class="pf-hub-ic"></span>Coordination</li>
-                <li><span class="pf-hub-ic"></span>Policies</li>
-                <li><span class="pf-hub-ic"></span>MEAL</li>
-                <li><span class="pf-hub-ic"></span>Marketing</li>
-                <li><span class="pf-hub-ic"></span>Courses</li>
-                <li><span class="pf-hub-ic"></span>Finance</li>
-                <li><span class="pf-hub-ic"></span>Team &amp; access</li>
+                <li class="is-active" data-view="overview" tabindex="0" role="button"><span class="pf-hub-ic"></span>Overview</li>
+                <li data-view="organisations" tabindex="0" role="button"><span class="pf-hub-ic"></span>Organisations</li>
+                <li data-view="allies" tabindex="0" role="button"><span class="pf-hub-ic"></span>Allies</li>
+                <li data-view="portals" tabindex="0" role="button"><span class="pf-hub-ic"></span>Job Portals</li>
+                <li data-view="universities" tabindex="0" role="button"><span class="pf-hub-ic"></span>Universities</li>
+                <li data-view="newsletter" tabindex="0" role="button"><span class="pf-hub-ic"></span>Newsletter</li>
+                <li data-view="tasks" tabindex="0" role="button"><span class="pf-hub-ic"></span>Tasks</li>
+                <li data-view="coordination" tabindex="0" role="button"><span class="pf-hub-ic"></span>Coordination</li>
+                <li data-view="policies" tabindex="0" role="button"><span class="pf-hub-ic"></span>Policies</li>
+                <li data-view="meal" tabindex="0" role="button"><span class="pf-hub-ic"></span>MEAL</li>
+                <li data-view="marketing" tabindex="0" role="button"><span class="pf-hub-ic"></span>Marketing</li>
+                <li data-view="courses" tabindex="0" role="button"><span class="pf-hub-ic"></span>Courses</li>
+                <li data-view="finance" tabindex="0" role="button"><span class="pf-hub-ic"></span>Finance</li>
+                <li data-view="team" tabindex="0" role="button"><span class="pf-hub-ic"></span>Team &amp; access</li>
               </ul>
             </aside>
             <div class="pf-hub-main">
               <div class="pf-hub-topbar">
                 <div>
-                  <div class="pf-hub-crumb">Dashboard &rsaquo; Overview</div>
-                  <div class="pf-hub-h">Good morning, Julieta</div>
+                  <div class="pf-hub-crumb">Dashboard &rsaquo; <span data-pf-crumb>Overview</span></div>
+                  <div class="pf-hub-h" data-pf-h>Good morning, Julieta</div>
                 </div>
                 <div class="pf-hub-avatar">JC</div>
               </div>
+
+              <!-- ============ Overview ============ -->
+              <div class="pf-hub-view" data-view="overview">
               <div class="pf-hub-kpis">
-                <div class="pf-kpi">
-                  <span class="pf-kpi-k">Organisations supported</span>
-                  <span class="pf-kpi-v">42</span>
-                  <span class="pf-kpi-d pf-up">+6 this month</span>
-                </div>
-                <div class="pf-kpi">
-                  <span class="pf-kpi-k">Outreach sent</span>
-                  <span class="pf-kpi-v">1,248</span>
-                  <span class="pf-kpi-d pf-up">+184 this week</span>
-                </div>
-                <div class="pf-kpi">
-                  <span class="pf-kpi-k">Reply rate</span>
-                  <span class="pf-kpi-v">23%</span>
-                  <span class="pf-kpi-d pf-up">+2.1 pts</span>
-                </div>
-                <div class="pf-kpi">
-                  <span class="pf-kpi-k">MEAL coverage</span>
-                  <span class="pf-kpi-v">78%</span>
-                  <span class="pf-kpi-d">Strategy 2026&ndash;29</span>
-                </div>
+                <div class="pf-kpi"><span class="pf-kpi-k">Organisations supported</span><span class="pf-kpi-v">42</span><span class="pf-kpi-d pf-up">+6 this month</span></div>
+                <div class="pf-kpi"><span class="pf-kpi-k">Outreach sent</span><span class="pf-kpi-v">1,248</span><span class="pf-kpi-d pf-up">+184 this week</span></div>
+                <div class="pf-kpi"><span class="pf-kpi-k">Reply rate</span><span class="pf-kpi-v">23%</span><span class="pf-kpi-d pf-up">+2.1 pts</span></div>
+                <div class="pf-kpi"><span class="pf-kpi-k">MEAL coverage</span><span class="pf-kpi-v">78%</span><span class="pf-kpi-d">Strategy 2026&ndash;29</span></div>
               </div>
               <div class="pf-hub-two">
                 <div class="pf-hub-chart">
-                  <div class="pf-hub-chart-head">
-                    <b>Outreach by continent</b>
-                    <small>Last 90 days</small>
-                  </div>
+                  <div class="pf-hub-chart-head"><b>Outreach by continent</b><small>Last 90 days</small></div>
                   <div class="pf-bars">
                     <div class="pf-bar"><span style="height:88%"></span><small>AF</small></div>
                     <div class="pf-bar"><span style="height:62%"></span><small>AS</small></div>
@@ -148,70 +132,206 @@
                   </div>
                 </div>
                 <div class="pf-hub-queue">
-                  <div class="pf-hub-chart-head">
-                    <b>Today's queue</b>
-                    <small>6 tasks</small>
-                  </div>
+                  <div class="pf-hub-chart-head"><b>Today's queue</b><small>6 tasks</small></div>
                   <ul>
-                    <li><i class="pf-do pf-do-now"></i>Review HOPES brief <em>12m</em></li>
-                    <li><i class="pf-do"></i>Approve Asri comms pack <em>8m</em></li>
+                    <li><i class="pf-do pf-do-now"></i>Review Organisation A brief <em>12m</em></li>
+                    <li><i class="pf-do"></i>Approve Organisation B comms pack <em>8m</em></li>
                     <li><i class="pf-do"></i>Send outreach batch · LATAM <em>20m</em></li>
                     <li><i class="pf-do pf-do-done"></i>Publish MEAL Q4 report</li>
                     <li><i class="pf-do pf-do-done"></i>Update partner CRM</li>
                   </ul>
                 </div>
               </div>
+              </div>
+
+              <!-- ============ Organisations ============ -->
+              <div class="pf-hub-view" data-view="organisations" hidden>
+                <div class="pf-hub-kpis">
+                  <div class="pf-kpi"><span class="pf-kpi-k">Organisations in CRM</span><span class="pf-kpi-v">3,873</span><span class="pf-kpi-d">Africa 542 · Asia 1,440 · Europe 943 · Oceania 145 · Americas 803</span></div>
+                  <div class="pf-kpi"><span class="pf-kpi-k">Emailed · Outreach 2</span><span class="pf-kpi-v">117</span><span class="pf-kpi-d">still to send today</span></div>
+                  <div class="pf-kpi"><span class="pf-kpi-k">Already engaged</span><span class="pf-kpi-v">4</span><span class="pf-kpi-d pf-up">141 not engaged yet</span></div>
+                  <div class="pf-kpi"><span class="pf-kpi-k">Replies this round</span><span class="pf-kpi-v">0</span><span class="pf-kpi-d">0% of delivered · bounced 0</span></div>
+                </div>
+                <table class="pf-htab">
+                  <thead><tr><th>Region</th><th>Orgs</th><th>Emailed</th><th>To send</th><th>Replies</th><th>Bounces</th></tr></thead>
+                  <tbody>
+                    <tr><td>Africa</td><td>542</td><td>128</td><td>18</td><td>21</td><td>3</td></tr>
+                    <tr><td>Asia</td><td>1,440</td><td>412</td><td>67</td><td>88</td><td>12</td></tr>
+                    <tr><td>Europe</td><td>943</td><td>301</td><td>22</td><td>72</td><td>7</td></tr>
+                    <tr><td>Oceania</td><td>145</td><td>4</td><td>117</td><td>0</td><td>0</td></tr>
+                    <tr><td>The Americas</td><td>803</td><td>241</td><td>14</td><td>51</td><td>5</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <!-- ============ Allies ============ -->
+              <div class="pf-hub-view" data-view="allies" hidden>
+                <div class="pf-hub-strip"><b>Allies</b><small>Mission-aligned networks and platforms of NGOs: strategic alliances, outreach, calls and agreements.</small></div>
+                <table class="pf-htab">
+                  <thead><tr><th>Ally</th><th>Type</th><th>Stage</th><th>Last touch</th></tr></thead>
+                  <tbody>
+                    <tr><td>Ally A</td><td>Global network · health</td><td><span class="pf-htag pf-htag--ok">Agreement signed</span></td><td>12 Dec</td></tr>
+                    <tr><td>Ally B</td><td>Regional network · Latin America</td><td><span class="pf-htag pf-htag--wait">In conversation</span></td><td>4 Dec</td></tr>
+                    <tr><td>Ally C</td><td>Sector platform · education</td><td><span class="pf-htag pf-htag--wait">Awaiting call</span></td><td>28 Nov</td></tr>
+                    <tr><td>Ally D</td><td>Umbrella body · Europe</td><td><span class="pf-htag">Intro sent</span></td><td>22 Nov</td></tr>
+                    <tr><td>Ally E</td><td>Fiscal sponsor · USA</td><td><span class="pf-htag pf-htag--ok">Agreement signed</span></td><td>11 Nov</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <!-- ============ Job Portals ============ -->
+              <div class="pf-hub-view" data-view="portals" hidden>
+                <div class="pf-hub-strip"><b>Job Portals</b><small>Every ethical and NGO job portal mapped: what they charge, who runs them, which are allies and which are competitors.</small></div>
+                <div class="pf-hub-kpis">
+                  <div class="pf-kpi"><span class="pf-kpi-k">Portals mapped</span><span class="pf-kpi-v">64</span></div>
+                  <div class="pf-kpi"><span class="pf-kpi-k">Allies</span><span class="pf-kpi-v">11</span></div>
+                  <div class="pf-kpi"><span class="pf-kpi-k">Competitors</span><span class="pf-kpi-v">38</span></div>
+                  <div class="pf-kpi"><span class="pf-kpi-k">Free</span><span class="pf-kpi-v">22</span></div>
+                </div>
+                <table class="pf-htab">
+                  <thead><tr><th>Portal</th><th>Fee</th><th>Runs on</th><th>Status</th></tr></thead>
+                  <tbody>
+                    <tr><td>Portal A</td><td>USD 120 / post</td><td>WP + custom</td><td><span class="pf-htag pf-htag--wait">Competitor</span></td></tr>
+                    <tr><td>Portal B</td><td>Free</td><td>Notion</td><td><span class="pf-htag pf-htag--ok">Ally</span></td></tr>
+                    <tr><td>Portal C</td><td>USD 60 / post</td><td>Custom</td><td><span class="pf-htag">Neutral</span></td></tr>
+                    <tr><td>Portal D</td><td>Membership</td><td>LinkedIn group</td><td><span class="pf-htag pf-htag--wait">Competitor</span></td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <!-- ============ Universities ============ -->
+              <div class="pf-hub-view" data-view="universities" hidden>
+                <div class="pf-hub-strip"><b>Universities</b><small>Promoting Handova to students, staff and alumni: outreach, conversations and map.</small></div>
+                <div class="pf-hub-kpis">
+                  <div class="pf-kpi"><span class="pf-kpi-k">Universities contacted</span><span class="pf-kpi-v">182</span></div>
+                  <div class="pf-kpi"><span class="pf-kpi-k">Career-services replies</span><span class="pf-kpi-v">34</span></div>
+                  <div class="pf-kpi"><span class="pf-kpi-k">Student orgs engaged</span><span class="pf-kpi-v">21</span></div>
+                  <div class="pf-kpi"><span class="pf-kpi-k">Alumni signups</span><span class="pf-kpi-v">87</span></div>
+                </div>
+              </div>
+
+              <!-- ============ Newsletter ============ -->
+              <div class="pf-hub-view" data-view="newsletter" hidden>
+                <div class="pf-hub-strip"><b>Newsletter</b><small>Subscribers from Brevo, matched to organisations, and the newsletters sent.</small></div>
+                <div class="pf-hub-kpis">
+                  <div class="pf-kpi"><span class="pf-kpi-k">Subscribers</span><span class="pf-kpi-v">4,112</span><span class="pf-kpi-d pf-up">+287 this month</span></div>
+                  <div class="pf-kpi"><span class="pf-kpi-k">Average open rate</span><span class="pf-kpi-v">41%</span></div>
+                  <div class="pf-kpi"><span class="pf-kpi-k">Average click rate</span><span class="pf-kpi-v">9.2%</span></div>
+                  <div class="pf-kpi"><span class="pf-kpi-k">Newsletters sent</span><span class="pf-kpi-v">18</span></div>
+                </div>
+                <table class="pf-htab">
+                  <thead><tr><th>Issue</th><th>Sent</th><th>Open</th><th>Click</th></tr></thead>
+                  <tbody>
+                    <tr><td>How to say no to a bad donor</td><td>22 Dec</td><td>44%</td><td>11%</td></tr>
+                    <tr><td>MEAL for small teams, part 2</td><td>8 Dec</td><td>42%</td><td>10%</td></tr>
+                    <tr><td>What a safeguarding policy actually does</td><td>24 Nov</td><td>39%</td><td>8%</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <!-- ============ Tasks ============ -->
+              <div class="pf-hub-view" data-view="tasks" hidden>
+                <div class="pf-hub-strip"><b>Tasks</b><small>Work plans for Ethical Bridge, Handova and GrantHaven, with weekly routines and progress.</small></div>
+                <div class="pf-hub-three">
+                  <div class="pf-hub-panel"><b>Ethical Bridge · this week</b><ul class="pf-hub-list"><li>Finish Q4 MEAL report <em>on track</em></li><li>Review ally agreement draft <em>due Fri</em></li><li>Weekly: Monday standup + outreach batch</li></ul></div>
+                  <div class="pf-hub-panel"><b>Handova · this week</b><ul class="pf-hub-list"><li>Resolve Professional-chosen bottleneck <em>late</em></li><li>Ship endorsements feature <em>in review</em></li><li>Weekly: pairings review + match sweep</li></ul></div>
+                  <div class="pf-hub-panel"><b>GrantHaven · this week</b><ul class="pf-hub-list"><li>Finalise donor verification SOP <em>on track</em></li><li>Translate pricing page to ES + FR <em>due Mon</em></li><li>Weekly: 3 new verified donors</li></ul></div>
+                </div>
+              </div>
+
+              <!-- ============ Coordination ============ -->
+              <div class="pf-hub-view" data-view="coordination" hidden>
+                <div class="pf-hub-strip"><b>Coordination</b><small>The Year 1 work plan: what is late, who holds which work until each role is hired, the workload and how the plan links to the strategy and MEAL.</small></div>
+                <div class="pf-hub-kpis">
+                  <div class="pf-kpi"><span class="pf-kpi-k">Workstreams</span><span class="pf-kpi-v">18</span></div>
+                  <div class="pf-kpi"><span class="pf-kpi-k">On track</span><span class="pf-kpi-v">12</span><span class="pf-kpi-d pf-up">67%</span></div>
+                  <div class="pf-kpi"><span class="pf-kpi-k">Late</span><span class="pf-kpi-v">4</span><span class="pf-kpi-d">attention needed</span></div>
+                  <div class="pf-kpi"><span class="pf-kpi-k">Roles to hire</span><span class="pf-kpi-v">3</span><span class="pf-kpi-d">held by Julieta until hired</span></div>
+                </div>
+              </div>
+
+              <!-- ============ Policies ============ -->
+              <div class="pf-hub-view" data-view="policies" hidden>
+                <div class="pf-hub-strip"><b>Policies</b><small>Policies and procedures for Ethical Bridge, Handova and GrantHaven: versions, owners, review dates and sign-offs.</small></div>
+                <table class="pf-htab">
+                  <thead><tr><th>Policy</th><th>Owner</th><th>Version</th><th>Last review</th><th>Status</th></tr></thead>
+                  <tbody>
+                    <tr><td>Safeguarding</td><td>Julieta</td><td>v2.1</td><td>14 Nov 2026</td><td><span class="pf-htag pf-htag--ok">Signed off</span></td></tr>
+                    <tr><td>Code of conduct</td><td>Julieta</td><td>v1.3</td><td>22 Oct 2026</td><td><span class="pf-htag pf-htag--ok">Signed off</span></td></tr>
+                    <tr><td>Data protection (GDPR)</td><td>Julieta</td><td>v2.0</td><td>3 Nov 2026</td><td><span class="pf-htag pf-htag--ok">Signed off</span></td></tr>
+                    <tr><td>Conflict of interest</td><td>Julieta</td><td>v1.1</td><td>18 Sep 2026</td><td><span class="pf-htag pf-htag--wait">Review due Jan</span></td></tr>
+                    <tr><td>Financial controls</td><td>Julieta</td><td>v1.0</td><td>27 Oct 2026</td><td><span class="pf-htag pf-htag--ok">Signed off</span></td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <!-- ============ MEAL ============ -->
+              <div class="pf-hub-view" data-view="meal" hidden>
+                <div class="pf-hub-strip"><b>MEAL 2026&ndash;2029</b><small>Monitoring, evaluation, accountability and learning: objectives, baselines, targets and results.</small></div>
+                <table class="pf-htab">
+                  <thead><tr><th>Objective</th><th>Indicator</th><th>Baseline</th><th>Target 2029</th><th>Progress</th></tr></thead>
+                  <tbody>
+                    <tr><td>Reach small NGOs</td><td># of orgs supported</td><td>12</td><td>500</td><td><div class="pf-prog"><span style="width:8%"></span></div></td></tr>
+                    <tr><td>Pair with expert help</td><td># of handovers delivered</td><td>18</td><td>1,200</td><td><div class="pf-prog"><span style="width:14%"></span></div></td></tr>
+                    <tr><td>Fund the work</td><td># of grants matched via GH</td><td>0</td><td>250</td><td><div class="pf-prog"><span style="width:0%"></span></div></td></tr>
+                    <tr><td>Raise the standard</td><td># of policies published</td><td>5</td><td>24</td><td><div class="pf-prog"><span style="width:38%"></span></div></td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <!-- ============ Marketing ============ -->
+              <div class="pf-hub-view" data-view="marketing" hidden>
+                <div class="pf-hub-strip"><b>Marketing</b><small>Personas, who fits each initiative, what we say, where and when: the strategy on one page, with the plan and the numbers.</small></div>
+                <div class="pf-hub-three">
+                  <div class="pf-hub-panel"><b>Persona 01 · Overstretched founder</b><p>Small-NGO lead, wears every hat, no fundraising team. Fits Handova + GrantHaven.</p></div>
+                  <div class="pf-hub-panel"><b>Persona 02 · Mid-size ED</b><p>Director of a 10-30 person org, strategy and MEAL gaps. Fits all three initiatives.</p></div>
+                  <div class="pf-hub-panel"><b>Persona 03 · Mission-aligned professional</b><p>Legal / M&E / fundraising practitioner wanting pro-bono hours. Fits Handova as expert.</p></div>
+                </div>
+              </div>
+
+              <!-- ============ Courses ============ -->
+              <div class="pf-hub-view" data-view="courses" hidden>
+                <div class="pf-hub-strip"><b>Courses</b><small>The courses moved from Method into Impact, to review and finish before they go on the public site.</small></div>
+                <table class="pf-htab">
+                  <thead><tr><th>Course</th><th>Modules</th><th>Status</th><th>Review</th></tr></thead>
+                  <tbody>
+                    <tr><td>01 · Clarify</td><td>8</td><td><span class="pf-htag pf-htag--ok">Content ready</span></td><td>Dec 2026</td></tr>
+                    <tr><td>02 · Organise</td><td>9</td><td><span class="pf-htag pf-htag--wait">Review in progress</span></td><td>&mdash;</td></tr>
+                    <tr><td>03 · Prove &amp; Show</td><td>7</td><td><span class="pf-htag pf-htag--wait">Review in progress</span></td><td>&mdash;</td></tr>
+                    <tr><td>04 · Protect</td><td>10</td><td><span class="pf-htag">Draft</span></td><td>&mdash;</td></tr>
+                    <tr><td>05 · Sustain &amp; Run</td><td>8</td><td><span class="pf-htag">Draft</span></td><td>&mdash;</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <!-- ============ Finance ============ -->
+              <div class="pf-hub-view" data-view="finance" hidden>
+                <div class="pf-hub-strip"><b>Finance</b><small>Spending and income for Ethical Bridge, Handova and GrantHaven, with invoices and receipts.</small></div>
+                <div class="pf-hub-kpis">
+                  <div class="pf-kpi"><span class="pf-kpi-k">Income YTD</span><span class="pf-kpi-v">€48,210</span><span class="pf-kpi-d pf-up">Grants + fees</span></div>
+                  <div class="pf-kpi"><span class="pf-kpi-k">Spending YTD</span><span class="pf-kpi-v">€31,420</span><span class="pf-kpi-d">Hosting · tools · contractors</span></div>
+                  <div class="pf-kpi"><span class="pf-kpi-k">Runway</span><span class="pf-kpi-v">14 mo</span><span class="pf-kpi-d">at current burn</span></div>
+                  <div class="pf-kpi"><span class="pf-kpi-k">Open invoices</span><span class="pf-kpi-v">3</span><span class="pf-kpi-d">total €4,900</span></div>
+                </div>
+              </div>
+
+              <!-- ============ Team & access ============ -->
+              <div class="pf-hub-view" data-view="team" hidden>
+                <div class="pf-hub-strip"><b>Team &amp; access</b><small>Invite people to the hub and choose what each person can do.</small></div>
+                <table class="pf-htab">
+                  <thead><tr><th>Member</th><th>Role</th><th>Scope</th><th>Status</th></tr></thead>
+                  <tbody>
+                    <tr><td>Julieta Castiñeira de Dios</td><td>Admin</td><td>All tools</td><td><span class="pf-htag pf-htag--ok">Active</span></td></tr>
+                    <tr><td>Team seat · reserved</td><td>Editor</td><td>CRM + Newsletter</td><td><span class="pf-htag">Invited</span></td></tr>
+                    <tr><td>Team seat · reserved</td><td>Finance</td><td>Finance + Invoices</td><td><span class="pf-htag">Open</span></td></tr>
+                  </tbody>
+                </table>
+              </div>
+
             </div>
           </div>
         </div>
       </figure>
-
-      <div class="pf-ancillary">
-        <figure class="pf-anci pf-anci--meal reveal" style="--delay:120ms">
-          <figcaption class="pf-showcase-cap">
-            <b data-i18n="portfolio.eb.show2.label">MEAL framework</b>
-            <span data-i18n="portfolio.eb.show2.sub">Inputs to impact, five steps. The chain the board signs off on.</span>
-          </figcaption>
-          <div class="pf-meal" aria-hidden="true">
-            <div class="pf-meal-step"><span>01</span><b>Inputs</b><small>Funding, team, tools</small></div>
-            <div class="pf-meal-arr">&rarr;</div>
-            <div class="pf-meal-step"><span>02</span><b>Activities</b><small>Strategy, MEAL, comms</small></div>
-            <div class="pf-meal-arr">&rarr;</div>
-            <div class="pf-meal-step"><span>03</span><b>Outputs</b><small>Deliverables shipped</small></div>
-            <div class="pf-meal-arr">&rarr;</div>
-            <div class="pf-meal-step"><span>04</span><b>Outcomes</b><small>Capacity gained</small></div>
-            <div class="pf-meal-arr">&rarr;</div>
-            <div class="pf-meal-step pf-meal-impact"><span>05</span><b>Impact</b><small>Lives changed</small></div>
-          </div>
-        </figure>
-        <figure class="pf-anci pf-anci--brand reveal" style="--delay:160ms">
-          <figcaption class="pf-showcase-cap">
-            <b data-i18n="portfolio.eb.show3.label">Brand system</b>
-            <span data-i18n="portfolio.eb.show3.sub">Palette, type, mark &mdash; from brand manual v2.</span>
-          </figcaption>
-          <div class="pf-brand" aria-hidden="true">
-            <div class="pf-brand-mark">
-              <svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="M8 34 C14 20, 34 20, 40 34" stroke="#fffaf3" stroke-width="3.5" fill="none" stroke-linecap="round"/><circle cx="24" cy="26" r="3" fill="#f8ca68"/></svg>
-              <div>
-                <b>Ethical Bridge</b>
-                <small>Where small NGOs find what they're missing</small>
-              </div>
-            </div>
-            <div class="pf-brand-palette">
-              <span style="background:#16746e" title="Teal"></span>
-              <span style="background:#123c48" title="Deep"></span>
-              <span style="background:#c04a28" title="Coral"></span>
-              <span style="background:#f8ca68" title="Sun"></span>
-              <span style="background:#d8eee2" title="Mint"></span>
-              <span style="background:#fffaf3;border:1px solid #d8dfd9" title="Cream"></span>
-            </div>
-            <div class="pf-brand-type">
-              <div class="pf-brand-serif">DM Serif Display</div>
-              <div class="pf-brand-sans">Nunito Sans · Display &middot; Body &middot; UI</div>
-            </div>
-          </div>
-        </figure>
-      </div>
 
     </div>
   </section>
@@ -244,61 +364,70 @@
 
       <figure class="pf-showcase pf-showcase--hero reveal" style="--delay:80ms">
         <figcaption class="pf-showcase-cap">
-          <b data-i18n="portfolio.hd.show1.label">The matching engine</b>
-          <span data-i18n="portfolio.hd.show1.sub">What a needs-to-offers pairing looks like inside the admin.</span>
+          <b data-i18n="portfolio.hd.show1.label">Needs and contributions pipeline</b>
+          <span data-i18n="portfolio.hd.show1.sub">The admin board the team runs the day from &mdash; where every stage lives, and which one is the bottleneck.</span>
         </figcaption>
         <div class="pf-browser pf-browser--hd" aria-hidden="true">
           <div class="pf-browser-chrome">
             <span class="pf-dot pf-dot-r"></span><span class="pf-dot pf-dot-y"></span><span class="pf-dot pf-dot-g"></span>
-            <span class="pf-url">handova.org / admin / queue</span>
+            <span class="pf-url">handova.org / admin / needs</span>
           </div>
-          <div class="pf-match">
-            <div class="pf-match-col">
-              <div class="pf-match-hd">Needs in queue <em>3</em></div>
-              <article class="pf-match-card">
-                <header><span class="pf-match-flag">AF</span><b>Organisation A</b></header>
-                <p>Legal brief &mdash; asylum pathways support</p>
-                <div class="pf-cardfoot"><span>Region · Central Asia</span><span>Urgent</span></div>
-              </article>
-              <article class="pf-match-card">
-                <header><span class="pf-match-flag">ID</span><b>Organisation B</b></header>
-                <p>Donor deck &mdash; conservation funding</p>
-                <div class="pf-cardfoot"><span>Region · Southeast Asia</span><span>2 weeks</span></div>
-              </article>
-              <article class="pf-match-card">
-                <header><span class="pf-match-flag">SL</span><b>Organisation C</b></header>
-                <p>MEAL template &mdash; quarterly impact reporting</p>
-                <div class="pf-cardfoot"><span>Region · West Africa</span><span>Ongoing</span></div>
-              </article>
+          <div class="pf-pipe">
+            <header class="pf-pipe-head">
+              <h4>Needs and contributions</h4>
+              <small>The numbers above each column count the rows waiting at that step. Click one to see only those.</small>
+            </header>
+            <div class="pf-pipe-stages">
+              <div class="pf-pipe-stage"><span class="pf-pipe-stage-k">Sent for review</span><b class="pf-pipe-stage-v">0</b><em class="pf-pipe-stage-dash">&mdash;</em></div>
+              <div class="pf-pipe-stage pf-pipe-stage--wait"><span class="pf-pipe-stage-k">Approved</span><b class="pf-pipe-stage-v">2</b><span class="pf-pipe-chip pf-pipe-chip--org">Organisation</span><em class="pf-pipe-wait">2 waiting too long</em></div>
+              <div class="pf-pipe-stage pf-pipe-stage--wait"><span class="pf-pipe-stage-k">First application</span><b class="pf-pipe-stage-v">2</b><div class="pf-pipe-chip-row"><span class="pf-pipe-chip pf-pipe-chip--org">Organisation</span><span class="pf-pipe-chip pf-pipe-chip--pro">Professional</span></div><em class="pf-pipe-wait">1 waiting too long</em></div>
+              <div class="pf-pipe-stage pf-pipe-stage--neck"><span class="pf-pipe-bottle">BOTTLENECK</span><span class="pf-pipe-stage-k">Professional chosen</span><b class="pf-pipe-stage-v">3</b><span class="pf-pipe-chip pf-pipe-chip--org">Organisation</span><em class="pf-pipe-wait">3 waiting too long</em></div>
+              <div class="pf-pipe-stage"><span class="pf-pipe-stage-k">Agreement signed</span><b class="pf-pipe-stage-v">0</b><em class="pf-pipe-stage-dash">&mdash;</em></div>
+              <div class="pf-pipe-stage pf-pipe-stage--wait"><span class="pf-pipe-stage-k">First call</span><b class="pf-pipe-stage-v">2</b><div class="pf-pipe-chip-row"><span class="pf-pipe-chip pf-pipe-chip--org">Organisation</span><span class="pf-pipe-chip pf-pipe-chip--pro">Professional</span></div><em class="pf-pipe-wait">2 waiting too long</em></div>
+              <div class="pf-pipe-stage pf-pipe-stage--wait"><span class="pf-pipe-stage-k">Hours logged</span><b class="pf-pipe-stage-v">2</b><span class="pf-pipe-chip pf-pipe-chip--org">Organisation</span><em class="pf-pipe-wait">1 waiting too long</em></div>
+              <div class="pf-pipe-stage"><span class="pf-pipe-stage-k">Work delivered</span><b class="pf-pipe-stage-v">0</b><em class="pf-pipe-stage-dash">&mdash;</em></div>
+              <div class="pf-pipe-stage pf-pipe-stage--wait"><span class="pf-pipe-stage-k">Endorsed</span><b class="pf-pipe-stage-v">1</b><span class="pf-pipe-chip pf-pipe-chip--org">Organisation</span><em class="pf-pipe-wait">1 waiting too long</em></div>
             </div>
-            <div class="pf-match-mid" aria-hidden="true">
-              <svg viewBox="0 0 120 240" preserveAspectRatio="none" class="pf-match-lines">
-                <path d="M0,36 C60,36 60,36 120,36" stroke="#c04a28" stroke-width="1.8" fill="none" stroke-dasharray="4 4"/>
-                <path d="M0,116 C60,116 60,116 120,116" stroke="#c04a28" stroke-width="1.8" fill="none" stroke-dasharray="4 4"/>
-                <path d="M0,196 C60,196 60,196 120,196" stroke="#c04a28" stroke-width="1.8" fill="none" stroke-dasharray="4 4"/>
-              </svg>
-              <div class="pf-match-score" style="top:11%">92<small>%</small></div>
-              <div class="pf-match-score" style="top:44%">88<small>%</small></div>
-              <div class="pf-match-score" style="top:78%">95<small>%</small></div>
-            </div>
-            <div class="pf-match-col pf-match-col--r">
-              <div class="pf-match-hd">Experts available <em>58</em></div>
-              <article class="pf-match-card pf-match-card--offer">
-                <header><span class="pf-match-flag pf-match-flag--off">BE</span><b>Asylum lawyer</b></header>
-                <p>12 yrs · international asylum law</p>
-                <div class="pf-cardfoot"><span>Pro-bono</span><span>&le; 10h / mo</span></div>
-              </article>
-              <article class="pf-match-card pf-match-card--offer">
-                <header><span class="pf-match-flag pf-match-flag--off">DK</span><b>Fundraising lead</b></header>
-                <p>7 yrs · conservation fundraising</p>
-                <div class="pf-cardfoot"><span>Pro-bono</span><span>&le; 6h / mo</span></div>
-              </article>
-              <article class="pf-match-card pf-match-card--offer">
-                <header><span class="pf-match-flag pf-match-flag--off">AR</span><b>M&amp;E consultant</b></header>
-                <p>9 yrs · frontline NGO monitoring & evaluation</p>
-                <div class="pf-cardfoot"><span>Pro-bono</span><span>&le; 8h / mo</span></div>
-              </article>
-            </div>
+            <table class="pf-pipe-rows">
+              <thead><tr><th>Need</th><th>Sent for review</th><th>Approved</th><th>First application</th><th>Professional chosen</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td><b>Fundraising and resources mobilisation</b><small>Organisation A &middot; West Africa</small></td>
+                  <td><span class="pf-pipe-cell pf-pipe-cell--done">&check; 13 Nov</span></td>
+                  <td><span class="pf-pipe-cell pf-pipe-cell--wait"><em>Organisation</em>Sent back for changes<small>&#9201; waiting 46 days</small></span></td>
+                  <td></td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td><b>Renforcer notre stratégie de financement</b><small>Organisation B &middot; West Africa &middot; 3 reminders, last 25 Dec</small></td>
+                  <td><span class="pf-pipe-cell pf-pipe-cell--done">&check; 23 Nov</span></td>
+                  <td><span class="pf-pipe-cell pf-pipe-cell--wait"><em>Organisation</em>Sent back for changes<small>&#9201; waiting 15 days</small></span></td>
+                  <td></td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td><b>Actualización y modernización de página web</b><small>Organisation C &middot; Central America &middot; 4 reminders, last 1 Dec</small></td>
+                  <td><span class="pf-pipe-cell pf-pipe-cell--done">&check; 16 Nov</span></td>
+                  <td><span class="pf-pipe-cell pf-pipe-cell--done">&check; 16 Nov</span></td>
+                  <td><span class="pf-pipe-cell pf-pipe-cell--wait"><em>Organisation</em>Apply-by date passed<small>&#9201; waiting 29 days</small></span></td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td><b>Monitoring and Evaluation System and framework</b><small>Organisation D &middot; Central Africa &middot; 7 reminders, last 16 Dec</small></td>
+                  <td><span class="pf-pipe-cell pf-pipe-cell--done">&check; 16 Nov</span></td>
+                  <td><span class="pf-pipe-cell pf-pipe-cell--done">&check; 29 Dec</span></td>
+                  <td><span class="pf-pipe-cell pf-pipe-cell--open"><em>Professional</em>Open until 10 Jan<small>waiting today</small></span></td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td><b>Creative graphic designer</b><small>Organisation E &middot; Southeast Asia</small></td>
+                  <td><span class="pf-pipe-cell pf-pipe-cell--done">&check; 26 Oct</span></td>
+                  <td><span class="pf-pipe-cell pf-pipe-cell--done">&check; 11 Nov</span></td>
+                  <td><span class="pf-pipe-cell pf-pipe-cell--done">&check; 24 Nov</span></td>
+                  <td><span class="pf-pipe-cell pf-pipe-cell--wait"><em>Organisation</em>1 to answer<small>&#9201; waiting 35 days</small></span></td>
+                </tr>
+              </tbody>
+            </table>
           </div>
         </div>
       </figure>
@@ -347,15 +476,15 @@
           <div class="pf-pairs" aria-hidden="true">
             <article>
               <header><span class="pf-pairs-flag">AF</span><b>Organisation A</b></header>
-              <p>Afghanistan &middot; asylum &amp; refugee legal support</p>
+              <p>Central Asia &middot; asylum &amp; refugee legal support</p>
             </article>
             <article>
               <header><span class="pf-pairs-flag">ID</span><b>Organisation B</b></header>
-              <p>Indonesia &middot; community-based marine conservation</p>
+              <p>Southeast Asia &middot; marine conservation</p>
             </article>
             <article>
               <header><span class="pf-pairs-flag">SL</span><b>Organisation C</b></header>
-              <p>Sierra Leone &middot; women &amp; children in rural areas</p>
+              <p>West Africa &middot; women &amp; children in rural areas</p>
             </article>
           </div>
         </figure>
@@ -530,6 +659,69 @@
             </div>
           </div>
 
+          <!-- Second JM mock: the journey map with clustered counts + sample fichas -->
+          <div class="pf-mini-mock pf-mini-mock--jmworld" aria-hidden="true">
+            <div class="pf-browser-chrome pf-browser-chrome--tight">
+              <span class="pf-dot pf-dot-r"></span><span class="pf-dot pf-dot-y"></span><span class="pf-dot pf-dot-g"></span>
+              <span class="pf-url">julimapea.com / journey</span>
+            </div>
+            <div class="pf-jmworld">
+              <div class="pf-jmworld-count"><b>10,472</b><span>on the map</span><em>See all &rarr;</em></div>
+              <div class="pf-jmworld-map">
+                <svg viewBox="0 0 640 310" width="100%" height="100%" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+                  <defs><linearGradient id="jmwocean" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#cfe0f0"/><stop offset="1" stop-color="#b5cfe3"/></linearGradient></defs>
+                  <rect width="640" height="310" fill="url(#jmwocean)"/>
+                  <g fill="#e8e0ca" stroke="#d4c9ab" stroke-width=".4">
+                    <path d="M40,80 Q85,60 135,70 Q180,80 185,105 Q195,145 170,170 Q130,180 95,180 Q60,175 45,150 Q30,120 40,95 Z"/>
+                    <path d="M95,180 Q130,190 155,220 Q145,250 115,260 Q90,255 85,230 Q85,205 95,195 Z"/>
+                    <path d="M235,55 Q305,45 355,70 Q385,100 370,135 Q330,165 285,160 Q245,150 235,115 Z"/>
+                    <path d="M280,165 Q320,175 345,205 Q340,240 315,250 Q290,245 275,215 Q270,185 280,170 Z"/>
+                    <path d="M400,35 Q470,30 540,55 Q580,85 580,130 Q540,160 490,160 Q420,150 405,110 Q395,65 400,45 Z"/>
+                    <path d="M510,155 Q550,165 575,180 Q565,205 540,205 Q515,200 510,175 Z"/>
+                  </g>
+                  <!-- Ethical Bridge label pin (Patagonia region) -->
+                  <text x="290" y="260" font-family="DM Sans,sans-serif" font-size="8" font-weight="700" fill="#D96145" text-anchor="middle">· ethical bridge ·</text>
+                </svg>
+                <!-- clustered count markers (blue = places, terracotta = verified / ethical) -->
+                <span class="pf-jmw-cl pf-jmw-cl--n" style="left:11%;top:22%">29</span>
+                <span class="pf-jmw-cl" style="left:19%;top:30%">50</span>
+                <span class="pf-jmw-cl pf-jmw-cl--n" style="left:16%;top:46%">264</span>
+                <span class="pf-jmw-cl pf-jmw-cl--n" style="left:21%;top:52%">372</span>
+                <span class="pf-jmw-cl" style="left:28%;top:56%">13</span>
+                <span class="pf-jmw-cl pf-jmw-cl--n" style="left:25%;top:72%">404</span>
+                <span class="pf-jmw-cl pf-jmw-cl--n" style="left:31%;top:78%">115</span>
+                <span class="pf-jmw-cl pf-jmw-cl--big" style="left:26%;top:88%">3,397</span>
+                <span class="pf-jmw-cl pf-jmw-cl--n" style="left:48%;top:34%">596</span>
+                <span class="pf-jmw-cl pf-jmw-cl--n" style="left:55%;top:34%">373</span>
+                <span class="pf-jmw-cl pf-jmw-cl--n" style="left:48%;top:50%">351</span>
+                <span class="pf-jmw-cl pf-jmw-cl--n" style="left:55%;top:68%">351</span>
+                <span class="pf-jmw-cl" style="left:62%;top:68%">145</span>
+                <span class="pf-jmw-cl pf-jmw-cl--n" style="left:62%;top:82%">135</span>
+                <span class="pf-jmw-cl pf-jmw-cl--n" style="left:78%;top:62%">361</span>
+                <span class="pf-jmw-cl pf-jmw-cl--n" style="left:85%;top:70%">383</span>
+                <span class="pf-jmw-cl" style="left:88%;top:88%">35</span>
+                <span class="pf-jmw-cl pf-jmw-cl--home" style="left:14%;top:28%" title="pinned place"></span>
+                <span class="pf-jmw-cl pf-jmw-cl--home" style="left:14%;top:48%" title="pinned place"></span>
+                <span class="pf-jmw-cl pf-jmw-cl--home" style="left:12%;top:70%" title="pinned place"></span>
+              </div>
+              <!-- Two sample "fichas" (place cards) -->
+              <div class="pf-jmficha-grid">
+                <article class="pf-jmficha">
+                  <span class="pf-jmficha-tag">ECO-LODGE &middot; BORNEO</span>
+                  <b>Rainforest stay &middot; Dayak-led</b>
+                  <p>Community-run eco-lodge with profit-share back to the longhouse.</p>
+                  <div class="pf-jmficha-meta"><span>&#10024; Partner since 2026</span><span>5% to local cooperative</span></div>
+                </article>
+                <article class="pf-jmficha">
+                  <span class="pf-jmficha-tag">FAIR-TRADE CAFÉ &middot; LISBON</span>
+                  <b>Café specialising in producer-direct beans</b>
+                  <p>Direct-trade sourcing, fair wages, surplus to a youth literacy project.</p>
+                  <div class="pf-jmficha-meta"><span>&#10024; Verified 2026</span><span>Dedicated giving day</span></div>
+                </article>
+              </div>
+            </div>
+          </div>
+
           <ul class="pf-mini-tags" aria-label="What's built for Julimapea">
             <li data-i18n="portfolio.jm.tags.editorial">Editorial voice</li>
             <li data-i18n="portfolio.jm.tags.method">5-step method</li>
@@ -678,5 +870,24 @@
              portfolio.final.*)
 -->
 
+<script>
+(()=>{const hub=document.querySelector('[data-pf-hub]');if(!hub)return;
+const lis=hub.querySelectorAll('.pf-hub-side li[data-view]');
+const views=hub.querySelectorAll('.pf-hub-view[data-view]');
+const crumb=hub.querySelector('[data-pf-crumb]');
+const head=hub.querySelector('[data-pf-h]');
+const greetings={overview:'Good morning, Julieta',organisations:'Organisations',allies:'Allies',portals:'Job Portals',universities:'Universities',newsletter:'Newsletter',tasks:'Tasks',coordination:'Coordination',policies:'Policies',meal:'MEAL 2026–2029',marketing:'Marketing',courses:'Courses',finance:'Finance',team:'Team & access'};
+function show(view){
+  lis.forEach(li=>li.classList.toggle('is-active',li.dataset.view===view));
+  views.forEach(v=>v.hidden=v.dataset.view!==view);
+  if(crumb)crumb.textContent=(lis.length?[...lis].find(l=>l.dataset.view===view)?.textContent.trim():view);
+  if(head)head.textContent=greetings[view]||view;
+}
+lis.forEach(li=>{
+  li.addEventListener('click',()=>show(li.dataset.view));
+  li.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show(li.dataset.view);}});
+});
+})();
+</script>
 </body>
 </html>
