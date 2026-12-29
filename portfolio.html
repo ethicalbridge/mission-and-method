@@ -18,7 +18,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800;6..12,900&display=swap">
 <link rel="stylesheet" href="styles.css?v=consent-1">
 <link rel="stylesheet" href="mission.css?v=a11y-colors-1">
-<link rel="stylesheet" href="planning-system.css?v=port-v16">
+<link rel="stylesheet" href="planning-system.css?v=port-v17">
 </head>
 <body data-page="portfolio">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -1033,7 +1033,7 @@
       <figure class="pf-showcase pf-showcase--hero reveal" style="--delay:80ms">
         <figcaption class="pf-showcase-cap">
           <b data-i18n="portfolio.jm.show1.label">Journey Map</b>
-          <span data-i18n="portfolio.jm.show1.sub">13,055 researched places on one global map. Filter by continent, country, or kind of place &mdash; parks, mountains, beaches, wildlife, museums.</span>
+          <span data-i18n="portfolio.jm.show1.sub">13,055 researched places on one global map. Filter by continent, country, or kind of place. <u>Hover a pulsing pin</u> to see a real place card &mdash; written in-house, photo credited, with a path to the full page.</span>
         </figcaption>
         <div class="pf-mini-mock pf-mini-mock--jmmap" aria-hidden="true">
           <div class="pf-browser-chrome pf-browser-chrome--tight">
@@ -1105,7 +1105,34 @@
                 <span class="pf-jm-pin" style="top:52%;left:30%">90</span>
                 <span class="pf-jm-pin" style="top:62%;left:28%">38</span>
                 <span class="pf-jm-pin pf-jm-pin--big" style="top:72%;left:19%">868</span>
-                <span class="pf-jm-pin pf-jm-pin--big" style="top:76%;left:16%">1350</span>
+                <span class="pf-jm-pin pf-jm-pin--big pf-jm-pin--pop" style="top:76%;left:16%" tabindex="0">1350
+                  <span class="pf-jm-popup" role="tooltip" aria-hidden="true">
+                    <span class="pf-jm-popup-img">
+                      <span class="pf-jm-popup-ph">
+                        <span class="pf-jm-popup-sky"></span>
+                        <span class="pf-jm-popup-mt"></span>
+                        <span class="pf-jm-popup-grass"></span>
+                      </span>
+                      <span class="pf-jm-popup-close">&times;</span>
+                      <span class="pf-jm-popup-credit">Photo: <u>alq666</u>, CC BY-SA 2.0</span>
+                    </span>
+                    <span class="pf-jm-popup-body">
+                      <span class="pf-jm-eyebrow"><i>&#9650;</i>National parks &amp; reserves</span>
+                      <span class="pf-jm-popup-title">Reserva La Payunia</span>
+                      <span class="pf-jm-popup-loc">Malarg&uuml;e, Mendoza, Argentina</span>
+                      <span class="pf-jm-popup-lead">Vast volcanic reserve south of Malarg&uuml;e, with more than 800 cones. Candidate for the World Heritage List.</span>
+                      <span class="pf-jm-popup-sec">
+                        <span class="pf-jm-popup-h">Why visit</span>
+                        <span class="pf-jm-popup-p">The Los Volcanes circuit crosses black lava plains such as Pampas Negras, with guanacos along the way. Six stops.</span>
+                      </span>
+                      <span class="pf-jm-popup-sec">
+                        <span class="pf-jm-popup-h">Admission</span>
+                        <span class="pf-jm-popup-p">Since Sep 2026, Los Volcanes: ARS 15,000 Argentines, 17,000 Latin Americans, 20,000 others. Santa Mar&iacute;a volcano: 18/22/25,000. Reduced for Mendoza residents. Free under 12.</span>
+                      </span>
+                      <span class="pf-jm-popup-cta"><span class="pf-jm-btn pf-jm-btn--p">See more details</span><span class="pf-jm-btn pf-jm-btn--o">Open in Google Maps</span></span>
+                    </span>
+                  </span>
+                </span>
                 <span class="pf-jm-pin pf-jm-pin--big" style="top:72%;left:24%">2382</span>
                 <span class="pf-jm-pin" style="top:88%;left:17%">842</span>
                 <span class="pf-jm-pin" style="top:20%;left:52%">27</span>
@@ -1154,47 +1181,6 @@
       </figure>
 
       <figure class="pf-showcase reveal" style="--delay:140ms">
-        <figcaption class="pf-showcase-cap">
-          <b data-i18n="portfolio.jm.show2.label">Place popup on the map</b>
-          <span data-i18n="portfolio.jm.show2.sub">Each place carries a photo, credit, eyebrow, lead, &ldquo;Why visit&rdquo; and &ldquo;Admission&rdquo; sections &mdash; written in-house, licensed properly, with a path to the full page.</span>
-        </figcaption>
-        <div class="pf-mini-mock pf-mini-mock--jmpopup" aria-hidden="true">
-          <div class="pf-browser-chrome pf-browser-chrome--tight">
-            <span class="pf-dot pf-dot-r"></span><span class="pf-dot pf-dot-y"></span><span class="pf-dot pf-dot-g"></span>
-            <span class="pf-url">julimapea.com / map &middot; Reserva La Payunia</span>
-          </div>
-          <div class="pf-jm-popupbg">
-            <div class="pf-jm-popup">
-              <div class="pf-jm-popup-img">
-                <div class="pf-jm-popup-ph" aria-hidden="true">
-                  <span class="pf-jm-popup-sky"></span>
-                  <span class="pf-jm-popup-mt"></span>
-                  <span class="pf-jm-popup-grass"></span>
-                </div>
-                <button class="pf-jm-popup-close" aria-label="Close">&times;</button>
-                <div class="pf-jm-popup-credit">Photo: <u>alq666</u>, CC BY-SA 2.0</div>
-              </div>
-              <div class="pf-jm-popup-body">
-                <div class="pf-jm-eyebrow"><i>&#9650;</i>National parks &amp; reserves</div>
-                <h4 class="pf-jm-popup-title">Reserva La Payunia</h4>
-                <p class="pf-jm-popup-loc">Malarg&uuml;e, Mendoza, Argentina</p>
-                <p class="pf-jm-popup-lead">Vast volcanic reserve south of Malarg&uuml;e, with more than 800 cones. It is a candidate for the World Heritage List, not yet inscribed.</p>
-                <div class="pf-jm-popup-sec">
-                  <h5>Why visit</h5>
-                  <p>The Los Volcanes circuit crosses black lava plains such as Pampas Negras, with guanacos along the way. It has six stops.</p>
-                </div>
-                <div class="pf-jm-popup-sec">
-                  <h5>Admission</h5>
-                  <p>Since September 2026, Los Volcanes: ARS 15,000 Argentines, 17,000 Latin Americans, 20,000 others. Santa Mar&iacute;a volcano: 18,000, 22,000 and 25,000. Guide not included. Reduced for Mendoza residents. Free under 12, for pensioners with proof and people with disabilities.</p>
-                </div>
-                <div class="pf-jm-popup-cta"><span class="pf-jm-btn pf-jm-btn--p">See more details</span><span class="pf-jm-btn pf-jm-btn--o">Open in Google Maps</span></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </figure>
-
-      <figure class="pf-showcase reveal" style="--delay:200ms">
         <figcaption class="pf-showcase-cap">
           <b data-i18n="portfolio.jm.show3.label">Full place page</b>
           <span data-i18n="portfolio.jm.show3.sub">Pink research band on top, cream editorial body below &mdash; Why visit, Access, Visitor considerations &mdash; plus a sidebar for Admission, Contact, Google Maps link and the official website.</span>
