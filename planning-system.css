@@ -676,10 +676,11 @@
    ===================================================================== */
 
 /* Project accent colours --------------------------------------------- */
-.pf-case--eb{--pf-accent:#16746e;--pf-accent-soft:#e6f1ef;--pf-accent-dark:#0f5a56}
-.pf-case--hd{--pf-accent:#c04a28;--pf-accent-soft:#fbe3d9;--pf-accent-dark:#9d3b1f}
-.pf-case--gh{--pf-accent:#2e8056;--pf-accent-soft:#e2f0e8;--pf-accent-dark:#235f41}
-.pf-case--jm{--pf-accent:#c5881e;--pf-accent-soft:#f8ecd2;--pf-accent-dark:#9a6a16}
+/* Real brand palettes verified against each site's own CSS and SVG */
+.pf-case--eb{--pf-accent:#1F3A5F;--pf-accent-soft:#BCD0E6;--pf-accent-dark:#152a46}
+.pf-case--hd{--pf-accent:#0f6f63;--pf-accent-soft:#cfe6e0;--pf-accent-dark:#123e3a;--pf-accent-dot:#b85c38}
+.pf-case--gh{--pf-accent:#5a3d7a;--pf-accent-soft:#ece6f3;--pf-accent-dark:#2b1d3d;--pf-accent-gold:#e8a33d}
+.pf-case--jm{--pf-accent:#D96145;--pf-accent-soft:#fbe4d9;--pf-accent-dark:#203b36;--pf-accent-marigold:#EFB84D}
 
 /* Hero — quicknav strip ---------------------------------------------- */
 /* (Hero .sp-lead inherits max-width:none from the base .sp-hero rule — kept per
@@ -730,15 +731,18 @@
 .pf-url{margin-left:14px;font-family:'Nunito Sans',system-ui,sans-serif;font-size:12.5px;font-weight:700;color:var(--muted,#546974);letter-spacing:.01em;padding:4px 12px;background:#fff;border-radius:999px;border:1px solid #e3ddd1}
 
 /* --- Ethical Bridge Hub mock ---------------------------------------- */
-.pf-hub{display:grid;grid-template-columns:220px 1fr;min-height:480px}
-.pf-hub-side{background:var(--deep,#123c48);color:#fff;padding:22px 16px;display:flex;flex-direction:column;gap:6px}
-.pf-hub-logo{font-family:'DM Serif Display',Georgia,serif;font-size:26px;line-height:1;color:#fff;margin:0 4px 20px;display:flex;align-items:baseline;gap:4px}
-.pf-hub-logo span{font-family:'Nunito Sans',system-ui,sans-serif;font-size:11px;font-weight:900;letter-spacing:.2em;text-transform:uppercase;color:#f8ca68}
-.pf-hub-side ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:2px}
-.pf-hub-side li{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:9px;font-size:13px;font-weight:700;color:#cbdcde;letter-spacing:.02em}
-.pf-hub-side li.is-active{background:rgba(255,255,255,.08);color:#fff}
-.pf-hub-ic{width:14px;height:14px;border-radius:4px;background:rgba(255,255,255,.18);flex-shrink:0}
-.pf-hub-side li.is-active .pf-hub-ic{background:#f8ca68}
+/* EB Staff Hub — real design: sand background + Deep Blue, Inter, 70-80% neutrals.
+   Matches ethical-bridge/public/hub/ design system v1 (Nov 2026). */
+.pf-hub{display:grid;grid-template-columns:230px 1fr;min-height:520px;font-family:Inter,system-ui,sans-serif}
+.pf-hub-side{background:#F6F3EE;color:#1F3A5F;padding:20px 14px;display:flex;flex-direction:column;gap:3px;border-right:1px solid #E4D7B9}
+.pf-hub-logo{font-family:Inter,system-ui,sans-serif;font-size:14px;font-weight:800;letter-spacing:-.01em;color:#1F3A5F;margin:0 8px 18px;display:flex;align-items:center;gap:8px;padding-bottom:16px;border-bottom:1px solid #E4D7B9}
+.pf-hub-logo::before{content:"";width:28px;height:28px;border-radius:7px;background:#1F3A5F;flex-shrink:0;position:relative}
+.pf-hub-logo span{font-family:Inter,system-ui,sans-serif;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#6A655C}
+.pf-hub-side ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:1px}
+.pf-hub-side li{display:flex;align-items:center;gap:10px;padding:7px 11px;border-radius:7px;font-size:12.5px;font-weight:500;color:#1F3A5F;letter-spacing:0;cursor:default}
+.pf-hub-side li.is-active{background:#BCD0E6;color:#152a46;font-weight:700}
+.pf-hub-ic{width:12px;height:12px;border-radius:3px;background:#CFC8BB;flex-shrink:0}
+.pf-hub-side li.is-active .pf-hub-ic{background:#1F3A5F}
 .pf-hub-main{padding:26px 28px 30px;background:#fafbf9;display:flex;flex-direction:column;gap:20px}
 .pf-hub-topbar{display:flex;justify-content:space-between;align-items:center;gap:16px}
 .pf-hub-crumb{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--muted,#546974);margin-bottom:4px}
@@ -1094,3 +1098,23 @@
 .pf-jm3-steps article small{font-family:'DM Mono',ui-monospace,monospace;font-size:8.5px;font-weight:700;letter-spacing:.14em;color:#9e452f;text-transform:uppercase;margin-top:3px}
 .pf-jm3-steps article b{font-family:'DM Sans','Nunito Sans',system-ui,sans-serif;font-size:11px;font-weight:600;color:#203b36;line-height:1.25}
 @media(max-width:620px){.pf-jm3-hero{grid-template-columns:1fr;gap:16px;padding:18px 18px 16px}.pf-jm3-head{font-size:26px}.pf-jm3-map{height:180px}.pf-jm3-steps{grid-template-columns:1fr 1fr;padding:0 18px 18px}.pf-jm3-steps article{border-right:0;border-bottom:1px solid #e5e8df;padding:10px 6px}}
+
+/* ==== GrantHaven v2 — second row (donor map + weekly brief) ==== */
+.pf-gh2-sub{display:grid;grid-template-columns:1.4fr 1fr;gap:12px;padding:0 24px 24px}
+.pf-gh2-donormap{background:#231838;border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:9px;overflow:hidden}
+.pf-gh2-donormap-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.pf-gh2-donormap-head b{font-family:'DM Serif Display','Newsreader',Georgia,serif;font-weight:500;font-size:13px;color:#f6f3ec;letter-spacing:-.005em}
+.pf-gh2-world{position:relative;height:130px;border-radius:7px;overflow:hidden;background:#2b1d3d}
+.pf-gh2-world svg{display:block}
+.pf-gh2-chips{display:flex;flex-wrap:wrap;gap:6px}
+.pf-gh2-chips span{background:rgba(255,255,255,.08);color:#d9cbe6;font-size:9.5px;font-weight:700;letter-spacing:.04em;padding:3px 8px;border-radius:999px;border:1px solid rgba(255,255,255,.12)}
+.pf-gh2-brief{background:#e8a33d;color:#2b1d3d;border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:7px;box-shadow:0 10px 24px rgba(0,0,0,.2)}
+.pf-gh2-brief .pf-gh2-widget-eyebrow{color:#5a3d12;font-weight:900}
+.pf-gh2-brief b{font-family:'DM Serif Display','Newsreader',Georgia,serif;font-weight:500;font-size:16px;line-height:1.12;color:#2b1d3d;letter-spacing:-.005em}
+.pf-gh2-brief ul{list-style:none;padding:0;margin:4px 0;display:flex;flex-direction:column;gap:3px;font-size:11.5px;color:#4a2f06;font-weight:600}
+.pf-gh2-brief ul em{font-style:normal;font-weight:900;color:#2b1d3d;font-size:13px;margin-right:4px}
+.pf-gh2-brief-cta{display:inline-flex;align-items:center;font-size:11px;font-weight:900;letter-spacing:.08em;color:#2b1d3d;text-transform:uppercase;margin-top:auto;padding-top:5px;border-top:1px solid rgba(43,29,61,.25)}
+@media(max-width:620px){.pf-gh2-sub{grid-template-columns:1fr;padding:0 18px 18px}}
+
+/* Handova EB-link dot colour override (uses the terracotta dot from the real logo) */
+.pf-case--hd .pf-eb-link .pf-eb-dot{background:var(--pf-accent-dot,#b85c38)}
