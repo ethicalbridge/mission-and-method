@@ -18,7 +18,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800;6..12,900&display=swap">
 <link rel="stylesheet" href="styles.css?v=consent-1">
 <link rel="stylesheet" href="mission.css?v=a11y-colors-1">
-<link rel="stylesheet" href="planning-system.css?v=port-v8">
+<link rel="stylesheet" href="planning-system.css?v=port-v9">
 </head>
 <body data-page="portfolio">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -231,11 +231,49 @@
 
               <!-- ============ Tasks ============ -->
               <div class="pf-hub-view" data-view="tasks" hidden>
-                <div class="pf-hub-strip"><b>Tasks</b><small>Work plans for Ethical Bridge, Handova and GrantHaven, with weekly routines and progress.</small></div>
-                <div class="pf-hub-three">
-                  <div class="pf-hub-panel"><b>Ethical Bridge · this week</b><ul class="pf-hub-list"><li>Finish Q4 MEAL report <em>on track</em></li><li>Review ally agreement draft <em>due Fri</em></li><li>Weekly: Monday standup + outreach batch</li></ul></div>
-                  <div class="pf-hub-panel"><b>Handova · this week</b><ul class="pf-hub-list"><li>Resolve Professional-chosen bottleneck <em>late</em></li><li>Ship endorsements feature <em>in review</em></li><li>Weekly: pairings review + match sweep</li></ul></div>
-                  <div class="pf-hub-panel"><b>GrantHaven · this week</b><ul class="pf-hub-list"><li>Finalise donor verification SOP <em>on track</em></li><li>Translate pricing page to ES + FR <em>due Mon</em></li><li>Weekly: 3 new verified donors</li></ul></div>
+                <!-- Space tabs: one per project space, each re-brands the tool area -->
+                <div class="pf-tk-spaces" role="tablist" aria-label="Space">
+                  <button type="button" role="tab" aria-selected="true" class="pf-tk-tab is-on" data-sp="eb"><span class="pf-tk-mark pf-tk-mark--eb">EB</span><span>Ethical Bridge</span><span class="pf-tk-count">12</span></button>
+                  <button type="button" role="tab" aria-selected="false" class="pf-tk-tab" data-sp="hd"><span class="pf-tk-mark pf-tk-mark--hd">HD</span><span>Handova</span><span class="pf-tk-count">8</span></button>
+                  <button type="button" role="tab" aria-selected="false" class="pf-tk-tab" data-sp="gh"><span class="pf-tk-mark pf-tk-mark--gh">GH</span><span>GrantHaven</span><span class="pf-tk-count">5</span></button>
+                </div>
+                <!-- Tool area is branded by [data-space] in the real app -->
+                <div class="pf-tk-app" data-space="eb">
+                  <header class="pf-tk-head">
+                    <div class="pf-tk-head-id">
+                      <p class="pf-tk-eyebrow">Tasks</p>
+                      <h3 class="pf-tk-title">Ethical Bridge</h3>
+                      <p class="pf-tk-tag">Build the parent organisation and keep it steady. Weekly routines + Year-1 work plan.</p>
+                    </div>
+                    <div class="pf-tk-head-actions">
+                      <button type="button" class="pf-tk-btn pf-tk-btn--sec">&nbsp;Units&nbsp;</button>
+                      <button type="button" class="pf-tk-btn pf-tk-btn--pri">+ New task</button>
+                    </div>
+                  </header>
+                  <div class="pf-tk-progress">
+                    <div class="pf-tk-stats">
+                      <button class="pf-tk-stat" type="button"><span class="pf-tk-n">4</span><span class="pf-tk-lab"><i class="pf-tk-dot pf-tk-dot--ns"></i>Not started</span></button>
+                      <button class="pf-tk-stat" type="button"><span class="pf-tk-n">5</span><span class="pf-tk-lab"><i class="pf-tk-dot pf-tk-dot--on"></i>Ongoing</span></button>
+                      <button class="pf-tk-stat" type="button"><span class="pf-tk-n">3</span><span class="pf-tk-lab"><i class="pf-tk-dot pf-tk-dot--dn"></i>Done</span></button>
+                      <button class="pf-tk-stat pf-tk-stat--over" type="button"><span class="pf-tk-n">2</span><span class="pf-tk-lab">&#9888; Overdue</span></button>
+                    </div>
+                    <div class="pf-tk-meter-wrap"><p class="pf-tk-meter-head"><b>25% done</b><span>3 of 12 tasks</span></p><div class="pf-tk-meter"><span style="width:25%"></span></div></div>
+                  </div>
+                  <nav class="pf-tk-views" aria-label="Views"><a class="pf-tk-vlink is-on">&#9776; List</a><a class="pf-tk-vlink">&#9783; Board</a><a class="pf-tk-vlink">&#128197; Week <span class="pf-tk-badge">2/5</span></a><a class="pf-tk-vlink">&#128196; Glance</a></nav>
+                  <div class="pf-tk-toolbar">
+                    <div class="pf-tk-search"><input type="search" placeholder="Search tasks, notes and units" aria-label="Search tasks"></div>
+                    <button type="button" class="pf-tk-btn pf-tk-btn--sec">&#9881; Filters <span class="pf-tk-badge">0</span></button>
+                    <p class="pf-tk-count">12 tasks</p>
+                  </div>
+                  <div class="pf-tk-list">
+                    <article class="pf-tk-row"><i class="pf-tk-dot pf-tk-dot--on"></i><div class="pf-tk-body"><b>Finish Q4 MEAL report</b><small>MEAL &middot; Ongoing &middot; Due Fri 3 Jan</small></div><span class="pf-tk-unit">MEAL</span></article>
+                    <article class="pf-tk-row"><i class="pf-tk-dot pf-tk-dot--ns"></i><div class="pf-tk-body"><b>Review ally agreement draft</b><small>Allies &middot; Not started &middot; Due Fri 2 Jan</small></div><span class="pf-tk-unit">Allies</span></article>
+                    <article class="pf-tk-row pf-tk-row--over"><i class="pf-tk-dot pf-tk-dot--on"></i><div class="pf-tk-body"><b>Publish safeguarding v2.1 to the policies page</b><small>Policies &middot; Ongoing &middot; Overdue by 3 days</small></div><span class="pf-tk-unit">Policies</span></article>
+                    <article class="pf-tk-row"><i class="pf-tk-dot pf-tk-dot--on"></i><div class="pf-tk-body"><b>Weekly outreach batch · Oceania</b><small>CRM &middot; Ongoing &middot; Recurring, Mon</small></div><span class="pf-tk-unit">CRM</span></article>
+                    <article class="pf-tk-row"><i class="pf-tk-dot pf-tk-dot--dn"></i><div class="pf-tk-body"><b>Sign off marketing strategy page</b><small>Marketing &middot; Done 28 Dec</small></div><span class="pf-tk-unit">Marketing</span></article>
+                    <article class="pf-tk-row pf-tk-row--over"><i class="pf-tk-dot pf-tk-dot--ns"></i><div class="pf-tk-body"><b>Hire finance lead</b><small>Coordination &middot; Not started &middot; Overdue by 11 days</small></div><span class="pf-tk-unit">Coordination</span></article>
+                    <article class="pf-tk-row"><i class="pf-tk-dot pf-tk-dot--ns"></i><div class="pf-tk-body"><b>Translate newsletter #18 to ES</b><small>Newsletter &middot; Not started &middot; Due Mon 6 Jan</small></div><span class="pf-tk-unit">Newsletter</span></article>
+                  </div>
                 </div>
               </div>
 
@@ -329,6 +367,20 @@
               </div>
 
             </div>
+          </div>
+        </div>
+      </figure>
+
+      <figure class="pf-showcase reveal" style="--delay:120ms">
+        <figcaption class="pf-showcase-cap">
+          <b>The video</b>
+          <span>A short film I made for Ethical Bridge — the one-minute explainer at the top of the site.</span>
+        </figcaption>
+        <div class="pf-video pf-video--eb" role="img" aria-label="Ethical Bridge explainer video">
+          <button class="pf-video-play" type="button" aria-label="Play"></button>
+          <div class="pf-video-meta">
+            <div><b>Ethical Bridge · The explainer</b><small>Where small NGOs find what they're missing</small></div>
+            <span class="pf-video-len">1:02</span>
           </div>
         </div>
       </figure>
@@ -433,62 +485,91 @@
       </figure>
 
       <div class="pf-ancillary">
-        <figure class="pf-anci pf-anci--bot reveal" style="--delay:120ms">
+        <figure class="pf-showcase reveal" style="--delay:140ms">
           <figcaption class="pf-showcase-cap">
-            <b data-i18n="portfolio.hd.show2.label">The bottleneck</b>
-            <span data-i18n="portfolio.hd.show2.sub">Many needs in, few matches out &mdash; where the real work is.</span>
+            <b>Messages</b>
+            <span>Real-time conversation thread between the organisation, the professional and system updates (meetings, agreements, endorsements).</span>
           </figcaption>
-          <div class="pf-bot" aria-hidden="true">
-            <div class="pf-bot-in">
-              <b>180</b>
-              <small>Needs intake / month</small>
+          <div class="pf-hub-chat" aria-hidden="true">
+            <div class="pf-hub-chat-head">
+              <b>Organisation A × Pro P1</b>
+              <small>Need · Legal brief · asylum pathways support</small>
             </div>
-            <div class="pf-bot-neck">
-              <svg viewBox="0 0 160 120" width="100%" height="100%" aria-hidden="true">
-                <path d="M0,10 L70,50 L70,70 L0,110" fill="rgba(15,111,99,.14)"/>
-                <path d="M160,10 L90,50 L90,70 L160,110" fill="rgba(15,111,99,.14)"/>
-                <circle cx="80" cy="60" r="18" fill="#0f6f63"/>
-                <circle cx="80" cy="60" r="7" fill="#b85c38"/>
-                <g stroke="#fff" stroke-width="2" stroke-linecap="round">
-                  <path d="M80 48 L80 44"/>
-                  <path d="M80 76 L80 72"/>
-                  <path d="M68 60 L64 60"/>
-                  <path d="M96 60 L92 60"/>
-                  <path d="M71 51 L68 48"/>
-                  <path d="M89 69 L92 72"/>
-                  <path d="M89 51 L92 48"/>
-                  <path d="M71 69 L68 72"/>
-                </g>
-              </svg>
-              <span class="pf-bot-lbl">Matching engine</span>
+            <div class="pf-hub-chat-list">
+              <div class="pf-hub-msg">
+                <div class="pf-hub-msg-av">OA</div>
+                <div>
+                  <div class="pf-hub-msg-head"><b>Organisation A</b><time>Mon 15:04</time></div>
+                  <div class="pf-hub-msg-bubble">Thanks for applying. Our deadline is 10 Jan and the brief fits your profile well. Could you share a sample of a similar brief?</div>
+                </div>
+              </div>
+              <div class="pf-hub-msg pf-hub-msg--pro">
+                <div class="pf-hub-msg-av">P1</div>
+                <div>
+                  <div class="pf-hub-msg-head"><b>Pro P1 · Asylum lawyer</b><time>Mon 16:22</time></div>
+                  <div class="pf-hub-msg-bubble">Here is a redacted version from a 2026 case &mdash; I can tailor to EU reception context in two drafts.</div>
+                </div>
+              </div>
+              <div class="pf-hub-msg pf-hub-msg--sys">
+                <div class="pf-hub-msg-av">&#128197;</div>
+                <div>
+                  <div class="pf-hub-msg-head"><b>Handova</b><time>Tue 09:10</time></div>
+                  <div class="pf-hub-msg-bubble">Call proposed for <b>Thu 8 Jan · 14:00 CET</b> (12:00 for the organisation). Both sides to confirm.</div>
+                </div>
+              </div>
+              <div class="pf-hub-msg">
+                <div class="pf-hub-msg-av">OA</div>
+                <div>
+                  <div class="pf-hub-msg-head"><b>Organisation A</b><time>Tue 09:44</time></div>
+                  <div class="pf-hub-msg-bubble">Confirmed. We'll dial in from Google Meet — I'll send the link in the invite.</div>
+                </div>
+              </div>
             </div>
-            <div class="pf-bot-out">
-              <b>28</b>
-              <small>Quality pairings / month</small>
-            </div>
+            <div class="pf-hub-chat-compose"><input type="text" placeholder="Write a message…" aria-label="Write a message"><button type="button">Send</button></div>
           </div>
         </figure>
-        <figure class="pf-anci pf-anci--pair reveal" style="--delay:160ms">
+
+        <figure class="pf-showcase reveal" style="--delay:180ms">
           <figcaption class="pf-showcase-cap">
-            <b data-i18n="portfolio.hd.show3.label">Real pairings</b>
-            <span data-i18n="portfolio.hd.show3.sub">Three organisations, three fields, three continents. Names anonymised.</span>
+            <b>Calendar</b>
+            <span>Calls planned inside the conversation. Each side sees both time zones; only confirmed calls become joinable.</span>
           </figcaption>
-          <div class="pf-pairs" aria-hidden="true">
-            <article>
-              <header><span class="pf-pairs-flag">AF</span><b>Organisation A</b></header>
-              <p>Central Asia &middot; asylum &amp; refugee legal support</p>
-            </article>
-            <article>
-              <header><span class="pf-pairs-flag">ID</span><b>Organisation B</b></header>
-              <p>Southeast Asia &middot; marine conservation</p>
-            </article>
-            <article>
-              <header><span class="pf-pairs-flag">SL</span><b>Organisation C</b></header>
-              <p>West Africa &middot; women &amp; children in rural areas</p>
-            </article>
+          <div class="pf-hub-cal" aria-hidden="true">
+            <div class="pf-hub-cal-head"><h5>Upcoming calls</h5><small>3 scheduled</small></div>
+            <div class="pf-hub-cal-list">
+              <article class="pf-hub-meet">
+                <div class="pf-hub-meet-day"><b>08</b><small>Jan</small></div>
+                <div class="pf-hub-meet-body"><b>Legal brief kickoff</b><small>Organisation A × Pro P1 <em>Google Meet</em></small></div>
+                <div class="pf-hub-meet-tz"><span><b>14:00&ndash;14:30</b> CET</span><span>12:00 · their time</span><span class="pf-hub-meet-state pf-hub-meet-state--conf">CONFIRMED</span></div>
+              </article>
+              <article class="pf-hub-meet">
+                <div class="pf-hub-meet-day"><b>11</b><small>Jan</small></div>
+                <div class="pf-hub-meet-body"><b>Donor deck review</b><small>Organisation B × Pro P2 <em>Zoom</em></small></div>
+                <div class="pf-hub-meet-tz"><span><b>10:00&ndash;10:45</b> WIB</span><span>04:00 · my time</span><span class="pf-hub-meet-state pf-hub-meet-state--pend">PENDING</span></div>
+              </article>
+              <article class="pf-hub-meet">
+                <div class="pf-hub-meet-day"><b>15</b><small>Jan</small></div>
+                <div class="pf-hub-meet-body"><b>MEAL template walkthrough</b><small>Organisation C × Pro P3 <em>Jitsi</em></small></div>
+                <div class="pf-hub-meet-tz"><span><b>09:30&ndash;10:15</b> GMT</span><span>10:30 · my time</span><span class="pf-hub-meet-state pf-hub-meet-state--conf">CONFIRMED</span></div>
+              </article>
+            </div>
           </div>
         </figure>
       </div>
+
+      <figure class="pf-showcase reveal" style="--delay:220ms">
+        <figcaption class="pf-showcase-cap">
+          <b>The demo video</b>
+          <span>A 1:39 explainer that anchors the home page &mdash; written, edited and produced in-house.</span>
+        </figcaption>
+        <div class="pf-video" role="img" aria-label="Handova demo video">
+          <button class="pf-video-play" type="button" aria-label="Play"></button>
+          <div class="pf-video-meta">
+            <div><b>Handova · How it works</b><small>Skilled professionals contributing to the needs locally led organisations define.</small></div>
+            <span class="pf-video-len">1:39</span>
+          </div>
+        </div>
+      </figure>
 
     </div>
   </section>
