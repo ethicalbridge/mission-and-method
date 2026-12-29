@@ -1031,26 +1031,32 @@
 
 /* ==== GrantHaven v2 mock — based on real fundova.org source ==== */
 .pf-gh2{background:linear-gradient(160deg,#2b1d3d 0%,#3a2852 100%);color:#f6f3ec;padding:0;overflow:hidden}
-.pf-gh2-nav{display:flex;align-items:center;gap:14px;padding:12px 18px;border-bottom:1px solid rgba(255,255,255,.08);font-family:'Nunito Sans',system-ui,sans-serif}
-.pf-gh2-brand{display:flex;align-items:center;gap:7px;font-size:14px;font-weight:600;letter-spacing:-.02em;color:#f6f3ec}
-.pf-gh2-links{display:flex;align-items:center;gap:12px;margin-left:auto;font-size:10px;color:#d9cbe6}
-.pf-gh2-links em{font-style:normal;font-weight:600}
-.pf-gh2-lang{background:rgba(255,255,255,.1);padding:3px 8px;border-radius:999px;letter-spacing:.06em}
-.pf-gh2-hero{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;padding:22px 24px 26px;align-items:start}
-.pf-gh2-hero-copy{display:flex;flex-direction:column;gap:9px}
+.pf-mini-mock--gh2{background:linear-gradient(145deg,#2b1d3d 0%,#3d2a52 55%,#2b1d3d 100%);border:1px solid #1b1028;border-radius:14px;overflow:hidden;box-shadow:0 20px 48px rgba(43,29,61,.25)}
+.pf-mini-mock--gh2 .pf-browser-chrome{background:#1b1028;border-bottom:1px solid #000}
+.pf-mini-mock--gh2 .pf-url{background:#2b1d3d;color:#c8b4df}
+.pf-gh2-nav{display:flex;align-items:center;gap:14px;padding:14px 22px;border-bottom:1px solid rgba(255,255,255,.08);font-family:'Nunito Sans',system-ui,sans-serif}
+.pf-gh2-brand{display:flex;align-items:center;gap:9px;font-size:15px;font-weight:700;letter-spacing:-.02em;color:#f6f3ec;font-family:'DM Serif Display',Georgia,serif;font-style:italic}
+.pf-gh2-brand i{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;background:#e8a33d;color:#2b1d3d;font-family:'Nunito Sans',system-ui,sans-serif;font-style:normal;font-weight:800;font-size:10px;letter-spacing:.05em;border-radius:6px}
+.pf-gh2-links{display:flex;align-items:center;gap:18px;margin-left:auto;font-size:11px;color:#d9cbe6}
+.pf-gh2-links em{font-style:normal;font-weight:600;color:#d9cbe6}
+.pf-gh2-lang{background:rgba(232,163,61,.14);border:1px solid rgba(232,163,61,.35);color:#f3d08a;padding:4px 10px;border-radius:999px;letter-spacing:.08em;font-weight:800;font-size:10px}
+.pf-gh2-hero{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;padding:36px 32px 40px;align-items:center}
+.pf-gh2-hero-copy{display:flex;flex-direction:column;gap:14px}
 .pf-gh2-eb{display:inline-flex;align-items:center;gap:7px;background:rgba(232,163,61,.14);border:1px solid rgba(232,163,61,.35);padding:4px 10px;border-radius:999px;font-size:10.5px;font-weight:600;color:#f3d08a;letter-spacing:.02em;align-self:flex-start}
 .pf-gh2-eb i{width:6px;height:6px;border-radius:50%;background:#e8a33d}
 .pf-gh2-eb b{font-weight:800;color:#f6e3b8}
-.pf-gh2-kicker{font-size:9.5px;font-weight:900;letter-spacing:.16em;color:#d9cbe6;text-transform:uppercase;margin-top:4px}
-.pf-gh2-head{font-family:'DM Serif Display','Newsreader',Georgia,serif;font-weight:500;font-size:28px;line-height:1.04;margin:0;color:#f6f3ec;letter-spacing:-.015em}
-.pf-gh2-head em{font-style:normal;color:#e8a33d;display:block}
-.pf-gh2-hero-copy p{margin:4px 0 0;font-size:12.5px;line-height:1.5;color:#d9cbe6;max-width:34ch}
-.pf-gh2-tiers{display:flex;gap:7px;margin-top:7px;flex-wrap:wrap}
+.pf-gh2-kicker{font-size:10.5px;font-weight:900;letter-spacing:.18em;color:#e8a33d;text-transform:uppercase;margin:0}
+.pf-gh2-head{font-family:'DM Serif Display','Newsreader',Georgia,serif;font-weight:500;font-size:34px;line-height:1.05;margin:0;color:#f6f3ec;letter-spacing:-.015em}
+.pf-gh2-head em{font-style:normal;color:#e8a33d;display:block;margin-top:2px}
+.pf-gh2-hero-copy p{margin:0;font-size:14px;line-height:1.55;color:#d9cbe6;max-width:40ch}
+.pf-gh2-tiers{display:flex;gap:16px;margin:8px 0 0;flex-wrap:wrap;padding-top:14px;border-top:1px solid rgba(255,255,255,.1);font-size:11.5px;color:#d9cbe6}
+.pf-gh2-tier{display:inline-flex;align-items:center;gap:5px}
+.pf-gh2-tier b{color:#f6e3b8;font-weight:800}
 .pf-gh2-pill{display:inline-flex;align-items:center;font-size:9.5px;font-weight:800;letter-spacing:.06em;padding:4px 10px;border-radius:999px;text-transform:uppercase}
 .pf-gh2-pill--free{background:#e8a33d;color:#2b1d3d}
 .pf-gh2-pill--mem{background:rgba(255,255,255,.1);color:#f6f3ec;border:1px solid rgba(255,255,255,.2)}
-.pf-gh2-ctas{display:flex;gap:9px;margin-top:10px;flex-wrap:wrap}
-.pf-gh2-cta{display:inline-flex;align-items:center;padding:8px 14px;border-radius:999px;font-size:11.5px;font-weight:800;background:#e8a33d;color:#2b1d3d;letter-spacing:.01em}
+.pf-gh2-ctas{display:flex;gap:10px;margin:4px 0 0;flex-wrap:wrap}
+.pf-gh2-cta{display:inline-flex;align-items:center;padding:11px 18px;border-radius:999px;font-size:12.5px;font-weight:800;background:#e8a33d;color:#2b1d3d;letter-spacing:.01em}
 .pf-gh2-cta--ghost{background:transparent;color:#f6f3ec;border:1px solid rgba(255,255,255,.3)}
 .pf-gh2-hero-visual{display:flex;flex-direction:column;gap:8px;padding-top:4px}
 .pf-gh2-widget{background:#f6f3ec;color:#21162e;border-radius:12px;padding:12px 14px;box-shadow:0 10px 24px rgba(0,0,0,.25);display:flex;flex-direction:column;gap:5px}
@@ -1471,11 +1477,12 @@
 .pf-ehub-dot--na{background:repeating-linear-gradient(135deg,#F6F3EE,#F6F3EE 4px,#F0E8D4 4px,#F0E8D4 8px);border-color:#E4D7B9}
 
 /* ===================== GrantHaven · hero right-column stats ===================== */
-.pf-gh2-hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-self:stretch}
-.pf-gh2-stat{background:rgba(255,255,255,.05);border:1px solid rgba(232,163,61,.18);border-radius:10px;padding:12px 13px;display:flex;flex-direction:column;gap:3px}
-.pf-gh2-stat b{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:22px;line-height:1;color:#e8a33d;letter-spacing:-.01em}
-.pf-gh2-stat em{font-style:normal;font-size:10.5px;font-weight:600;color:#d9cbe6;line-height:1.3}
-.pf-gh2-cta--ghost{background:transparent;color:#f6f3ec;border:1px solid rgba(255,255,255,.3)}
+.pf-gh2-hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-self:stretch}
+.pf-gh2-stat{background:rgba(255,255,255,.06);border:1px solid rgba(232,163,61,.3);border-radius:12px;padding:16px 16px 14px;display:flex;flex-direction:column;gap:4px;min-height:92px;justify-content:center;box-shadow:inset 0 0 0 1px rgba(255,255,255,.03)}
+.pf-gh2-stat b{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:26px;line-height:1;color:#e8a33d;letter-spacing:-.01em}
+.pf-gh2-stat em{font-style:normal;font-size:11px;font-weight:700;color:#f6f3ec;line-height:1.3;letter-spacing:.01em}
+.pf-gh2-cta--ghost{background:transparent;color:#f6f3ec;border:1px solid rgba(255,255,255,.35)}
+@media(max-width:720px){.pf-gh2-hero{grid-template-columns:1fr;padding:26px 22px 28px;gap:22px}.pf-gh2-head{font-size:28px}.pf-gh2-hero-stats{grid-template-columns:1fr 1fr}}
 
 /* ===================== GrantHaven · Donor map + detail panel ===================== */
 .pf-mini-mock--ghdonors{background:#fdfbf7;border:1px solid #efe8da;border-radius:14px;overflow:hidden}
