@@ -927,8 +927,10 @@
 .pf-crm-row > span:last-child{font-family:'DM Serif Display',Georgia,serif;font-size:14px;color:var(--pf-accent);line-height:1;min-width:16px;text-align:right}
 
 /* Course mock */
-.pf-crs-row{display:grid;grid-template-columns:28px 1fr auto 20px;gap:9px;align-items:center;font-size:12.5px;padding:5px 2px;border-bottom:1px dashed #ece9df}
+.pf-crs-row{display:grid;grid-template-columns:28px 1fr auto 20px;gap:9px;align-items:center;font-size:12.5px;padding:6px 8px;border-bottom:1px dashed #ece9df;border-radius:6px}
 .pf-crs-row:last-of-type{border-bottom:0}
+.pf-crs-row--on{background:color-mix(in oklab,var(--pf-accent,#16746e) 8%,transparent);border-left:3px solid var(--pf-accent,#16746e);padding-left:8px;border-bottom:1px dashed transparent}
+.pf-crs-row--on b{color:var(--pf-accent,#16746e)}
 .pf-crs-n{font-family:'DM Serif Display',Georgia,serif;color:var(--pf-accent);font-size:16px;line-height:1}
 .pf-crs-row b{font-size:12.5px;font-weight:800;color:var(--ink,#102e3b)}
 .pf-crs-row em{font-size:10.5px;font-style:normal;color:var(--muted,#546974);font-weight:700;letter-spacing:.02em;justify-self:end}
