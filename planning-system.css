@@ -588,14 +588,14 @@
 
 /* ================= Services grid (home #services) ================= */
 .hm-svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:32px}
-.hm-svc-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:28px 26px 24px;color:#fff;transition:background .2s,border-color .2s,transform .2s}
-.hm-svc-card:hover{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.24)}
-.hm-svc-num{font-family:'DM Serif Display',Georgia,serif;font-size:36px;color:var(--sun,#f8ca68);line-height:1;margin-bottom:12px;font-weight:400}
-.hm-svc-card h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:22px;line-height:1.2;margin:0 0 10px;color:#fff;letter-spacing:-.005em}
-.hm-svc-card p{margin:0;color:#d8e6e5;font-size:15px;line-height:1.55}
-.hm-svc-note{margin:34px 0 0;color:#d8e6e5;font-size:15px;text-align:center}
-.hm-svc-note a{color:var(--sun,#f8ca68);font-weight:700;white-space:nowrap}
-.hm-svc-note a:hover{color:#fff}
+.hm-svc-card{background:var(--paper,#fff);border:1px solid var(--line,#d8dfd9);border-radius:16px;padding:28px 26px 24px;color:var(--ink,#102e3b);transition:transform .2s,box-shadow .2s,border-color .2s}
+.hm-svc-card:hover{transform:translateY(-3px);box-shadow:0 20px 50px rgba(10,22,28,.08);border-color:var(--coral,#c04a28)}
+.hm-svc-num{font-family:'DM Serif Display',Georgia,serif;font-size:38px;color:var(--coral,#c04a28);line-height:1;margin-bottom:10px;font-weight:400}
+.hm-svc-card h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:24px;line-height:1.2;margin:0 0 12px;color:var(--ink,#102e3b);letter-spacing:-.005em}
+.hm-svc-card p{margin:0;color:var(--muted,#546974);font-size:15.5px;line-height:1.6}
+.hm-svc-note{margin:34px 0 0;color:var(--muted,#546974);font-size:15px;text-align:center}
+.hm-svc-note a{color:var(--coral,#c04a28);font-weight:800;white-space:nowrap}
+.hm-svc-note a:hover{color:var(--ink,#102e3b)}
 @media(max-width:960px){.hm-svc-grid{grid-template-columns:repeat(2,1fr);gap:16px}}
 @media(max-width:620px){.hm-svc-grid{grid-template-columns:1fr}}
 
@@ -617,3 +617,21 @@
 .hm-port-jm .hm-port-mark{background:linear-gradient(155deg,#e8a74f,#b47418)}
 @media(max-width:960px){.hm-port-grid{grid-template-columns:1fr}}
 @media(max-width:520px){.hm-port-card{grid-template-columns:90px 1fr;gap:16px}.hm-port-mark{font-size:32px;padding:20px 10px}.hm-port-body{padding:18px 18px 18px 2px}.hm-port-body h3{font-size:22px}}
+
+/* ================= Page hero (standalone subpages: Services, Portfolio, About) ================= */
+.sp-hero{padding:72px 0 44px;background:var(--cream,#fffaf3);text-align:center}
+.sp-hero .container{max-width:860px}
+.sp-hero .eyebrow{display:inline-block;font-size:12px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--teal,#16746e);margin-bottom:14px}
+.sp-hero h1{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:52px;line-height:1.08;margin:0 0 18px;color:var(--ink,#102e3b);letter-spacing:-.01em}
+.sp-hero p.sp-lead{font-size:18px;line-height:1.55;color:var(--muted,#546974);margin:0 auto;max-width:720px}
+@media(max-width:720px){.sp-hero{padding:56px 0 28px}.sp-hero h1{font-size:36px}.sp-hero p.sp-lead{font-size:16.5px}}
+
+/* Full-width home teasers linking to the three sub-pages */
+.hm-sub-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:28px}
+.hm-sub-card{display:flex;flex-direction:column;gap:10px;background:var(--paper,#fff);border:1px solid var(--line,#d8dfd9);border-radius:16px;padding:26px 24px;color:var(--ink,#102e3b);text-decoration:none;transition:transform .2s,box-shadow .2s,border-color .2s}
+.hm-sub-card:hover{transform:translateY(-3px);box-shadow:0 20px 50px rgba(10,22,28,.08);border-color:var(--coral,#c04a28)}
+.hm-sub-card .hm-sub-tag{font-size:11.5px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:var(--teal,#16746e)}
+.hm-sub-card h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:26px;line-height:1.15;margin:4px 0 6px;color:var(--ink,#102e3b);letter-spacing:-.005em}
+.hm-sub-card p{margin:0;color:var(--muted,#546974);font-size:15px;line-height:1.55}
+.hm-sub-card .hm-sub-link{margin-top:12px;font-size:14px;font-weight:800;color:var(--coral,#c04a28)}
+@media(max-width:960px){.hm-sub-grid{grid-template-columns:1fr}}
