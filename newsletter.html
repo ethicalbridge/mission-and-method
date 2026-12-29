@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Newsletter | Method into Impact</title>
-<meta name="description" content="A short email now and then about new courses from Method into Impact."><!-- og --><meta property="og:type" content="website"><meta property="og:site_name" content="Method into Impact"><meta property="og:title" content="Newsletter | Method into Impact"><meta property="og:description" content="A short email now and then about new courses from Method into Impact."><meta property="og:url" content="https://methodintoimpact.com/newsletter.html"><meta property="og:image" content="https://methodintoimpact.com/assets/email/logo.png"><meta name="twitter:card" content="summary"><!-- /og -->
+<meta name="description" content="A short email now and then from Method into Impact."><!-- og --><meta property="og:type" content="website"><meta property="og:site_name" content="Method into Impact"><meta property="og:title" content="Newsletter | Method into Impact"><meta property="og:description" content="A short email now and then from Method into Impact."><meta property="og:url" content="https://methodintoimpact.com/newsletter.html"><meta property="og:image" content="https://methodintoimpact.com/assets/email/logo.png"><meta name="twitter:card" content="summary"><!-- /og -->
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -55,7 +55,7 @@
     fetch('https://itzrnaxfllcztpzrgnoa.supabase.co/functions/v1/mip-newsletter', { method: 'POST', headers: { 'Content-Type': 'application/json', apikey: 'sb_publishable_ignrdHXThk5I88py3FaxbA_QegLgiAI', Authorization: 'Bearer sb_publishable_ignrdHXThk5I88py3FaxbA_QegLgiAI' }, body: JSON.stringify({ action: 'confirm', token: t }) })
       .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
       .then(function (res) {
-        if (res.ok) { btn.hidden = true; note.innerHTML = es ? '¡Listo! Ya estás suscrito/a. Gracias. Mientras tanto: <a href="/entrepreneurs-clarify/how-this-course-works">empieza el Módulo 0 gratis</a>.' : 'Done. You are subscribed. Thank you! While you are here: <a href="/entrepreneurs-clarify/how-this-course-works">start Module 0 free</a>.'; history.replaceState(null, '', 'newsletter.html'); }
+        if (res.ok) { btn.hidden = true; note.innerHTML = es ? '¡Listo! Ya estás suscrito/a. Gracias.' : 'Done. You are subscribed. Thank you!'; history.replaceState(null, '', 'newsletter.html'); }
         else { btn.disabled = false; if (res.j.error === 'not_found') document.getElementById('nl-form-box').hidden = false; note.textContent = res.j.error === 'not_found' ? (es ? 'Este enlace no es válido. Suscríbete de nuevo abajo.' : 'This link is not valid. Please subscribe again.') : (es ? 'No funcionó. Inténtalo de nuevo en un minuto.' : 'That did not work. Please try again in a minute.'); }
       })
       .catch(function () { btn.disabled = false; note.textContent = es ? 'Sin conexión. Inténtalo de nuevo.' : 'No connection. Please try again.'; });

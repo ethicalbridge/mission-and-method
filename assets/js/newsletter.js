@@ -15,8 +15,8 @@
       .then(function (r) { return r.json().then(function (j) { if (!r.ok) { var e = new Error(j.error || 'failed'); e.code = j.error; throw e; } return j; }); });
   }
   var T = {
-    en: { bad: 'Please enter a valid email address.', busy: 'Sending…', ok: 'Almost there: check your inbox and click "Yes, keep me posted" to confirm.', next: 'While you wait: <a href="/entrepreneurs-clarify/how-this-course-works">start Module 0 free</a>.', many: 'Too many tries. Please wait a little and try again.', fail: 'That did not work. Please try again in a minute.' },
-    es: { bad: 'Escribe un correo válido.', busy: 'Enviando…', ok: 'Casi listo: revisa tu correo y pulsa "Sí, quiero recibir novedades" para confirmar.', next: 'Mientras tanto: <a href="/entrepreneurs-clarify/how-this-course-works">empieza el Módulo 0 gratis</a>.', many: 'Demasiados intentos. Espera un poco y vuelve a intentarlo.', fail: 'No funcionó. Inténtalo de nuevo en un minuto.' }
+    en: { bad: 'Please enter a valid email address.', busy: 'Sending…', ok: 'Almost there: check your inbox and click "Yes, keep me posted" to confirm.', next: '', many: 'Too many tries. Please wait a little and try again.', fail: 'That did not work. Please try again in a minute.' },
+    es: { bad: 'Escribe un correo válido.', busy: 'Enviando…', ok: 'Casi listo: revisa tu correo y pulsa "Sí, quiero recibir novedades" para confirmar.', next: '', many: 'Demasiados intentos. Espera un poco y vuelve a intentarlo.', fail: 'No funcionó. Inténtalo de nuevo en un minuto.' }
   };
   function wire(form) {
     if (form.dataset.nlBound) return; form.dataset.nlBound = '1';

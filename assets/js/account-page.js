@@ -1,15 +1,11 @@
 /* My account (account.html): sign-in, courses with progress, templates and packs with downloads, orders,
    data export and account deletion. Everything comes from the signed-in person's own rows (RLS). */
-import { mip, getSession, refreshKeys, cachedKeys, signOut, downloadFile, downloadError, deleteAccount, resetTestPurchases, takeReturnTo, pullCourseState } from './mip-account.js?v=code-login-1';
-import { founderPhases, phases, courseModules, freeModules, lessonPath } from '../../course-data.js?v=ev45';
-import { readState, stats, lessonKey } from '../../learning-store.js?v=acct2';
-import { openFounderCheckout, FOUNDER_ALL } from '../../founder-checkout.js?v=code-1234-1';
+import { mip, getSession, refreshKeys, cachedKeys, signOut, downloadFile, downloadError, deleteAccount, resetTestPurchases, takeReturnTo } from './mip-account.js?v=code-login-1';
 
 const $ = id => document.getElementById(id);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const show = which => { $('acc-loading').hidden = true; $('acc-signed-out').hidden = which !== 'out'; $('acc-signed-in').hidden = which !== 'in'; };
 const fmtDate = d => new Date(d).toLocaleDateString(document.documentElement.lang === 'es' ? 'es' : 'en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
-const url = (m, l) => '/' + lessonPath(m, l);
 
 // ---------- signed out: two tabs (Sign in / Create account), both by emailed link or code ----------
 let email = '';
@@ -63,28 +59,6 @@ $('acc-code-form').addEventListener('submit', async e => {
 });
 
 // ---------- signed in ----------
-function courseCard(p, owned, state) {
-  const mods = courseModules(p), list = mods;
-  const st = stats(state, null, list);
-  const free = mods.some(m => freeModules.includes(m.id));
-  let next = null;
-  for (const m of mods) { for (const l of m.lessons) if (!state.completed[lessonKey(m, l)]) { next = url(m, l); break; } if (next) break; }
-  const first = url(mods[0], mods[0].lessons[0]);
-  const label = `Course ${p.number} · ${p.name}`;
-  return `<article class="acc-course${owned ? ' is-owned' : ''}"><span class="acc-badge">${owned ? 'Yours' : free ? 'Module 0 free' : 'Not bought yet'}</span><h3>${esc(label)}</h3><p class="acc-muted">${esc(p.summary || '')}</p>
-    ${owned || st.done ? `<progress max="100" value="${st.percent}" aria-label="${esc(label)} progress"></progress><p class="acc-small">${st.done} of ${st.total} lessons complete</p>` : ''}
-    <div class="acc-actions">${owned ? `<a class="acc-btn" href="${next || first}">${st.done ? 'Continue' : 'Start'} →</a>` : `<button class="acc-btn" type="button" data-buy-course="${esc(p.id)}" data-name="${esc(label)}" data-start="${first}">Get this course →</button>${free ? `<a class="acc-link" href="${first}">Try Module 0 free</a>` : ''}`}</div></article>`;
-}
-
-function renderCourses(keys, state) {
-  const own = id => keys.includes(id);
-  const founder = founderPhases.map(p => courseCard(p, own(p.id), state)).join('');
-  const orgOwned = phases.filter(p => own(p.id));
-  $('acc-courses').innerHTML = founder + orgOwned.map(p => courseCard(p, true, state)).join('') +
-    (founderPhases.every(p => own(p.id)) ? '' : `<article class="acc-course acc-all"><span class="acc-badge">Best value</span><h3>All four courses</h3><p class="acc-muted">Clarify, Organise, Prove &amp; Show and Protect.</p><div class="acc-actions"><button class="acc-btn" type="button" data-buy-course="${FOUNDER_ALL}" data-name="All four courses" data-start="">Get all four →</button></div></article>`);
-  $('acc-courses').querySelectorAll('[data-buy-course]').forEach(b => b.onclick = () => openFounderCheckout({ id: b.dataset.buyCourse, name: b.dataset.name, start: b.dataset.start }, { onDone: () => render() }));
-}
-
 async function renderTemplates(keys) {
   const box = $('acc-templates');
   if (!box) return; // template section removed from account.html
@@ -118,9 +92,6 @@ async function render() {
   $('acc-email-shown').textContent = s.user.email;
   show('in');
   const keys = await refreshKeys();
-  await pullCourseState().catch(() => {});
-  let state; try { state = readState(); } catch { state = { answers: {}, completed: {}, tasks: [] }; }
-  renderCourses(keys, state);
   await Promise.all([renderTemplates(keys), renderOrders()]);
 }
 

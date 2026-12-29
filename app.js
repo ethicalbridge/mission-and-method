@@ -20,7 +20,7 @@ document.addEventListener('keydown',event=>{if(event.key==='Escape'&&links?.clas
 
 // --- Active-state highlighting for the current page ---
 const page=location.pathname.split('/').pop()||'index.html';
-const homePages=['index.html','planning-system.html','organisation.html','about.html'];
+const homePages=['index.html','about.html'];
 const coursePages=['courses.html','learn.html','start-here.html','strategic-foundation.html','theory-of-change.html','structure-governance.html','people-culture.html','internal-systems.html','meal.html','brand-identity.html','marketing-communications.html','financial-management.html','legal-compliance-risk.html','fundraising-revenue.html','partnerships.html','strategy-to-action.html'];
 const resourcePages=page=>page==='reading-library.html'||page==='software.html'||page.startsWith('software-');
 if(resourcePages(page))document.querySelector('.resources-dropdown')?.classList.add('active');

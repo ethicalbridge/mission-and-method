@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>My account | Method into Impact</title>
-<meta name="description" content="Your Method into Impact account: your courses and progress, your orders and your data."><!-- og --><meta property="og:type" content="website"><meta property="og:site_name" content="Method into Impact"><meta property="og:title" content="My account | Method into Impact"><meta property="og:description" content="Your Method into Impact account: your courses and progress, your orders and your data."><meta property="og:url" content="https://methodintoimpact.com/account.html"><meta property="og:image" content="https://methodintoimpact.com/assets/email/logo.png"><meta name="twitter:card" content="summary"><!-- /og -->
+<meta name="description" content="Your Method into Impact account: your orders and your data."><!-- og --><meta property="og:type" content="website"><meta property="og:site_name" content="Method into Impact"><meta property="og:title" content="My account | Method into Impact"><meta property="og:description" content="Your Method into Impact account: your orders and your data."><meta property="og:url" content="https://methodintoimpact.com/account.html"><meta property="og:image" content="https://methodintoimpact.com/assets/email/logo.png"><meta name="twitter:card" content="summary"><!-- /og -->
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,7 +24,7 @@
     <div class="container">
       <span class="acc-eyebrow" data-i18n="acc.eyebrow">Your account</span>
       <h1 id="acc-title"><span data-i18n="acc.title">My account</span> <span class="page-soon-pill">Soon</span></h1>
-      <p class="acc-lead" id="acc-lead" data-i18n="acc.lead">Your courses and orders, on any device.</p>
+      <p class="acc-lead" id="acc-lead" data-i18n="acc.lead">Your orders and your data.</p>
     </div>
   </section>
 
@@ -43,7 +43,7 @@
         <form id="acc-signin-form" novalidate>
           <label class="acc-field-label" for="acc-email" data-i18n="acc.signin.email">Your email</label>
           <input class="acc-input" id="acc-email" type="email" autocomplete="email" required placeholder="you@organisation.org">
-          <label class="acc-check" id="acc-news-row" hidden><input type="checkbox" id="acc-news"> <span data-i18n="acc.signin.news">Also send me occasional emails about new courses. I can unsubscribe anytime.</span></label>
+          <label class="acc-check" id="acc-news-row" hidden><input type="checkbox" id="acc-news"> <span data-i18n="acc.signin.news">Also send me occasional emails about new work. I can unsubscribe anytime.</span></label>
           <button class="acc-btn acc-btn-wide" type="submit" id="acc-send">Email me a sign-in link</button>
           <p class="acc-small acc-terms" id="acc-terms" hidden><span data-i18n="acc.terms.lead">By creating an account you agree to the</span> <a href="legal.html#terms" data-i18n="acc.terms.terms">Terms of use</a> <span data-i18n="acc.terms.and">and the</span> <a href="legal.html#refunds" data-i18n="acc.terms.refunds">Refund policy</a>.</p>
           <p class="acc-small acc-link-hint" data-i18n="acc.link_hint">We email you a link and a code. Both work for one hour; if the email doesn't arrive, check your spam folder.</p>
@@ -59,10 +59,8 @@
       <aside class="acc-auth-side" aria-labelledby="acc-why">
         <h3 id="acc-why" data-i18n="acc.why.title">With your account</h3>
         <ul class="acc-why">
-          <li><b data-i18n="acc.why.1t">Your courses and progress</b><span data-i18n="acc.why.1">Pick up where you left off, on any device.</span></li>
           <li><b data-i18n="acc.why.3t">Your orders</b><span data-i18n="acc.why.3">Everything you bought, in one place.</span></li>
         </ul>
-        <p class="acc-side-free"><span data-i18n="acc.why.free">New here? Module 0 is free and needs no account.</span> <a href="/entrepreneurs-clarify/how-this-course-works" data-i18n="acc.why.free_link">Start Module 0 →</a></p>
       </aside>
     </section>
 
@@ -73,11 +71,6 @@
         <button class="acc-btn ghost" type="button" id="acc-signout" data-i18n="acc.signout">Sign out</button>
       </section>
 
-      <section class="acc-section" aria-labelledby="acc-courses-title">
-        <h2 id="acc-courses-title" data-i18n="acc.courses">Your courses</h2>
-        <div class="acc-grid" id="acc-courses"></div>
-      </section>
-
       <section class="acc-section" aria-labelledby="acc-orders-title">
         <h2 id="acc-orders-title" data-i18n="acc.orders">Your orders</h2>
         <div id="acc-orders"></div>
@@ -85,7 +78,7 @@
 
       <section class="acc-section acc-data" aria-labelledby="acc-data-title">
         <h2 id="acc-data-title" data-i18n="acc.data">Your data</h2>
-        <p>Your course answers are saved on this browser and on your account, so they follow you to other devices. You can download everything we hold about you, or delete your account.</p>
+        <p>You can download everything we hold about you, or delete your account.</p>
         <div class="acc-actions">
           <button class="acc-btn ghost" type="button" id="acc-export">Download my data (.json)</button>
           <button class="acc-btn ghost danger" type="button" id="acc-delete">Delete my account…</button>
@@ -104,6 +97,6 @@
 <footer></footer>
 <script type="module" src="i18n.js?v=hotfix-2"></script>
 <script src="app.js?v=open-pages-1"></script>
-<script type="module" src="assets/js/account-page.js?v=8"></script>
+<script type="module" src="assets/js/account-page.js?v=9"></script>
 </body>
 </html>
