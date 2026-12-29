@@ -18,7 +18,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800;6..12,900&display=swap">
 <link rel="stylesheet" href="styles.css?v=consent-1">
 <link rel="stylesheet" href="mission.css?v=a11y-colors-1">
-<link rel="stylesheet" href="planning-system.css?v=port-v13">
+<link rel="stylesheet" href="planning-system.css?v=port-v14">
 </head>
 <body data-page="portfolio">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -774,13 +774,230 @@
       <figure class="pf-showcase pf-showcase--hero reveal" style="--delay:80ms">
         <figcaption class="pf-showcase-cap">
           <b data-i18n="portfolio.gh.show1.label">The product</b>
-          <span data-i18n="portfolio.gh.show1.sub">Hero + decision widgets + donor map + weekly brief &mdash; one screen, three stages of the funding workflow.</span>
+          <span data-i18n="portfolio.gh.show1.sub">Public hero &mdash; three products in one place, pricing by country of registration, free month.</span>
         </figcaption>
         <div class="pf-mini-mock pf-mini-mock--gh2" aria-hidden="true">
           <div class="pf-browser-chrome pf-browser-chrome--tight">
             <span class="pf-dot pf-dot-r"></span><span class="pf-dot pf-dot-y"></span><span class="pf-dot pf-dot-g"></span>
             <span class="pf-url">granthaven.org</span>
           </div>
+          <div class="pf-gh2-nav">
+            <span class="pf-gh2-brand"><i aria-hidden="true">GH</i>GrantHaven</span>
+            <span class="pf-gh2-links"><em>Donors</em><em>Grants</em><em>Weekly brief</em><em>Pricing</em><span class="pf-gh2-lang">EN</span></span>
+          </div>
+          <div class="pf-gh2-hero">
+            <div class="pf-gh2-hero-copy">
+              <span class="pf-gh2-eb"><i></i>An <b>Ethical Bridge</b> initiative</span>
+              <span class="pf-gh2-kicker">Funding discovery for NGOs</span>
+              <h3 class="pf-gh2-head">Stop losing weeks<em>searching for the right grant.</em></h3>
+              <p>2,471 active donors, verified by people. A Go/No-Go score for every open grant. A weekly brief of what's closing.</p>
+              <div class="pf-gh2-tiers"><span class="pf-gh2-pill pf-gh2-pill--free">1-month free</span><span class="pf-gh2-pill pf-gh2-pill--mem">Members &middot; by country</span></div>
+              <div class="pf-gh2-ctas"><span class="pf-gh2-cta">Start free month</span><span class="pf-gh2-cta pf-gh2-cta--ghost">See a sample donor</span></div>
+            </div>
+            <div class="pf-gh2-hero-stats">
+              <div class="pf-gh2-stat"><b>2,471</b><em>active donors</em></div>
+              <div class="pf-gh2-stat"><b>148</b><em>countries</em></div>
+              <div class="pf-gh2-stat"><b>EN / ES / FR</b><em>from day one</em></div>
+              <div class="pf-gh2-stat"><b>Weekly</b><em>closing-soon brief</em></div>
+            </div>
+          </div>
+        </div>
+      </figure>
+
+      <figure class="pf-showcase reveal" style="--delay:120ms">
+        <figcaption class="pf-showcase-cap">
+          <b data-i18n="portfolio.gh.show2.label">Donor map &mdash; 754 of 754 donors</b>
+          <span data-i18n="portfolio.gh.show2.sub">Each pin is a verified donor office. Click one, and the panel shows funds, themes, local-org reach, apply-in language and a full profile.</span>
+        </figcaption>
+        <div class="pf-mini-mock pf-mini-mock--ghdonors" aria-hidden="true">
+          <div class="pf-browser-chrome pf-browser-chrome--tight">
+            <span class="pf-dot pf-dot-r"></span><span class="pf-dot pf-dot-y"></span><span class="pf-dot pf-dot-g"></span>
+            <span class="pf-url">granthaven.org / donors</span>
+          </div>
+          <div class="pf-ghdonor">
+            <div class="pf-ghdonor-count"><b>754</b> of 754 donors</div>
+            <div class="pf-ghdonor-body">
+              <div class="pf-ghdonor-mapwrap">
+                <svg class="pf-ghdonor-map" viewBox="0 0 800 420" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+                  <!-- continents as soft purple blobs -->
+                  <g fill="#c8b4df" opacity=".85">
+                    <path d="M50 110 Q 90 70 160 80 Q 220 95 250 130 Q 240 180 200 220 Q 150 240 100 230 Q 60 200 50 160 Z"/>
+                    <path d="M160 240 Q 190 260 220 280 Q 210 330 190 370 Q 170 400 150 380 Q 150 320 160 240 Z"/>
+                    <path d="M300 90 Q 360 70 430 80 Q 510 90 550 115 Q 530 150 490 175 Q 450 180 400 170 Q 340 155 310 125 Z"/>
+                    <path d="M350 180 Q 410 185 460 205 Q 490 250 480 300 Q 440 340 400 330 Q 360 290 345 240 Z"/>
+                    <path d="M560 95 Q 640 80 720 100 Q 740 140 720 180 Q 670 195 620 180 Q 580 150 560 115 Z"/>
+                    <path d="M600 200 Q 660 210 700 230 Q 690 265 660 275 Q 620 270 600 240 Z"/>
+                    <path d="M690 300 Q 740 310 760 335 Q 740 360 700 355 Q 680 330 690 300 Z"/>
+                  </g>
+                  <!-- donor pins (dark purple) -->
+                  <g fill="#2b1d3d">
+                    <!-- North America cluster -->
+                    <circle cx="110" cy="130" r="2.3"/><circle cx="125" cy="140" r="2.3"/><circle cx="140" cy="150" r="2.3"/><circle cx="155" cy="135" r="2.3"/><circle cx="170" cy="145" r="2.3"/><circle cx="130" cy="165" r="2.3"/><circle cx="145" cy="175" r="2.3"/><circle cx="105" cy="155" r="2.3"/><circle cx="95" cy="145" r="2.3"/><circle cx="115" cy="180" r="2.3"/><circle cx="160" cy="165" r="2.3"/><circle cx="180" cy="155" r="2.3"/><circle cx="195" cy="170" r="2.3"/><circle cx="135" cy="195" r="2.3"/><circle cx="155" cy="200" r="2.3"/><circle cx="85" cy="135" r="2.3"/><circle cx="75" cy="160" r="2.3"/><circle cx="90" cy="175" r="2.3"/>
+                    <!-- South America -->
+                    <circle cx="180" cy="270" r="2.3"/><circle cx="195" cy="290" r="2.3"/><circle cx="185" cy="310" r="2.3"/><circle cx="175" cy="330" r="2.3"/><circle cx="200" cy="340" r="2.3"/><circle cx="190" cy="360" r="2.3"/><circle cx="170" cy="355" r="2.3"/><circle cx="175" cy="295" r="2.3"/>
+                    <!-- Europe dense cluster -->
+                    <circle cx="380" cy="100" r="2.3"/><circle cx="395" cy="105" r="2.3"/><circle cx="405" cy="110" r="2.3"/><circle cx="415" cy="115" r="2.3"/><circle cx="420" cy="100" r="2.3"/><circle cx="400" cy="120" r="2.3"/><circle cx="385" cy="118" r="2.3"/><circle cx="410" cy="128" r="2.3"/><circle cx="395" cy="125" r="2.3"/><circle cx="430" cy="110" r="2.3"/><circle cx="440" cy="118" r="2.3"/><circle cx="445" cy="105" r="2.3"/><circle cx="420" cy="135" r="2.3"/><circle cx="430" cy="140" r="2.3"/>
+                    <!-- Highlighted selected donor (Munich-ish) -->
+                    <circle cx="412" cy="121" r="6" fill="#e8a33d" stroke="#2b1d3d" stroke-width="1.5"/>
+                    <!-- Africa -->
+                    <circle cx="410" cy="195" r="2.3"/><circle cx="420" cy="205" r="2.3"/><circle cx="430" cy="220" r="2.3"/><circle cx="415" cy="235" r="2.3"/><circle cx="425" cy="250" r="2.3"/><circle cx="440" cy="270" r="2.3"/><circle cx="450" cy="285" r="2.3"/><circle cx="430" cy="300" r="2.3"/><circle cx="420" cy="315" r="2.3"/><circle cx="405" cy="295" r="2.3"/><circle cx="395" cy="260" r="2.3"/><circle cx="385" cy="230" r="2.3"/>
+                    <!-- Middle East / Asia -->
+                    <circle cx="470" cy="150" r="2.3"/><circle cx="485" cy="160" r="2.3"/><circle cx="500" cy="155" r="2.3"/><circle cx="520" cy="145" r="2.3"/><circle cx="540" cy="160" r="2.3"/><circle cx="560" cy="150" r="2.3"/><circle cx="580" cy="140" r="2.3"/><circle cx="600" cy="135" r="2.3"/><circle cx="620" cy="155" r="2.3"/><circle cx="640" cy="145" r="2.3"/><circle cx="660" cy="140" r="2.3"/><circle cx="680" cy="155" r="2.3"/><circle cx="645" cy="170" r="2.3"/><circle cx="615" cy="175" r="2.3"/><circle cx="585" cy="175" r="2.3"/><circle cx="555" cy="180" r="2.3"/>
+                    <!-- Southeast Asia / Oceania -->
+                    <circle cx="640" cy="230" r="2.3"/><circle cx="655" cy="245" r="2.3"/><circle cx="670" cy="240" r="2.3"/><circle cx="685" cy="250" r="2.3"/><circle cx="670" cy="265" r="2.3"/><circle cx="700" cy="330" r="2.3"/><circle cx="720" cy="325" r="2.3"/><circle cx="735" cy="340" r="2.3"/><circle cx="715" cy="350" r="2.3"/><circle cx="755" cy="360" r="2.3"/><circle cx="740" cy="355" r="2.3"/>
+                  </g>
+                </svg>
+                <div class="pf-ghdonor-zoom"><b>+</b><b>&minus;</b><b>&#8599;</b></div>
+                <div class="pf-ghdonor-legend"><span><i class="pf-ghdonor-swatch"></i>Countries donor funds</span><span><i class="pf-ghdonor-pin"></i>Donor office</span></div>
+              </div>
+              <aside class="pf-ghdonor-panel">
+                <div class="pf-ghdonor-chips"><span class="pf-ghdonor-chip">Multilateral</span><span class="pf-ghdonor-chip pf-ghdonor-chip--route">Route: Rolling applications</span></div>
+                <h4 class="pf-ghdonor-name">Donor 064</h4>
+                <div class="pf-ghdonor-loc">&mdash;, Country 18</div>
+                <p class="pf-ghdonor-desc">The organisation's innovation unit, which picks start-ups, NGOs and social businesses with proven early solutions to hunger and humanitarian problems and supports them through bootcamps and sprint programmes that include equity-free funding, coaching and links to country operations.</p>
+                <dl class="pf-ghdonor-dl">
+                  <dt>Funds in</dt><dd>Worldwide</dd>
+                  <dt>Themes</dt><dd>Food systems, Humanitarian response, Climate adaptation, Livelihoods, Health</dd>
+                  <dt>Local organisations</dt><dd>Funds local organisations directly</dd>
+                  <dt>Apply in</dt><dd>English</dd>
+                </dl>
+                <div class="pf-ghdonor-cta"><span class="pf-ghdonor-btn pf-ghdonor-btn--p">Full profile</span><span class="pf-ghdonor-btn">Website &#8599;</span></div>
+                <div class="pf-ghdonor-act"><span>Save</span><span>Hide</span></div>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </figure>
+
+      <figure class="pf-showcase reveal" style="--delay:160ms">
+        <figcaption class="pf-showcase-cap">
+          <b data-i18n="portfolio.gh.show3.label">Go / No-Go workspace</b>
+          <span data-i18n="portfolio.gh.show3.sub">Seven column groups &mdash; general info, alignment, strategic fit, proposal, capacity, risk, overall &mdash; each cell a yes / no / &ldquo;discuss&rdquo; or a progress bar. The score is the sum, not a guess.</span>
+        </figcaption>
+        <div class="pf-mini-mock pf-mini-mock--ghgng" aria-hidden="true">
+          <div class="pf-browser-chrome pf-browser-chrome--tight">
+            <span class="pf-dot pf-dot-r"></span><span class="pf-dot pf-dot-y"></span><span class="pf-dot pf-dot-g"></span>
+            <span class="pf-url">granthaven.org / strategy</span>
+          </div>
+          <div class="pf-ghgng">
+            <div class="pf-ghgng-groups">
+              <span class="pf-ghgng-g pf-ghgng-g--gen">General information</span>
+              <span class="pf-ghgng-g pf-ghgng-g--align">Alignment</span>
+              <span class="pf-ghgng-g pf-ghgng-g--fit">Strategic fit</span>
+              <span class="pf-ghgng-g pf-ghgng-g--prop">Proposal</span>
+              <span class="pf-ghgng-g pf-ghgng-g--cap">Capacity</span>
+              <span class="pf-ghgng-g pf-ghgng-g--risk">Risk</span>
+              <span class="pf-ghgng-g pf-ghgng-g--ov">Overall</span>
+            </div>
+            <table class="pf-ghgng-tbl">
+              <thead>
+                <tr>
+                  <th class="pf-ghgng-h pf-ghgng-h--gen">Donor</th>
+                  <th class="pf-ghgng-h pf-ghgng-h--gen">Fund name</th>
+                  <th class="pf-ghgng-h pf-ghgng-h--gen">Can you apply?</th>
+                  <th class="pf-ghgng-h pf-ghgng-h--gen">Go / No-go</th>
+                  <th class="pf-ghgng-h pf-ghgng-h--gen">Type</th>
+                  <th class="pf-ghgng-h pf-ghgng-h--align">Alignment with values</th>
+                  <th class="pf-ghgng-h pf-ghgng-h--align">Enables core work</th>
+                  <th class="pf-ghgng-h pf-ghgng-h--fit">Our position</th>
+                  <th class="pf-ghgng-h pf-ghgng-h--fit">Value for money</th>
+                  <th class="pf-ghgng-h pf-ghgng-h--fit">Likelihood %</th>
+                  <th class="pf-ghgng-h pf-ghgng-h--prop">What we propose</th>
+                  <th class="pf-ghgng-h pf-ghgng-h--cap">Strong timetable</th>
+                  <th class="pf-ghgng-h pf-ghgng-h--cap">Capacity %</th>
+                  <th class="pf-ghgng-h pf-ghgng-h--risk">Reputation risk</th>
+                  <th class="pf-ghgng-h pf-ghgng-h--risk">Financially risky</th>
+                  <th class="pf-ghgng-h pf-ghgng-h--risk">Risk %</th>
+                  <th class="pf-ghgng-h pf-ghgng-h--ov">Overall %</th>
+                  <th class="pf-ghgng-h pf-ghgng-h--ov">Recommendation</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="pf-ghgng-donor">Donor 018</td>
+                  <td class="pf-ghgng-fund">Early-stage venture philanthropy<span class="pf-ghgng-roll">Rolling &middot; apply any time</span></td>
+                  <td><span class="pf-ghgng-y">&#10003; Yes</span></td>
+                  <td><span class="pf-ghgng-pill pf-ghgng-pill--discuss">Likely Discuss</span></td>
+                  <td>Private foundation</td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--q">? &#9662;</span></td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--no">No &#9662;</span></td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--no">No &#9662;</span></td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--yes">Yes &#9662;</span></td>
+                  <td><span class="pf-ghgng-bar"><i style="width:50%"></i></span><em>50%</em></td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--q">? &#9662;</span></td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--yes">Yes &#9662;</span></td>
+                  <td><span class="pf-ghgng-bar pf-ghgng-bar--g"><i style="width:100%"></i></span><em>100%</em></td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--no">No &#9662;</span></td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--no">No &#9662;</span></td>
+                  <td><span class="pf-ghgng-bar pf-ghgng-bar--g"><i style="width:75%"></i></span><em>75%</em></td>
+                  <td><span class="pf-ghgng-bar pf-ghgng-bar--a"><i style="width:67%"></i></span><em>67%</em></td>
+                  <td><span class="pf-ghgng-pill pf-ghgng-pill--discuss">&#9686; Discuss</span></td>
+                </tr>
+                <tr>
+                  <td class="pf-ghgng-donor">Donor 042</td>
+                  <td class="pf-ghgng-fund">Member-sponsored grants &mdash; Pools / Fast Track<span class="pf-ghgng-roll">Rolling &middot; apply any time</span></td>
+                  <td><span class="pf-ghgng-y">&#10003; Yes</span></td>
+                  <td><span class="pf-ghgng-pill pf-ghgng-pill--discuss">Likely Discuss</span></td>
+                  <td>Pooled fund</td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--q">? &#9662;</span></td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--no">No &#9662;</span></td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--no">No &#9662;</span></td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--yes">Yes &#9662;</span></td>
+                  <td><span class="pf-ghgng-bar"><i style="width:50%"></i></span><em>50%</em></td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--q">? &#9662;</span></td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--yes">Yes &#9662;</span></td>
+                  <td><span class="pf-ghgng-bar pf-ghgng-bar--g"><i style="width:100%"></i></span><em>100%</em></td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--no">No &#9662;</span></td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--no">No &#9662;</span></td>
+                  <td><span class="pf-ghgng-bar pf-ghgng-bar--g"><i style="width:75%"></i></span><em>75%</em></td>
+                  <td><span class="pf-ghgng-bar pf-ghgng-bar--a"><i style="width:67%"></i></span><em>67%</em></td>
+                  <td><span class="pf-ghgng-pill pf-ghgng-pill--discuss">&#9686; Discuss</span></td>
+                </tr>
+                <tr>
+                  <td class="pf-ghgng-donor">Donor 103</td>
+                  <td class="pf-ghgng-fund">Great Apes &amp; Gibbons Program &mdash; Initial Funding Concept<span class="pf-ghgng-roll">Rolling &middot; apply any time</span></td>
+                  <td><span class="pf-ghgng-y">&#10003; Yes</span></td>
+                  <td><span class="pf-ghgng-pill pf-ghgng-pill--discuss">Likely Discuss</span></td>
+                  <td>Private foundation</td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--q">? &#9662;</span></td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--no">No &#9662;</span></td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--no">No &#9662;</span></td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--q">? &#9662;</span></td>
+                  <td><span class="pf-ghgng-bar pf-ghgng-bar--r"><i style="width:0%"></i></span><em>0%</em></td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--q">? &#9662;</span></td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--yes">Yes &#9662;</span></td>
+                  <td><span class="pf-ghgng-bar pf-ghgng-bar--g"><i style="width:100%"></i></span><em>100%</em></td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--no">No &#9662;</span></td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--no">No &#9662;</span></td>
+                  <td><span class="pf-ghgng-bar pf-ghgng-bar--g"><i style="width:75%"></i></span><em>75%</em></td>
+                  <td><span class="pf-ghgng-bar pf-ghgng-bar--a"><i style="width:63%"></i></span><em>63%</em></td>
+                  <td><span class="pf-ghgng-pill pf-ghgng-pill--discuss">&#9686; Discuss</span></td>
+                </tr>
+                <tr>
+                  <td class="pf-ghgng-donor">Donor 217</td>
+                  <td class="pf-ghgng-fund">Emigrant Support Programme &mdash; Small Grants Scheme 2027/2028<span class="pf-ghgng-roll pf-ghgng-roll--close">Closes in 16 days</span></td>
+                  <td><span class="pf-ghgng-y">&#10003; Yes</span></td>
+                  <td><span class="pf-ghgng-pill pf-ghgng-pill--discuss">Likely Discuss</span></td>
+                  <td>Government fund</td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--q">? &#9662;</span></td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--no">No &#9662;</span></td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--no">No &#9662;</span></td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--yes">Yes &#9662;</span></td>
+                  <td><span class="pf-ghgng-bar"><i style="width:50%"></i></span><em>50%</em></td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--q">? &#9662;</span></td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--q">? &#9662;</span></td>
+                  <td><span class="pf-ghgng-bar"><i style="width:0%"></i></span><em>&mdash;</em></td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--no">No &#9662;</span></td>
+                  <td><span class="pf-ghgng-sel pf-ghgng-sel--no">No &#9662;</span></td>
+                  <td><span class="pf-ghgng-bar pf-ghgng-bar--g"><i style="width:75%"></i></span><em>75%</em></td>
+                  <td><span class="pf-ghgng-bar pf-ghgng-bar--a"><i style="width:63%"></i></span><em>63%</em></td>
+                  <td><span class="pf-ghgng-pill pf-ghgng-pill--discuss">&#9686; Discuss</span></td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="pf-ghgng-scroll"><i></i></div>
+          </div>
+        </div>
       </figure>
 
     </div>
