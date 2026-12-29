@@ -14,7 +14,7 @@ node scripts/check-links.mjs
 node build.mjs
 ```
 
-The courses moved to Ethical Bridge (private staff hub) in December 2026. Only their videos in `assets/videos` stay here, because the hub still plays them: do not delete that folder until the videos are remade.
+The courses and their videos moved to Ethical Bridge (private staff hub) in December 2026.
 
 Each `software-*.html` page has a separate browser data namespace. Course answers are not imported into software. The common account page does not invent an identity or entitlement.
 
