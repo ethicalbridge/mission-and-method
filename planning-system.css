@@ -1831,6 +1831,8 @@
   margin: 0 auto;
   max-width: min(640px, 92%);
 }
+/* Hero lead on home/contact carries a longer paragraph — give it room to breathe in 2 lines */
+.hm-hero .hm-lead{ max-width: min(960px, 92%); }
 .hm-lead                           { color: #d4e2e3; }
 .hm-final-inner p                  { color: #eef7f5; }
 .sp-hero .sp-lead, .hm-head p, .aud-head p,
