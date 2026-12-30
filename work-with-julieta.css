@@ -173,7 +173,9 @@
 
 /* ---------- Limits ---------- */
 .wwj-limits { background:#fef0ec; }
-.wwj-limits-grid { display:grid; grid-template-columns:1fr 1.5fr; gap:40px; align-items:start; max-width:1080px; margin:0 auto; }
+.wwj-limits-grid { display:grid; grid-template-columns:1fr; gap:24px; align-items:start; max-width:1080px; margin:0 auto; text-align:center; }
+.wwj-limits-grid .wwj-sect-head, .wwj-limits-grid > :first-child { text-align:center; margin:0 auto; }
+.wwj-limits-list { max-width:720px; margin-inline:auto; }
 .wwj-limits-grid .eyebrow { color:#c7442b; }
 .wwj-limits-grid h2 { font-family:'DM Serif Display',Georgia,serif; font-weight:400; color:#8a3f27; font-size:clamp(22px,2.4vw,30px); margin:8px 0 14px; letter-spacing:-.01em; }
 .wwj-limits-grid p { color:#8a3f27; margin:0; }
@@ -392,7 +394,7 @@
 /* ===== Path A / Path B — treat each as a major new section =====
    Visibly separated from the "Pick the path" chooser above, with a
    large display label (PATH A / PATH B) above a smaller subtitle. */
-.wwj-path-a,.wwj-path-b{scroll-margin-top:90px;position:relative;padding:72px 0 56px !important;margin-top:48px}
+.wwj-path-a,.wwj-path-b{scroll-margin-top:90px;position:relative}
 .wwj-path-a{border-top:10px solid #16746e;background:#fff !important}
 .wwj-path-b{border-top:10px solid #c04a28;background:#f6f1e5 !important}
 /* Section-marker pill in the top-right corner of the container for visual anchor */
