@@ -1753,16 +1753,23 @@
    Appended last so it beats earlier rules on the same selectors.
    ============================================================ */
 
-/* Even section rhythm — every band breathes the same (tighter) */
+/* Even section rhythm — flat 36px top AND bottom on every band so the gap
+   between any two sections is exactly the same (72px desktop, 40px phone),
+   never doubled by colour accidents or stacked paddings. */
 .hm-hero, .sp-hero, .hm-section, .hm-section-alt, .hm-final,
 .aud-wrap, .aud-paths, .aud-section, .wwj-hero, .wwj-section,
 .wwj-sect, .pf-ebcourse, .pf-dual, .hm-org, .pf-case{
-  padding-block: clamp(32px, 3.5vw, 52px) !important;
+  padding-block: 36px !important;
 }
-.hm-trust{ padding-block: clamp(20px, 2vw, 28px) !important; }
-/* When sections of the same colour stack, collapse to a single gap */
+.hm-trust{ padding-block: 20px !important; }
+/* When two sections share the same background colour the double-padding
+   reads as a huge dead band — collapse the top of the second to zero */
 .hm-section + .hm-section, .hm-section-alt + .hm-section-alt,
-.aud-paths + .aud-paths, .aud-section + .aud-section{ padding-top: 0 !important; }
+.aud-paths + .hm-section-alt, .hm-section-alt + .aud-paths,
+.aud-paths + .aud-paths, .aud-section + .aud-section,
+.aud-paths + .pf-ebcourse, .pf-ebcourse + .hm-section-alt{
+  padding-top: 0 !important;
+}
 
 /* Head wrapper — same gap between head-block and content */
 .hm-head, .aud-head, .wwj-sect-head, .pf-ebcourse-head{
@@ -1843,9 +1850,9 @@
   .hm-hero, .sp-hero, .hm-section, .hm-section-alt, .hm-final,
   .aud-wrap, .aud-paths, .aud-section, .wwj-hero, .wwj-section,
   .wwj-sect, .pf-ebcourse, .pf-dual, .hm-org, .pf-case{
-    padding-block: 32px !important;
+    padding-block: 20px !important;
   }
-  .hm-trust{ padding-block: 18px !important; }
+  .hm-trust{ padding-block: 14px !important; }
   .hm-head, .aud-head, .wwj-sect-head, .pf-ebcourse-head{
     margin-bottom: 20px;
   }
