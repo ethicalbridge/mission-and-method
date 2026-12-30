@@ -145,11 +145,11 @@
   font-size: 15.5px !important;
   line-height: 1.6 !important;
   max-width: 700px !important;
-  margin: 0 !important;
-  text-align: left !important;
+  margin: 0 auto !important;
+  text-align: center !important;
 }
-.hm-head { text-align: left !important; }
-.hm-head h2 { text-align: left !important; }
+.hm-head { text-align: center !important; }
+.hm-head h2 { text-align: center !important; }
 
 /* ---- Discovery-call highlight (replaces the "Other ways to reach" grid) ---- */
 .ct-highlight {

@@ -248,12 +248,14 @@
 .hm-section{padding:28px 0;background:#fff}
 .hm-section-alt{background:var(--cream)}
 .hm-contrast{background:linear-gradient(180deg,#fff 0%,var(--mint) 100%)}
-.hm-head{max-width:none;margin:0 0 36px;text-align:left}
+.hm-head{max-width:none;margin:0 auto 36px;text-align:center}
+.hm-head h2,.hm-head h3,.hm-head .hm-section-eyebrow{text-align:center;margin-left:auto;margin-right:auto;max-width:none}
+.hm-head p,.hm-head .hm-lead{text-align:center;margin-left:auto;margin-right:auto;max-width:min(1100px,92%)}
 /* When two sections of the same background colour sit next to each other,
    collapse the double padding so they read as one flow. */
 .hm-section + .hm-section{padding-top:10px}
 .hm-section-alt + .hm-section-alt{padding-top:20px}
-.hm-section-eyebrow{color:var(--teal);font-size:12px;font-weight:900;letter-spacing:.2em;margin-bottom:12px}
+.hm-section-eyebrow{color:var(--teal);font-size:16px;font-weight:900;letter-spacing:.2em;margin-bottom:14px;text-transform:uppercase;display:block}
 .hm-section-eyebrow-light{color:var(--sun)}
 .hm-head h2{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(32px,4.2vw,52px);line-height:1.08;letter-spacing:-.02em;color:var(--ink);margin:0 0 16px}
 .hm-head h2 em{font-style:italic;color:var(--coral)}
@@ -375,7 +377,10 @@
 
 /* =============== FINAL CTA =============== */
 /* Final CTA: contained dark-teal rounded card on the page background */
-.hm-final{position:relative;background:transparent;color:#fff;padding:76px 0;overflow:hidden;text-align:left}
+.hm-final{position:relative;background:transparent;color:#fff;padding:76px 0;overflow:hidden;text-align:center}
+.hm-final-inner{text-align:center}
+.hm-final h2,.hm-final p,.hm-final .hm-lead{text-align:center;margin-left:auto;margin-right:auto}
+.hm-final .hm-actions{justify-content:center}
 .hm-final-shapes{display:none !important}
 .hm-final-inner{
  background:#0d3836;
@@ -651,7 +656,8 @@
 /* ================= Page hero (standalone subpages: Services, Portfolio, About) ================= */
 /* Full-width, left-aligned hero that uses the whole container width so titles
    don't float with empty space beside them. */
-.sp-hero{padding:88px 0 52px;background:var(--cream,#fffaf3);text-align:left;position:relative;overflow:hidden}
+.sp-hero{padding:88px 0 52px;background:var(--cream,#fffaf3);text-align:center;position:relative;overflow:hidden}
+.sp-hero h1,.sp-hero h2,.sp-hero .hm-lead,.sp-hero p{text-align:center;margin-left:auto;margin-right:auto}
 .sp-hero .container{max-width:1200px;position:relative;z-index:1}
 .sp-hero .eyebrow{display:inline-block;font-size:12px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--teal,#16746e);margin-bottom:16px}
 .sp-hero h1{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(40px,5.2vw,68px);line-height:1.06;margin:0 0 22px;color:var(--ink,#102e3b);letter-spacing:-.012em;max-width:none}
@@ -844,7 +850,8 @@
 
 /* ---------- 03+04 · In-build dual section --------------------------- */
 .pf-dual{padding:80px 0 88px;background:#fff}
-.pf-dual-head{max-width:none;margin:0 0 36px;text-align:left}
+.pf-dual-head{max-width:none;margin:0 auto 36px;text-align:center}
+.pf-dual-head h2,.pf-dual-head p,.pf-dual-head .hm-lead{text-align:center;margin-left:auto;margin-right:auto}
 .pf-dual-head .eyebrow{color:var(--teal,#16746e);font-size:12px;font-weight:900;letter-spacing:.2em;margin-bottom:12px;display:block}
 .pf-dual-head h2{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(34px,4vw,54px);line-height:1.04;color:var(--ink,#102e3b);letter-spacing:-.018em;margin:0 0 12px;max-width:none}
 .pf-dual-head p{margin:0;font-size:17px;line-height:1.55;color:var(--muted,#546974);max-width:none}
@@ -905,7 +912,8 @@
 
 /* ---------- Also built strip ---------------------------------------- */
 .pf-also{padding:76px 0 90px;background:var(--cream,#fffaf3)}
-.pf-also-head{max-width:none;margin:0 0 32px;text-align:left}
+.pf-also-head{max-width:none;margin:0 auto 32px;text-align:center}
+.pf-also-head h2,.pf-also-head p,.pf-also-head .eyebrow{text-align:center;margin-left:auto;margin-right:auto}
 .pf-also-head .eyebrow{color:var(--teal,#16746e);font-size:12px;font-weight:900;letter-spacing:.2em;margin-bottom:12px;display:block}
 .pf-also-head h2{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(32px,3.8vw,50px);line-height:1.05;color:var(--ink,#102e3b);letter-spacing:-.018em;margin:0 0 10px;max-width:none}
 .pf-also-head p{margin:0;font-size:16px;line-height:1.55;color:var(--muted,#546974);max-width:none}
