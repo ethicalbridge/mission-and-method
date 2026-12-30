@@ -4,14 +4,20 @@
 .wwj-main  { padding-bottom:0; }
 
 /* ---------- Hero (editorial profile, not SaaS hero) ---------- */
-.wwj-hero { background:linear-gradient(165deg,#fffaf3 0%,#f5efe3 55%,#efe6d1 100%); padding:48px 0 36px; border-bottom:1px solid #e6ddc9; text-align:center; }
-.wwj-hero-inner { display:grid; grid-template-columns:1.7fr 1fr; gap:36px; align-items:center; }
-.wwj-hero-lead, .wwj-hero-lead * { text-align:center !important; }
-.wwj-hero-lead h1, .wwj-hero-lead .subtitle, .wwj-hero-lead .wwj-hero-pledge { margin-left:auto !important; margin-right:auto !important; max-width:none !important; }
-.wwj-hero-actions { justify-content:center !important; }
+.wwj-hero { background:#fff; padding:56px 0 56px; border-bottom:1px solid #efe7d6; text-align:center; }
+.wwj-hero-title { font-family:'Playfair Display','DM Serif Display',Georgia,serif; font-weight:700; color:#0a1419; font-size:clamp(34px,4vw,56px); line-height:1.08; margin:0 auto 36px; letter-spacing:-.018em; text-align:center; max-width:min(1100px,92%); }
+.wwj-hero-row { display:grid; grid-template-columns:1.3fr .8fr; gap:48px; align-items:center; max-width:min(1100px,96%); margin:0 auto; }
+.wwj-hero-lead { text-align:left; }
+.wwj-hero-lead .subtitle { font-size:17px; line-height:1.6; color:#243743; margin:0 0 18px; }
+.wwj-hero-lead .wwj-hero-pledge { font-family:'DM Serif Display',Georgia,serif; font-style:italic; font-size:16px; line-height:1.5; color:#16746e; margin:0 0 28px; }
+.wwj-hero-actions { display:flex; flex-wrap:wrap; gap:20px; align-items:center; justify-content:flex-start; }
+@media (max-width:760px){
+ .wwj-hero-row { grid-template-columns:1fr; gap:32px; }
+ .wwj-hero-portrait { justify-self:center !important; }
+ .wwj-hero-lead { text-align:center; }
+ .wwj-hero-actions { justify-content:center; }
+}
 
-.wwj-hero-lead h1 { font-family:'Playfair Display','DM Serif Display',Georgia,serif; font-weight:700; color:#0a1419; font-size:clamp(34px,4.4vw,54px); line-height:1.04; margin:0 0 24px; letter-spacing:-.018em; text-wrap:balance; }
-.wwj-hero-lead .subtitle { font-size:17px; line-height:1.6; color:#243743; margin:0 0 16px; max-width:54ch; }
 .wwj-hero-pledge { font-family:'DM Serif Display',Georgia,serif; font-style:italic; font-size:16px; line-height:1.5; color:#16746e; margin:0 0 32px; max-width:50ch; }
 
 .wwj-hero-actions { display:flex; flex-wrap:wrap; gap:24px; align-items:center; }
