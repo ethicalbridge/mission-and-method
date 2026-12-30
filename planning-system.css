@@ -1759,9 +1759,9 @@
 .hm-hero, .sp-hero, .hm-section, .hm-section-alt, .hm-final,
 .aud-wrap, .aud-paths, .aud-section, .wwj-hero, .wwj-section,
 .wwj-sect, .pf-ebcourse, .pf-dual, .hm-org, .pf-case{
-  padding-block: 20px !important;
+  padding-block: 32px !important;
 }
-.hm-trust{ padding-block: 12px !important; }
+.hm-trust{ padding-block: 18px !important; }
 /* ANY same-coloured adjacency (cream after cream, white after white) collapses
    padding-top to 0 so the visible dead band isn't doubled */
 .hm-section + .hm-section, .hm-section-alt + .hm-section-alt,
@@ -1772,9 +1772,9 @@
 .hm-section-alt + .pf-ebcourse, .pf-ebcourse + .aud-paths{
   padding-top: 0 !important;
 }
-/* Head block → content gap: tighten to the same 20px rhythm */
+/* Head block → content gap: match the same rhythm */
 .hm-head, .aud-head, .wwj-sect-head, .pf-ebcourse-head{
-  margin-bottom: 20px !important;
+  margin-bottom: 28px !important;
 }
 
 /* Head wrapper — same gap between head-block and content */
