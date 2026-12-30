@@ -1,3 +1,7 @@
+/* Universal skip-to-content — hidden off-screen until focused (a11y pattern) */
+.skip-link{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;z-index:9999}
+.skip-link:focus{position:fixed;left:16px;top:16px;width:auto;height:auto;padding:12px 18px;background:#fff;color:#102e3b;font-weight:700;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.2);outline:3px solid #a74925;outline-offset:2px}
+
 /* planning-system.css — Planning System page redesign
    Loaded after styles.css / mission.css / learning.css.
    Uses tokens from mission.css: --deep, --coral, --teal, --sun, --mint, --cream, --ink, --muted, --line, --paper
@@ -190,14 +194,14 @@
 @media (prefers-reduced-motion: reduce){.reveal{opacity:1;transform:none;transition:none;animation:none}}
 
 /* =============== HERO =============== */
-.hm-hero{position:relative;background:linear-gradient(160deg,var(--deep) 0%,#0d2a33 100%);color:#fff;padding:72px 0 76px;overflow:hidden;text-align:left}
+.hm-hero{position:relative;background:linear-gradient(160deg,var(--deep) 0%,#0d2a33 100%);color:#fff;padding:72px 0 76px;overflow:hidden;text-align:center}
 /* NOTE: .hm-hero-inner also carries .container, which sets the 1120px max-width and auto-margin.
-   Do NOT override those — just make the block left-aligned. */
+   Centred hero: eyebrow, headline, lead, button and secondary links all centred so the block reads as one. */
 .hm-hero-inner{position:relative;z-index:2;display:block;max-width:min(1600px,calc(100vw - 80px));width:100%}
-.hm-hero .hm-eyebrow{color:var(--sun);font-size:12px;font-weight:900;letter-spacing:.22em;margin-bottom:22px;text-align:left}
-.hm-hero h1{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(46px,7vw,108px);line-height:1.02;letter-spacing:-.022em;margin:0 0 32px;max-width:none;width:100%}
+.hm-hero .hm-eyebrow{color:var(--sun);font-size:12px;font-weight:900;letter-spacing:.22em;margin-bottom:22px;text-align:center}
+.hm-hero h1{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(46px,7vw,108px);line-height:1.02;letter-spacing:-.022em;margin:0 auto 32px;max-width:none;width:100%;text-align:center}
 .hm-hero h1 em{font-style:italic;color:var(--sun);background:linear-gradient(180deg,transparent 62%,rgba(248,202,104,.18) 62% 92%,transparent 92%);padding:0 .08em}
-.hm-lead{font-size:clamp(18px,1.9vw,26px);line-height:1.5;color:#d4e2e3;max-width:none;width:100%;margin:0 0 40px}
+.hm-lead{font-size:clamp(18px,1.9vw,26px);line-height:1.5;color:#d4e2e3;max-width:none;width:100%;margin:0 auto 40px;text-align:center}
 .hm-hero .hm-actions{justify-content:center}
 .hm-hero .hm-hero-links{text-align:center}
 .hm-facts{display:flex;gap:48px;flex-wrap:wrap;justify-content:center;margin:0 0 36px}
