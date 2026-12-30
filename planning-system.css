@@ -1753,22 +1753,28 @@
    Appended last so it beats earlier rules on the same selectors.
    ============================================================ */
 
-/* Even section rhythm — flat 36px top AND bottom on every band so the gap
-   between any two sections is exactly the same (72px desktop, 40px phone),
-   never doubled by colour accidents or stacked paddings. */
+/* TIGHT, EVEN section rhythm — nuke all section padding to a flat 20px top
+   AND bottom AND collapse any same-coloured adjacency to a single gap.
+   Also collapse head-to-content margins so nothing gets a "dead cream" band. */
 .hm-hero, .sp-hero, .hm-section, .hm-section-alt, .hm-final,
 .aud-wrap, .aud-paths, .aud-section, .wwj-hero, .wwj-section,
 .wwj-sect, .pf-ebcourse, .pf-dual, .hm-org, .pf-case{
-  padding-block: 36px !important;
+  padding-block: 20px !important;
 }
-.hm-trust{ padding-block: 20px !important; }
-/* When two sections share the same background colour the double-padding
-   reads as a huge dead band — collapse the top of the second to zero */
+.hm-trust{ padding-block: 12px !important; }
+/* ANY same-coloured adjacency (cream after cream, white after white) collapses
+   padding-top to 0 so the visible dead band isn't doubled */
 .hm-section + .hm-section, .hm-section-alt + .hm-section-alt,
 .aud-paths + .hm-section-alt, .hm-section-alt + .aud-paths,
 .aud-paths + .aud-paths, .aud-section + .aud-section,
-.aud-paths + .pf-ebcourse, .pf-ebcourse + .hm-section-alt{
+.aud-paths + .pf-ebcourse, .pf-ebcourse + .hm-section-alt,
+.aud-paths + .aud-section, .aud-section + .aud-paths,
+.hm-section-alt + .pf-ebcourse, .pf-ebcourse + .aud-paths{
   padding-top: 0 !important;
+}
+/* Head block → content gap: tighten to the same 20px rhythm */
+.hm-head, .aud-head, .wwj-sect-head, .pf-ebcourse-head{
+  margin-bottom: 20px !important;
 }
 
 /* Head wrapper — same gap between head-block and content */
