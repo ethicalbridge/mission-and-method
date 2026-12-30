@@ -1770,6 +1770,22 @@
 .hm-head, .aud-head, .wwj-sect-head, .pf-ebcourse-head{
   margin-bottom: 32px !important;
 }
+/* Cream → cream adjacencies collapse so the gap stays at 32px, not 64px
+   (ONLY when both sections share the cream background — a colour break between
+   white and cream still gets the full 32+32 because the eye reads the colour
+   change as the break). */
+.sp-hero + .hm-section-alt,
+.sp-hero + .aud-paths,
+.sp-hero + .pf-ebcourse,
+.aud-paths + .hm-section-alt,
+.hm-section-alt + .hm-section-alt,
+.hm-section-alt + .aud-paths,
+.hm-section-alt + .pf-ebcourse,
+.aud-paths + .pf-ebcourse,
+.pf-ebcourse + .hm-section-alt,
+.hm-section + .hm-section{
+  padding-top: 0 !important;
+}
 
 /* Head wrapper — same gap between head-block and content */
 .hm-head, .aud-head, .wwj-sect-head, .pf-ebcourse-head{
@@ -1836,10 +1852,8 @@
   letter-spacing: 0;
   text-align: center;
   margin: 0 auto;
-  max-width: min(640px, 92%);
+  max-width: min(960px, 92%);
 }
-/* Longer lead paragraphs — give them room to breathe in 2 lines */
-.hm-hero .hm-lead, .sp-hero .sp-lead{ max-width: min(960px, 92%); }
 .hm-lead                           { color: #d4e2e3; }
 .hm-final-inner p                  { color: #eef7f5; }
 .sp-hero .sp-lead, .hm-head p, .aud-head p,

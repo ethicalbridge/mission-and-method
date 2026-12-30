@@ -175,7 +175,13 @@
 .wwj-limits { background:#fef0ec; }
 .wwj-limits-grid { display:grid; grid-template-columns:1fr; gap:24px; align-items:start; max-width:1080px; margin:0 auto; text-align:center; }
 .wwj-limits-grid .wwj-sect-head, .wwj-limits-grid > :first-child { text-align:center; margin:0 auto; }
-.wwj-limits-list { max-width:720px; margin-inline:auto; }
+.wwj-limits-list { max-width:720px; margin-inline:auto; display:flex; flex-direction:column; gap:10px; text-align:left; }
+.wwj-limit { background:#fff; border:1px solid #f3b7a2; border-left:4px solid #c7442b; border-radius:10px; }
+.wwj-limit > summary { list-style:none; padding:12px 44px 12px 18px; font-size:14.5px; color:#06161c; cursor:pointer; position:relative; user-select:none; }
+.wwj-limit > summary::-webkit-details-marker { display:none; }
+.wwj-limit > summary::after { content:"+"; position:absolute; right:18px; top:50%; transform:translateY(-50%); font-size:18px; font-weight:400; color:#c7442b; line-height:1; transition:transform .2s ease; }
+.wwj-limit[open] > summary::after { content:"−"; }
+.wwj-limit > p { margin:0; padding:0 18px 14px; font-size:14px; line-height:1.55; color:#1e3942; }
 .wwj-limits-grid .eyebrow { color:#c7442b; }
 .wwj-limits-grid h2 { font-family:'DM Serif Display',Georgia,serif; font-weight:400; color:#8a3f27; font-size:clamp(22px,2.4vw,30px); margin:8px 0 14px; letter-spacing:-.01em; }
 .wwj-limits-grid p { color:#8a3f27; margin:0; }
