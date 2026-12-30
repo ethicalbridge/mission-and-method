@@ -5,7 +5,9 @@
 
 /* ---------- Hero (editorial profile, not SaaS hero) ---------- */
 .wwj-hero { background:#fff; padding:56px 0 56px; border-bottom:1px solid #efe7d6; text-align:center; }
-.wwj-hero-title { font-family:'Playfair Display','DM Serif Display',Georgia,serif; font-weight:700; color:#0a1419; font-size:clamp(34px,4vw,52px); line-height:1.08; margin:0 auto 32px; letter-spacing:-.015em; text-align:center; max-width:min(1000px,92%); }
+/* .wwj-hero-title now owned by the editorial type system at the end of
+   planning-system.css. Only layout spacing kept here. */
+.wwj-hero-title { margin:0 auto 32px; }
 .wwj-hero-row { display:grid; grid-template-columns:1.3fr .8fr; gap:48px; align-items:center; max-width:min(1100px,96%); margin:0 auto; }
 .wwj-hero-lead { text-align:left; }
 .wwj-hero-lead .subtitle { font-size:17px; line-height:1.6; color:#243743; margin:0 0 18px; }
@@ -44,12 +46,10 @@
 /* ---------- Sections ---------- */
 .wwj-section { padding:24px 0; }
 .wwj-section:nth-of-type(even) { background:#fff; }
+/* .wwj-sect-head typography now owned by the editorial type system at the
+   end of planning-system.css. Keep only layout wrapping here. */
 .wwj-sect-head { max-width:none; margin:0 auto 24px; text-align:center; }
-.wwj-sect-head h2, .wwj-sect-head .eyebrow { text-align:center; margin-left:auto; margin-right:auto; max-width:none; }
-.wwj-sect-head p, .wwj-sect-head .wwj-sect-intro { text-align:center; margin-left:auto; margin-right:auto; max-width:min(1100px,92%); }
-.wwj-sect-head .eyebrow { color:#c04a28; }
-.wwj-sect-head h2 { font-family:'DM Serif Display',Georgia,serif; font-weight:400; font-size:clamp(28px,3.2vw,40px); color:#06161c; margin:8px auto 12px; letter-spacing:-.012em; text-wrap:balance; line-height:1.1; }
-.wwj-sect-head .wwj-sect-intro { font-size:clamp(16px,1.3vw,18px); color:#1e3942; line-height:1.6; margin:0 auto; }
+.wwj-sect-head h2 { text-wrap:balance; }
 
 /* ---------- One-hour consultation ---------- */
 .wwj-consult-grid { display:grid; grid-template-columns:1.2fr 1fr; gap:28px; align-items:start; }
@@ -113,8 +113,9 @@
 .wwj-path-pick-tag { font-size:11px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:#c04a28; margin-bottom:6px; }
 
 /* Path A / Path B eyebrows — simply bigger so the path label doesn't get lost */
-.wwj-path-eyebrow { font-size: 18px !important; letter-spacing: .14em !important; color: #16746e !important; }
-.wwj-path-eyebrow--b { color: #c04a28 !important; }
+/* Path A/B uses the universal kicker; keep only brand color override */
+.wwj-path-a .wwj-sect-head .eyebrow { color: #16746e; }
+.wwj-path-b .wwj-sect-head .eyebrow { color: #c04a28; }
 .wwj-path-pick b { display:block; font-family:'DM Serif Display',Georgia,serif; font-weight:400; font-size:22px; color:#06161c; margin-bottom:6px; letter-spacing:-.005em; line-height:1.15; }
 .wwj-path-pick small { display:block; font-size:14px; color:#1e3942; line-height:1.5; }
 @media (max-width:720px) { .wwj-paths-chooser { grid-template-columns:1fr; } }
@@ -399,7 +400,8 @@
 .wwj-path-a::before{color:#16746e}
 .wwj-path-b::before{color:#c04a28}
 /* Make PATH A / PATH B the dominant display label (serif, large) */
-.wwj-path-a .wwj-sect-head .eyebrow,.wwj-path-b .wwj-sect-head .eyebrow{display:block;font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(38px,5vw,58px);text-transform:none;letter-spacing:-.01em;line-height:1.05;padding:0;border:none;background:transparent;margin:0 0 10px}
+/* Path A/B eyebrow now follows the universal kicker style from
+   planning-system.css — no custom serif override. */
 .wwj-path-a .wwj-sect-head .eyebrow{color:#16746e}
 .wwj-path-b .wwj-sect-head .eyebrow{color:#c04a28}
 /* The h2 below the big label becomes a slightly smaller subtitle */

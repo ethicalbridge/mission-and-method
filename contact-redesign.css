@@ -140,16 +140,8 @@
 /* The base .hm-lead (planning-system.css line 197) is coloured for the dark
    hero (#d4e2e3). Inside a section head on cream bg it's unreadable.
    Scope this override only when .hm-lead sits inside .hm-head. */
-.hm-head .hm-lead {
-  color: #4b6270 !important;
-  font-size: 15.5px !important;
-  line-height: 1.6 !important;
-  max-width: 700px !important;
-  margin: 0 auto !important;
-  text-align: center !important;
-}
-.hm-head { text-align: center !important; }
-.hm-head h2 { text-align: center !important; }
+/* .hm-head typography now owned by the editorial type system at the end of
+   planning-system.css. */
 
 /* ---- Discovery-call highlight (replaces the "Other ways to reach" grid) ---- */
 .ct-highlight {
