@@ -2,9 +2,9 @@
    entrepreneurs.html / organisations.html pages. Tokens come from mission.css. */
 .aud-paths{padding:56px 0 40px;background:var(--cream,#fffaf3)}
 .aud-head{max-width:none;margin:0 auto 32px;text-align:center}
-.aud-head h2,.aud-section h2{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(28px,4vw,42px);line-height:1.1;color:var(--ink,#102e3b);margin:6px auto 10px;letter-spacing:-.01em;text-align:center}
-.aud-head p,.aud-sub{color:var(--muted,#5d7079);font-size:17px;margin:0 auto;text-align:center;max-width:min(900px,92%)}
-.aud-eyebrow{color:var(--teal,#16746e);font-size:16px;font-weight:900;letter-spacing:.2em;text-transform:uppercase;display:block;text-align:center}
+.aud-head h2,.aud-section h2{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(22px,2vw,28px);line-height:1.25;color:var(--ink,#102e3b);margin:6px auto 10px;letter-spacing:-.005em;text-align:center}
+.aud-head p,.aud-sub{color:var(--muted,#5d7079);font-size:clamp(14px,1vw,16px);margin:0 auto;text-align:center;max-width:min(680px,92%);line-height:1.6}
+.aud-eyebrow{color:var(--teal,#16746e);font-size:clamp(26px,2.6vw,36px);font-weight:900;letter-spacing:.15em;text-transform:uppercase;display:block;text-align:center;line-height:1.1;margin-bottom:12px}
 .aud-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:1040px;margin:0 auto}
 .aud-card{display:flex;flex-direction:column;gap:12px;padding:28px;border-radius:22px;background:#fff;border:1px solid #ede8dd;box-shadow:0 10px 30px rgba(16,46,59,.06)}
 .aud-card-e{border-top:6px solid var(--coral,#c04a28)}
