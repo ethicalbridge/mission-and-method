@@ -185,7 +185,7 @@
 .wwj-limits-grid .eyebrow { color:#c7442b; }
 .wwj-limits-grid h2 { font-family:'DM Serif Display',Georgia,serif; font-weight:400; color:#8a3f27; font-size:clamp(22px,2.4vw,30px); margin:8px 0 14px; letter-spacing:-.01em; }
 .wwj-limits-grid p { color:#8a3f27; margin:0; }
-.wwj-limits-list { list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:14px; }
+.wwj-limits-list { list-style:none; padding:0; margin:0 auto; max-width:720px; display:flex; flex-direction:column; gap:10px; text-align:left; }
 .wwj-limits-list li { background:#fff; border:1px solid #f3b7a2; border-left:4px solid #c7442b; border-radius:10px; padding:14px 18px; font-size:14.5px; line-height:1.55; color:#1e3942; }
 .wwj-limits-list li b { color:#06161c; }
 @media (max-width:800px) { .wwj-limits-grid { grid-template-columns:1fr; } }

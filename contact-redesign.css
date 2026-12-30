@@ -195,3 +195,80 @@
   .ct-highlight { padding: 22px; }
   .ct-highlight-cta { width: 100%; justify-content: center; }
 }
+
+/* ============================================================
+   Or write directly — rebuilt: no white card, email is the hero.
+   ============================================================ */
+.ct-inbox{
+  max-width: min(760px, 92%);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+  text-align: center;
+}
+.ct-inbox-mail{
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(26px, 3.4vw, 42px);
+  line-height: 1.1;
+  letter-spacing: -.01em;
+  color: #0a1419;
+  text-decoration: none;
+  position: relative;
+  padding: 4px 0 8px;
+  transition: color .2s ease;
+}
+.ct-inbox-mail span{ color: #c04a28; margin: 0 .04em; font-style: italic; }
+.ct-inbox-mail::after{
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 56px;
+  height: 2px;
+  background: #16746e;
+  transform: translateX(-50%);
+  transition: width .25s ease, background .25s ease;
+}
+.ct-inbox-mail:hover{ color: #16746e; }
+.ct-inbox-mail:hover::after{ width: 100%; background: #c04a28; }
+.ct-inbox-meta{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 14.5px;
+  color: #243743;
+  width: 100%;
+  max-width: 560px;
+  text-align: left;
+}
+.ct-inbox-meta li{
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: 16px;
+  padding: 10px 0;
+  border-bottom: 1px solid #ede4d1;
+  line-height: 1.5;
+}
+.ct-inbox-meta li:last-child{ border-bottom: 0; }
+.ct-inbox-meta li span{
+  font-family: 'Nunito Sans', system-ui, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: #16746e;
+  padding-top: 3px;
+}
+.ct-inbox-meta li b{ color: #06161c; font-weight: 700; }
+.ct-inbox-cta{ align-self: center; margin-top: 6px; }
+@media (max-width: 640px){
+  .ct-inbox{ gap: 16px; }
+  .ct-inbox-meta li{ grid-template-columns: 1fr; gap: 2px; padding: 8px 0; }
+  .ct-inbox-meta li span{ padding-top: 0; }
+}
