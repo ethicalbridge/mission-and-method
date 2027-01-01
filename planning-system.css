@@ -1173,6 +1173,18 @@
 .pf-pipe-cell--open em{font-style:normal;background:#304e9c;color:#fff;font-size:8px;font-weight:900;padding:1px 5px;border-radius:999px;margin-bottom:2px}
 .pf-pipe-cell small{font-size:9px;font-weight:500;color:#5a4826;margin-top:1px}
 @media(max-width:960px){.pf-pipe-stages{grid-template-columns:repeat(5,1fr)}.pf-pipe-rows thead{display:none}.pf-pipe-rows td{display:block;border:0;padding:5px 0}.pf-pipe-rows tr{border-bottom:1px solid #f1e8d5;padding:10px 0;display:block}}
+@media(max-width:640px){
+  .pf-pipe{padding:14px 14px;gap:10px}
+  .pf-pipe-head h4{font-size:16px}
+  .pf-pipe-head small{font-size:10.5px}
+  .pf-pipe-stages{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:8px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;margin:0 -14px;padding:0 14px 8px}
+  .pf-pipe-stage{flex:0 0 130px;scroll-snap-align:start;min-height:84px}
+  .pf-pipe-stage-v{font-size:19px}
+  .pf-pipe-stage-k{font-size:9px;line-height:1.25}
+  .pf-pipe-bottle{font-size:8px;padding:2px 6px}
+  .pf-pipe-rows{font-size:11px}
+  .pf-pipe-rows td{padding:3px 0}
+}
 
 /* ==== Julimapea v3b — journey map with clustered counts + fichas ==== */
 .pf-mini-mock--jmworld{margin-top:16px}
@@ -1294,6 +1306,14 @@
 
 /* ==== Hub · Messages (conversation/thread between a professional and an organisation) ==== */
 .pf-hub-chat{background:#fff;border:1px solid #DDD6C7;border-radius:10px;padding:0;display:flex;flex-direction:column;overflow:hidden}
+@media(max-width:640px){
+  .pf-hub-meet{grid-template-columns:54px 1fr;gap:10px;padding:8px}
+  .pf-hub-meet > :last-child{grid-column:1/-1;font-size:10.5px;color:#55625F}
+  .pf-hub-meet-day b{font-size:17px}
+  .pf-hub-meet-body b{font-size:12px}
+  .pf-hub-cal{padding:12px}
+  .pf-hub-chat{font-size:12px}
+}
 .pf-hub-chat-head{padding:12px 16px;border-bottom:1px solid #E6E1D6;display:flex;align-items:center;gap:10px;background:#FAF7F0}
 .pf-hub-chat-head b{font-family:Inter,system-ui,sans-serif;font-weight:700;font-size:13px;color:#10302C}
 .pf-hub-chat-head small{font-size:11px;color:#55625F;margin-left:auto}

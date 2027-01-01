@@ -2,7 +2,7 @@
 // Reads language preference from localStorage, applies translations to any
 // element carrying a `data-i18n` attribute, and wires up the EN/ES switcher.
 
-import { translations } from './translations.js?v=short-eyebrow-1';
+import { translations } from './translations.js?v=mapuentes-1';
 
 const STORAGE_KEY = 'mim-lang';
 const DEFAULT_LANG = 'en';
